@@ -1,0 +1,17 @@
+{
+  "fixture_id": "CH4-DECODE-COMPARE-4-7-15-16-32",
+  "manual": "FANUC B-64513EN/01",
+  "sections": ["4.7.1", "4.7.2", "4.7.3", "4.9.1", "4.9.4", "4.9.5"],
+  "pages": [325, 327, 329, 423, 430, 431],
+  "cases": [
+    {"id": "DEC-Bcd-code-hit", "sub_ids": [4], "case_kind": "boundary", "source": "SUB 1\nRD X0.0\nSUB 4\nR0\n0101\nWRT Y0.0\nSUB 2\nSUB 64", "seed": [["R", 0, 1, 1]], "inputs": [0], "expected": [["Y", 0, 0, 1]]},
+    {"id": "COD-last-table-entry", "sub_ids": [7], "case_kind": "boundary", "source": "SUB 1\nRD X0.0\nRD.STK X0.1\nRD.STK X0.2\nSUB 7\n2\nR10\nR30\n137\n42\nWRT Y0.0\nPOP\nPOP\nSUB 2\nSUB 64", "seed": [["R", 10, 1, 1]], "inputs": [0, 2], "expected": [["R", 30, 2, 66], ["Y", 0, 0, 0]]},
+    {"id": "COMP-BCD-equality", "sub_ids": [15], "case_kind": "boundary", "source": "SUB 1\nRD X0.0\nRD.STK X0.1\nSUB 15\n0\n25\nR0\nWRT Y0.0\nPOP\nSUB 2\nSUB 64", "seed": [["R", 0, 37, 1]], "inputs": [1], "expected": [["Y", 0, 0, 1]]},
+    {"id": "COIN-BCD-equality", "sub_ids": [16], "case_kind": "boundary", "source": "SUB 1\nRD X0.0\nRD.STK X0.1\nSUB 16\n0\n25\nR0\nWRT Y0.0\nPOP\nSUB 2\nSUB 64", "seed": [["R", 0, 37, 1]], "inputs": [1], "expected": [["Y", 0, 0, 1]]},
+    {"id": "COMPB-signed-equality", "sub_ids": [32], "case_kind": "boundary", "profile": "B", "source": "SUB 1\nRD X0.0\nSUB 32\n1\n-1\nR0\nSUB 2\nSUB 64", "seed": [["R", 0, 255, 1]], "inputs": [0], "expected": [["R", 9000, 1, 1, 35]]},
+    {"id": "COMP-invalid-BCD", "sub_ids": [16], "case_kind": "error", "source": "SUB 1\nRD X0.0\nRD.STK X0.1\nSUB 16\n0\n25\nR0\nWRT Y0.0\nPOP\nSUB 2\nSUB 64", "seed": [["R", 0, 42, 1]], "inputs": [1], "runtime_error": "BCD"},
+    {"id": "DEC-invalid-BCD-code-signal", "sub_ids": [4], "case_kind": "error", "source": "SUB 1\nRD X0.0\nSUB 4\nR0\n0001\nWRT Y0.0\nSUB 2\nSUB 64", "seed": [["R", 0, 250, 1]], "inputs": [0], "runtime_error": "BCD"},
+    {"id": "COD-invalid-BCD-conversion-index", "sub_ids": [7], "case_kind": "error", "source": "SUB 1\nRD X0.0\nRD.STK X0.1\nRD.STK X0.2\nSUB 7\n2\nR10\nR30\n137\n42\nWRT Y0.0\nPOP\nPOP\nSUB 2\nSUB 64", "seed": [["R", 10, 250, 1]], "inputs": [0, 2], "runtime_error": "BCD"},
+    {"id": "COMP-invalid-BCD-left-operand", "sub_ids": [15], "case_kind": "error", "source": "SUB 1\nRD X0.0\nRD.STK X0.1\nSUB 15\n0\n25\nR0\nWRT Y0.0\nPOP\nSUB 2\nSUB 64", "seed": [["R", 0, 42, 1]], "inputs": [1], "runtime_error": "BCD"}
+  ]
+}

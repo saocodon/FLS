@@ -1,0 +1,5538 @@
+%@A
+%@0
+2 BINARY
+3 NO
+4 PMC-RA1
+%
+%@1
+01 YAMASAKI GIKEN CO.LTD. KOCHI
+02 YZ-8NCR : [ NEW ABNOR.DISP TYPE]
+03 PMC-RA1
+04 NCR
+05 11
+06 YZ-8NCR
+07 H 7.12.21 08:10
+08 H.Y.BY NCR-10+COOLANT+M85&M85.GT
+09 F-ROM : K.M
+10 YZ-8NCR :  [NEW DISP.TYPE]
+%
+%@2-C
+X1000.0 G.PATN
+$1 ''                 '                .'
+X1000.1 G.ANGL
+X1000.2 G.CIRC
+X1000.3 G.CORN
+X1000.4 G.POKT
+X1000.5 G.POS
+X1000.6 G.PLAY
+X1000.7 G.MEN
+X1001.0 G.INPT
+X1001.1 G.END
+X1001.2 PB-DRN
+X1001.3 STEP-2
+$1 ''                 '                     STEP-2'
+X1001.4 STEP-1
+$1 ''                 '                     STEP-1'
+X1001.6 G.ETC1
+X1001.7 G.ETC2
+X1002.0 G.SAID
+X1002.1 G.LIMT
+X1002.2 G.ARA
+X1002.3 G.ANA
+X1002.4 GT.IN
+$1 ''                 '            -IN'
+X1002.5 GT.M00
+$1 ''                 '            -IN  M00'
+X1002.6 GT.RT
+$1 ''                 '            -RT'
+X1002.7 G.POSI
+X1003.2 JOVINH
+$1 ''                 '                   -INH'
+X1003.3 JOV1.M
+$1 ''                 '                   -1'
+X1003.4 JOV2.M
+$1 ''                 '                   -2'
+X1003.5 JOV4.M
+$1 ''                 '                   -4'
+X1003.6 JOV8.M
+$1 ''                 '                   -8'
+X1003.7 JOVF.M
+$1 ''                 '                   -F'
+X1004.0 HIS.M
+X1004.1 AFL.M
+X1004.2 MLK.M
+X1004.3 ZNG.M
+X1004.4 SBK.M
+X1004.5 OPS.M
+X1004.6 BDT1.M
+X1004.7 DRN.M
+X1005.0 SP.M
+X1005.1 M30.M
+X1005.2 SP.MVH
+$1 ''                 '             -H'
+X1005.3 SP.MV1
+$1 ''                 '             -1'
+X1005.4 SP.MV2
+$1 ''                 '             -2'
+X1005.5 SP.MV4
+$1 ''                 '             -4'
+X1005.6 SP.MV8
+$1 ''                 '             -8'
+X1005.7 SP.MVF
+$1 ''                 '             -F'
+X1006.0 CL.X
+X1006.1 GT.M85
+$1 ''                 '       M85'
+X1006.2 OV.INH
+$1 ''                 '                         INH'
+X1006.3 OV1.M
+X1006.4 OV2.M
+X1006.5 OV4.M
+X1006.6 OV8.M
+X1006.7 OVF.M
+X1007.0 MDI1.M
+X1007.1 MDI2.M
+X1007.2 MDI4.M
+X1007.3 MDI8.M
+X1007.4 SP.OVH
+$1 ''                 '                     -H'
+X1007.5 SP.OV1
+$1 ''                 '                     -1'
+X1007.6 SP.OV2
+$1 ''                 '                     -2'
+X1007.7 SP.OV4
+$1 ''                 '                     -4'
+X1008.0 ORG.X
+$1 ''                 '    .'
+X1008.1 ORG.Y
+$1 ''                 '    .'
+X1008.2 ORG.Z
+$1 ''                 '    .'
+X1008.3 ST.M
+X1008.4 +Z.M
+X1008.5 -Z.M
+X1008.6 Z:RT.M
+X1008.7
+$1 ''                 '       M85'
+X1009.0 PB.CW
+$1 ''                 '             CW'
+X1009.1 PB.CCW
+$1 ''                 '            CCW'
+X1009.2 PB.STP
+X1009.3 PB.BRK
+X1009.4 SP.SPJ
+X1009.5 T-IN
+X1009.6 T-OUT
+X1009.7 G-LOW
+$1 ''                 '    .'
+X1010.0 OL-SP
+X1010.1 OL-COL
+X1010.2 OL-TOL
+X1010.3 OL-CON
+X1010.4 OL-LO
+X1010.5 C-SRV
+X1010.6 C-SFR
+X1010.7 M22FIN
+X1011.1 OL-SPL
+$1 ''                 '                           -OL'
+X1011.2 AL-LO
+X1011.3 AL-OLC
+X1011.4 GAICUT
+X1011.5 GAI-IN
+$1 ''                 '    /    .'
+X1011.6 GAI.+
+X1011.7 GAI.-
+X1012.0 ERS.M
+X1012.1 M85-FN
+$1 ''                 'M85'
+X1012.2 +X.M
+X1012.3 -X.M
+X1012.4 *ESP
+X1012.5 +Y.M
+X1012.6 -Y.M
+X1012.7 RT.M
+X1013.0 *DEC1
+X1013.1 *DEC2
+X1013.2 *DEC3
+X1013.3 HX.M
+X1013.4 HY.M
+X1013.5 H.MP2
+$1 ''                 '                 -2'
+X1013.6 CL.HND
+X1013.7 HZ.M
+Y1000.0 PATN.L
+Y1000.1 ANGL.L
+$1 ''                 '    ,'
+Y1000.2 CIRC.L
+$1 ''                 '    ,'
+Y1000.3 CONR.L
+Y1001.0 POKT.L
+Y1001.1 POS.L
+Y1001.2 PLAY.L
+Y1001.3 MEN.L
+Y1002.0 SAID.L
+Y1002.1 LIMT.L
+Y1002.2 ARA.L
+Y1002.3 ANA.L
+Y1003.0 SFR.L
+Y1003.1 SRV.L
+Y1003.2 BR.L
+Y1004.0 HIS.L
+Y1004.1 AFL.L
+Y1004.2 MLK.L
+Y1004.3 ZNG.L
+Y1005.0 SBK.L
+Y1005.1 OPS.L
+Y1005.2 BDT1.L
+Y1005.3 DRN.L
+Y1006.0 CL.H-L
+Y1006.1 M30.L
+Y1006.2 ETC.L
+Y1006.3 CLX-L
+Y1008.0 SP.SFR
+$1 ''                 '          MG-SW'
+Y1008.1 SP.SRV
+Y1008.2 Y.ERS
+Y1008.3 Y.CL
+Y1008.4 Y.TCS
+Y1008.5 Y.TDS
+Y1008.6 Y.TDC
+Y1008.7 Y.BZ
+Y1009.0 Y.POFF
+Y1009.1 Y.APL
+Y1009.2 Y.ETC1
+Y1009.3 Y.BK-L
+Y1009.4 SP.BR
+Y1009.5 DRN-L
+Y1009.6 PRS.L
+$1 ''                 '           STOP/END'
+Y1009.7 AL.L
+Y1010.0 Y.LUB
+$1 ''                 '          PUMP'
+Y1010.1 M85.ST
+$1 ''                 'M85'
+Y1010.2 4-ESP
+Y1010.3 ZPX.L
+Y1010.4 ZPY.L
+Y1010.5 ZPZ.L
+Y1011.0 M21-ST
+Y1011.1 M22-ST
+Y1011.2 SV.AIR
+Y1011.3 M85.AR
+$1 ''                 'M85            -'
+Y1012.6 STRT.L
+Y1012.7 SPL.L
+Y1013.4 HX.L
+$1 ''                 '     (       )      (      )'
+Y1013.5 HY.L
+$1 ''                 '     (       )      (      )'
+Y1013.6 GAI.L1
+$1 ''                 '              -           -LB'
+Y1013.7 HZ.L
+F0000.4 SPL
+F0000.5 STL
+F0000.6 SA
+F0001.0 AL
+F0001.1 RST
+F0001.2 BAL
+F0001.3 DEN
+F0001.5 TAP
+F0001.7 MA
+F0002.1 RPDO
+F0002.4 SRNMV
+F0002.7 MDRN
+F0003.0 M.INC
+F0003.1 M.HNDL
+F0003.2 M.JOG
+$1 ''                 '              (JOG)'
+F0003.3 M.MDI
+$1 ''                 '              (MDI)'
+F0003.4 M.RMT
+$1 ''                 '              (RMT)'
+F0003.5 M.MEM
+$1 ''                 '              (MEM)'
+F0003.6 M.EDT
+$1 ''                 '              (EDIT)'
+F0003.7 MTCHIN
+$1 ''                 'TEACH IN JOG(        )'
+F0004.0 M.BDT1
+F0004.1 M.MLK
+F0004.3 M.SBK
+F0004.5 M.REF
+F0007.0 MF
+F0007.2 SF
+F0007.3 TF
+F0009.4 DM30
+F0009.5 DM02
+F0009.6 DM01
+F0009.7 DM00
+F0034.0 GR10
+F0034.1 GR20
+F0036.0 R01O
+F0036.1 R02O
+F0036.2 R03O
+F0036.3 R04O
+F0036.4 R05O
+F0036.5 R06O
+F0036.6 R07O
+F0036.7 R08O
+F0037.0 R09O
+F0037.1 R10O
+F0037.2 R11O
+F0037.3 R12O
+F0066.2 FEED-0
+$1 ''                 '         0'
+F0075.6 KEY0
+$1 ''                 'KEY0'
+F0094.0 ZP1
+$1 ''                 '    REF'
+F0094.1 ZP2
+$1 ''                 '    REF'
+F0094.2 ZP3
+$1 ''                 '    REF'
+F0094.3 ZP4
+$1 ''                 '    REF'
+F0096.0 ZP21
+$1 ''                 '      2REF'
+F0096.1 ZP22
+$1 ''                 '      2REF'
+F0096.2 ZP23
+$1 ''                 '      2REF'
+F0102.0 MV1=X
+F0102.1 MV2=Y
+F0102.2 MV3=Z
+F0104.0 INP1:X
+$1 ''                 'IN-POSITION CHECK:X STOP=1'
+F0104.1 INP2:Y
+$1 ''                 'IN-POSITION CHECK:Y STOP=1'
+F0106.0 MVD1=X
+$1 ''                 '                "-"        = 1'
+F0106.1 MVD2=Y
+$1 ''                 '                "-"        = 1'
+F0106.2 MVD3=Z
+$1 ''                 '                "-"        = 1'
+F0108.0 MMI1
+F0108.1 MMI2
+F0108.3 MMI4
+G0004.3 FIN
+G0005.6 AFL
+G0006.0 SRN
+G0006.2 *ABSM
+G0006.4 OVC
+G0007.2 ST
+G0007.5 *FLWU
+$1 ''                 '      -'
+G0007.6 EXLM
+$1 ''                 '                     LIMIT'
+G0007.7 RLSOT
+G0008.0 *IT
+$1 ''                 '                  ( 0=     )'
+G0008.4 *ESP-G
+$1 ''                 '               (       1=ON)'
+G0008.5 *SP
+G0008.6 RRW
+$1 ''                 'RESET&REWINDE'
+G0008.7 ERS
+G0009.0 PN1
+G0009.1 PN2
+G0009.2 PN4
+G0009.3 PN8
+G0010.0 *JV0
+G0010.1 *JV1
+G0010.2 *JV2
+G0010.3 *JV3
+G0010.4 *JV4
+G0010.5 *JV5
+G0010.6 *JV6
+G0010.7 *JV7
+G0011.0 *JV8
+G0011.1 *JV9
+G0011.2 *JV10
+G0011.3 *JV11
+G0011.4 *JV12
+G0011.5 *JV13
+G0011.6 *JV14
+G0011.7 *JV15
+G0012.0 *FV0
+G0012.1 *FV1
+G0012.2 *FV2
+G0012.3 *FV3
+G0012.4 *FV4
+G0012.5 *FV5
+G0012.6 *FV6
+G0012.7 *FV7
+G0014.0 ROV1
+G0014.1 ROV2
+G0016.7 F1D
+G0018.0 HS1A
+G0018.1 HS1B
+G0018.2 HS1C
+G0018.3 HS1D
+G0018.4 HS2A
+G0018.5 HS2B
+G0019.0 HS3A
+$1 ''                 '                        -A'
+G0019.1 HS3B
+$1 ''                 '                        -B'
+G0019.2 HS3C
+G0019.3 HS3D
+G0019.4 MP1
+G0019.5 MP2
+G0019.7 RT
+G0020.0 HS4A
+$1 ''                 '                         -A'
+G0020.1 HS4B
+$1 ''                 '                         -B'
+G0020.2 HS4C
+$1 ''                 '                         -C'
+G0020.3 HS4D
+$1 ''                 '                         -D'
+G0023.4 HDLF
+$1 ''                 '              - "1"=HDL'
+G0029.4 SAR
+G0029.6 *SSTP
+G0030.0 SOV0
+G0030.1 SOV1
+G0030.2 SOV2
+G0030.3 SOV3
+G0030.4 SOV4
+G0030.5 SOV5
+G0030.6 SOV6
+G0030.7 SOV7
+G0032.0 R01I
+G0032.1 R02I
+G0032.2 R03I
+G0032.3 R04I
+G0032.4 R05I
+G0032.5 R06I
+G0032.6 R07I
+G0032.7 R08I
+G0033.0 R09I
+G0033.1 R10I
+G0033.2 R11I
+G0033.3 R12I
+G0033.5 SGN
+G0033.6 SSIN
+G0033.7 SIND
+G0041.0 HS1IA
+G0041.1 HS1IB
+G0041.4 HS2IA
+G0041.5 HS2IB
+G0042.0 HS3IA
+G0042.1 HS3IB
+G0043.0 MD1
+G0043.1 MD2
+G0043.2 MD4
+G0043.5 DNCI
+G0043.7 ZRN
+G0044.0 BDT1
+G0044.1 MLK
+G0046.1 SBK
+G0046.3 KEY1
+G0046.4 KEY2
+G0046.5 KEY3
+G0046.6 KEY4
+G0046.7 DRN
+G0061.0 RG.TAP
+$1 ''                 'RIGID TAP-ON'
+G0075.2 *FLWU3
+$1 ''                 '    .'
+G0086.0 +JG
+G0086.1 -JG
+G0086.2 +JA
+G0086.3 -JA
+G0100.0 +J1
+G0100.1 +J2
+G0100.2 +J3
+$1 ''                 '            .'
+G0100.3 +J4
+G0102.0 -J1
+G0102.1 -J2
+G0102.2 -J3
+G0102.3 -J4
+G0106.0 MI1
+G0106.1 MI2
+G0106.3 MI4
+G0108.2 MLK3
+$1 ''                 '    .'
+G0110.0 +LM1
+G0110.1 +LM2
+G0110.2 +LM3
+G0112.0 -LM1
+G0112.1 -LM2
+G0112.2 -LM3
+G0114.0 *+L1
+$1 ''                 '+X JIKU'
+G0114.1 *+L2
+$1 ''                 '+Y JIKU'
+G0114.2 *+L3
+$1 ''                 '+Z JIKU'
+G0114.3 *+L4
+$1 ''                 '+4 JIKU'
+G0116.0 *-L1
+$1 ''                 '-X JIKU'
+G0116.1 *-L2
+$1 ''                 '-Y JIKU'
+G0116.2 *-L3
+$1 ''                 '-Z JIKU'
+G0116.3 *-L4
+$1 ''                 '-4 JIKU'
+G0124.2 DTCH3
+G0126.0 SVF1
+$1 ''                 '    .'
+G0126.1 SVF2
+$1 ''                 '    .'
+G0126.2 SVF3
+$1 ''                 '    .'
+G0130.0 *IT1
+$1 ''                 '    .'
+G0130.1 *IT2
+$1 ''                 '    .'
+G0130.2 *IT3
+$1 ''                 '    .'
+G0132.0 +MIT1
+G0132.1 +MIT2
+G0132.2 +MIT3
+G0134.0 -MIT1
+G0134.1 -MIT2
+G0134.2 -MIT3
+R0000.0 EMR1
+R0000.1 EMR2
+R0000.2 SP.R
+$1 ''                 'FEED-HOLD'
+R0000.3 MST
+R0000.4 ESP.R
+R0000.5 RST.R
+$1 ''                 '        RESET'
+R0000.6 SPJ.R
+$1 ''                 '    .'
+R0000.7 SPJ.RR
+$1 ''                 '    .'
+R0001.0 BZ.SP1
+R0001.1 RST.R2
+$1 ''                 '        RESET'
+R0001.2 BZ.SP2
+R0001.3 EMR3
+R0001.4 BZ.SP3
+R0001.5 JOG.HI
+R0001.6 JOG.RR
+R0001.7 SPKEEP
+R0002.0 AUTO.R
+R0002.1 HR1
+$1 ''                 'JOG/HANDLE'
+R0002.2 HR2
+$1 ''                 'HANDLE'
+R0002.3 HR3
+$1 ''                 'INC-STEP'
+R0002.4 HR4
+R0002.5 HR5
+R0002.6 HR6
+R0002.7 JOG.RM
+R0003.0 L.XY
+R0003.1 L.Z
+R0003.2 INT.XY
+R0003.3 INT.Z
+R0003.4 ZRNCON
+$1 ''                 'REFERENCE CONDITION'
+R0003.5 +X.R
+$1 ''                 '+X.FEED RELAY'
+R0003.6 -X.R
+R0003.7 -X.TR
+R0004.0 L.INTR
+$1 ''                 '          -INT'
+R0004.1 L.INT1
+$1 ''                 '          -INT     -'
+R0004.3 DRN.TR
+$1 ''                 '           SBK'
+R0004.4 +Y.R
+R0004.5 +Y.TR
+R0004.6 -Y.R
+R0004.7 -Y.TR
+R0005.0 EDIT.M
+$1 ''                 '          .       ( FF-NO.2 )'
+R0005.1 MDI.M
+$1 ''                 '      .           ( FF-NO.1 )'
+R0005.2 MEM.M
+$1 ''                 '        .         ( FF-NO.3 )'
+R0005.3 ACT.RR
+$1 ''                 '          .JOG'
+R0005.4 +Z.R
+R0005.5 +Z.TR
+R0005.6 -Z.R
+R0005.7 -Z.TR
+R0006.0 ZPX.R
+R0006.1 ZPY.R
+R0006.2 ZPZ.R
+R0006.3 ZP4.R
+R0006.4 ZRN.OK
+R0006.7 ZRN.SR
+R0007.0 ZRN.ST
+R0007.1 TM.ZRY
+$1 ''                 '                           -Y'
+R0007.2 TM.ZRX
+$1 ''                 '                           -X'
+R0007.3 TR.BZ
+R0007.4 TR.BZR
+R0007.5 TR.ARM
+$1 ''                 '                     .'
+R0007.6 TR.PUL
+$1 ''                 '              .'
+R0007.7 TR.PSW
+R0008.0 ST.ST
+R0008.1 ST.R
+R0008.2 ST.O
+R0008.3 JOG.R
+R0008.4 RT.R
+R0008.5 OV.LMT
+$1 ''                 'OVERRIDE.LIMIT'
+R0008.6 OIL.TR
+$1 ''                 '    .'
+R0008.7 FLT-TR
+$1 ''                 '      .            .        TR'
+R0009.0 MF.R
+R0009.1 STEPZ1
+R0009.2 STEPZ2
+R0009.3 STP.F1
+R0009.4 STP.F2
+R0009.5 STP.+Z
+R0009.6 STP.TR
+R0009.7 STEP-Z
+R0010.0 JOG.M
+$1 ''                 '      .           ( FF-NO.4 )'
+R0010.1 JOG.K1
+$1 ''                 '    .                     K-1'
+R0010.2 JOG.K2
+$1 ''                 '    .                     K-2'
+R0010.3 JOG.K3
+$1 ''                 '    .                     K-3'
+R0011.0 GAI.AA
+$1 ''                 '          .        -SW.'
+R0011.1 GAI.TR
+$1 ''                 '          .    -'
+R0011.2 GAI.ST
+$1 ''                 '          .'
+R0011.3 GAI.SR
+$1 ''                 '          .    -        CUT'
+R0011.4 PBST.R
+R0011.5 ST1
+R0012.0 M01.RO
+R0012.1 PR.SP
+R0012.2 PR.END
+R0012.3 ERSKIL
+R0012.4 M30KIL
+$1 ''                 'M30'
+R0012.5 OT.RST
+$1 ''                 '                        -RESET'
+R0012.6 PR.ED1
+R0012.7 PR.ED2
+R0013.0 FIN.R
+$1 ''                 '          (FIN)'
+R0013.1 TM.FIN
+$1 ''                 '          KILL'
+R0013.2 FIN.2R
+$1 ''                 '                   -'
+R0013.3 FIN.3R
+$1 ''                 '                   -'
+R0013.4 FIN.4R
+$1 ''                 '                   -'
+R0013.5 FIN.5R
+$1 ''                 '                   -'
+R0014.0 GR.CK
+$1 ''                 '        .'
+R0014.2 LOW.CK
+$1 ''                 '        .'
+R0014.3 HIGHCK
+$1 ''                 '        .'
+R0014.4 JOG.HR
+$1 ''                 '    .'
+R0014.5 ORICON
+$1 ''                 'SP.ORI CONDITION'
+R0014.6 SP.ORR
+$1 ''                 'SP.ORI INTERVAL'
+R0015.0 SPK
+$1 ''                 'FEED-HOLD'
+R0015.1 TM.SPR
+R0015.2 SPK.ST
+R0015.3 S.OFR
+R0015.4 S.OF
+R0015.5 CW.ST
+R0015.6 CCW.ST
+R0015.7 NOTSPK
+$1 ''                 '            .'
+R0016.0 JOG.SB
+R0016.1 JOG.CW
+R0016.2 JOGCCW
+R0016.3 JOG.ST
+$1 ''                 '            -'
+R0016.5 AUT.ST
+$1 ''                 '            -'
+R0017.0 SPI-ST
+$1 ''                 '            -R (            )'
+R0017.1 BK.OF
+R0017.2 TM.BK
+R0017.3 T.LOW
+$1 ''                 '     LOW GEAR'
+R0017.4 T.HIGH
+$1 ''                 '     HIGH GEAR'
+R0017.5 M05.FN
+$1 ''                 'M05-FIN'
+R0017.6 SFR.ST
+R0017.7 SRV.ST
+R0018.0 CW.O
+R0018.1 CW.K
+R0018.2 CCW.O
+R0018.3 CCW.K
+R0018.4 AXX+.R
+$1 ''                 '      .'
+R0018.5 AXY+.R
+$1 ''                 '      .'
+R0018.6 AXZ+.R
+$1 ''                 '      .'
+R0018.7 AXA+.R
+$1 ''                 '    .'
+R0019.0 KEYST1
+$1 ''                 'PRG                    1'
+R0019.1 KEYST2
+$1 ''                 'PRG                    2'
+R0019.2 AL.RR
+R0019.3 FLCK.O
+R0019.4 FLCKR
+$1 ''                 '                       F/F-0'
+R0019.5 FLCKR2
+$1 ''                 '                       F/F-2'
+R0019.6 FEED.S
+$1 ''                 '    .    /    .'
+R0019.7 FLCKR1
+$1 ''                 '                       F/F-1'
+R0020.1 TM.LO
+R0020.2 LO.R
+R0020.3 TM.L1
+R0020.4 TM.L2
+R0020.5 LO.CUP
+R0020.6 CL.ST1
+$1 ''                 '                       M08'
+R0020.7 CL.ST2
+$1 ''                 '                       PB.M'
+R0021.0 TD.R
+R0021.1 TM.DC
+R0021.2 TD.HR
+R0021.3 TD.TMR
+$1 ''                 '        .'
+R0021.4 R.TD
+$1 ''                 '          .'
+R0021.5 R.TC
+$1 ''                 '          .'
+R0021.6 TM.AIR
+$1 ''                 '    .'
+R0021.7 AIRKIL
+$1 ''                 '    .'
+R0022.0 LOW.GR
+$1 ''                 '    .'
+R0022.1 HIGHGR
+$1 ''                 '    .'
+R0022.2 GR.STP
+$1 ''                 '    .'
+R0022.3 TMGRCK
+R0022.4 TM.STP
+$1 ''                 '          .'
+R0022.5 TMGCK2
+R0022.6 SPS.OR
+R0022.7 TM.SOF
+$1 ''                 '            .'
+R0023.0 GR.MIS
+$1 ''                 '        .'
+R0023.1 GR.INT
+$1 ''                 '              -'
+R0023.2 MIS.LO
+R0023.3 MIS.HI
+R0023.4 MIS.TM
+$1 ''                 '                             -'
+R0023.5 MIS.ST
+R0023.6 NEU.ST
+$1 ''                 '    .'
+R0023.7 SP.ORI
+$1 ''                 '    .                   START'
+R0024.0 MID.R
+$1 ''                 '    .'
+R0024.1 MID.CK
+$1 ''                 '    .'
+R0024.2 MID.OF
+$1 ''                 '    .'
+R0024.3 GH.MR
+R0024.4 GL.MR
+R0024.5 TM.MID
+$1 ''                 '                       KILL'
+R0024.6 MID.HP
+$1 ''                 'HIGH G.'
+R0024.7 MID.HT
+$1 ''                 'HIGH G.'
+R0025.6 LOG.TM
+R0025.7 HIG.TM
+R0026.0 DRN.MR
+R0026.1 F/F.A
+$1 ''                 'F/F       :A'
+R0026.2 F/F.B
+$1 ''                 'F/F       :B'
+R0026.4 HOK.KR
+$1 ''                 '    .'
+R0026.5 HOKKIL
+$1 ''                 '        .'
+R0026.6 H4.R1
+$1 ''                 '    .'
+R0026.7 H4.R2
+$1 ''                 '    .'
+R0027.0 SF.R
+R0027.3 TF.R
+R0028.0 END.T0
+R0028.1 END.T1
+R0028.2 END.T2
+R0028.3 END.T3
+R0028.4 ABS.ST
+R0028.5 ABS.R
+R0028.6 PN.R
+R0029.1 LMT.50
+R0029.2 LMT100
+R0029.4 ROV25R
+$1 ''                 '                     25%'
+R0029.5 ROV50R
+$1 ''                 '                     50%'
+R0029.6 ROV10R
+$1 ''                 '                     100%    -'
+R0030.0 M00.R
+$1 ''                 '                          00'
+R0030.1 M01.R
+$1 ''                 '                          01'
+R0030.2 M02.R
+$1 ''                 '                          02'
+R0030.3 M30.R
+$1 ''                 '                          30'
+R0031.0 M03.R
+R0031.1 M04.R
+R0031.2 M05.R
+R0031.3 M06.R
+R0031.4 M07.R
+R0031.5 M08.R
+R0031.6 M09.R
+R0031.7 M10.R
+R0032.0 LUBTM1
+R0032.1 LUBTM2
+R0033.0 M19.SR
+R0033.2 M21.R
+$1 ''                 'M21              FIN     START'
+R0033.3 M22.R
+$1 ''                 'M22              FIN     START'
+R0033.4 M23.R
+$1 ''                 'M23              FIN      STOP'
+R0033.7 M26.R
+R0034.0 M27.R
+R0034.1 M28.R
+R0034.2 M29.R
+R0034.7 M34.R
+R0035.0 M35.R
+R0035.1 M36.R
+R0035.2 M37.R
+R0035.3 M38.R
+R0035.4 M39.R
+R0036.1 M44.R
+R0036.2 M45.R
+R0036.5 M48.R
+R0036.6 M49.R
+R0037.0 M51.R
+R0037.1 M52.R
+R0039.3 M70.R
+$1 ''                 'M70     FIN    START'
+R0039.4 M71.R
+$1 ''                 'M71'
+R0039.5 M72.R
+$1 ''                 'M72'
+R0039.6 M73.R
+$1 ''                 'M73'
+R0039.7 M74.R
+$1 ''                 'M74'
+R0040.0 M75.R
+$1 ''                 'M75'
+R0040.1 M76.R
+$1 ''                 'M76'
+R0040.5 M80.R
+R0040.6 M81.R
+R0040.7 M82.R
+R0041.0 M83.R
+R0041.1 M84.R
+R0041.2 M85.R
+$1 ''                 'M85     FIN     START'
+R0041.3 M86.R
+R0041.4 M87.R
+$1 ''                 'M87       ON'
+R0041.5 M88.R
+R0041.6 M89.R
+$1 ''                 'M89'
+R0045.0 M05.R1
+$1 ''                 'SPINDLE.STOP'
+R0045.1 M06.R1
+$1 ''                 'TOOL CANGE M06'
+R0045.2 M07.R1
+R0045.3 M08.R1
+R0045.4 M09.R1
+$1 ''                 '     OFF M09'
+R0045.5 M10.R1
+R0045.6 M89.R1
+R0045.7 M19.RR
+$1 ''                 'ORIENTED.SPINDLE STOP'
+R0046.0 M19.R2
+$1 ''                 '    .          -       M19.R'
+R0046.1 M19MIS
+$1 ''                 '    .          -'
+R0046.4 M34.RR
+R0046.5 M39.RR
+R0046.6 M52.KR
+R0046.7 M45.RR
+R0048.1 M81.RK
+R0048.2 M82.RK
+R0048.3 M83.RK
+R0048.4 M84.RK
+R0049.4 M84KIL
+R0050.0 SPM.00
+R0050.1 SPM.01
+R0050.2 SPM.02
+R0050.3 SPM.03
+R0050.4 SPM.04
+R0050.5 SPM.05
+R0050.6 JOG.DD
+R0050.7 JOG.RD
+R0051.0 SP..00
+R0051.1 SP..32
+$1 ''                 '          32RPM'
+R0051.2 SP..40
+$1 ''                 '40 RPM'
+R0051.3 SP..50
+$1 ''                 '50 RPM'
+R0051.4 SP..63
+$1 ''                 '63 RPM'
+R0051.5 SP..80
+$1 ''                 '80 RPM'
+R0051.6 SP.100
+$1 ''                 '100 RPM'
+R0051.7 SP.125
+$1 ''                 '125 RPM'
+R0052.0 SP.160
+$1 ''                 '160 RPM'
+R0052.1 SP.200
+$1 ''                 '200 RPM'
+R0052.2 SP.250
+$1 ''                 '250 RPM'
+R0052.3 SP.315
+$1 ''                 '315 RPM'
+R0052.4 SP.400
+$1 ''                 '400 RPM'
+R0052.5 SP.500
+$1 ''                 '500 RPM'
+R0052.6 SP.630
+$1 ''                 '630 RPM'
+R0052.7 SP.800
+$1 ''                 '800 RPM'
+R0053.0 SP1000
+$1 ''                 '1000 RPM'
+R0053.1 SP1250
+$1 ''                 '1250 RPM'
+R0053.2 SP1600
+$1 ''                 '1600 RPM'
+R0053.3 SP2000
+$1 ''                 '2000 RPM'
+R0053.4 SP2500
+$1 ''                 '2500 RPM'
+R0053.5 SP2800
+$1 ''                 '2800 RPM'
+R0057.0 G.IN-1
+$1 ''                 '               INPUT-1'
+R0057.1 G.IN-2
+$1 ''                 '               INPUT-2'
+R0057.2 G.INT
+R0057.3 G.INT2
+$1 ''                 '           INT2'
+R0057.4 G.INKL
+$1 ''                 '               INT-KILL'
+R0057.5 G.INT3
+$1 ''                 '           INT3'
+R0058.0 PATN.R
+R0058.1 ANGL.R
+$1 ''                 '    .'
+R0058.2 CIRC.R
+R0058.3 CONR.R
+R0058.4 POKT.R
+R0058.5 ANA.R
+R0058.6 MEN.R
+R0058.7 SAID.R
+R0059.0 LIMT.R
+R0059.1 ARA.R
+R0059.2 POS.R
+R0059.3 R.PLAY
+R0059.4 ZRN.R
+R0059.5 ETC3.R
+$1 ''                 '               TEST-R'
+R0059.6 RST.R0
+$1 ''                 '            .'
+R0059.7 ST.KIL
+$1 ''                 '            .'
+R0060.0 SPJ.50
+$1 ''                 '    .        50%'
+R0060.1 SPJ.60
+$1 ''                 '60%'
+R0060.2 SPJ.70
+$1 ''                 '70%'
+R0060.3 SPJ.80
+$1 ''                 '80%'
+R0060.4 SPJ.90
+$1 ''                 '90%'
+R0060.5
+$1 ''                 '100%(R310.0)'
+R0060.6 SPJ110
+$1 ''                 '110%'
+R0060.7 SPJ120
+$1 ''                 '120%'
+R0068.0 SJ.50R
+$1 ''                 '                          50'
+R0068.1 SJ.60R
+$1 ''                 '60'
+R0068.2 SJ.70R
+$1 ''                 '70'
+R0068.3 SJ.80R
+$1 ''                 '80'
+R0068.4 SJ.90R
+$1 ''                 '90'
+R0068.5 SJ100R
+$1 ''                 '100'
+R0068.6 SJ110R
+$1 ''                 '110'
+R0068.7 SJ120R
+$1 ''                 '120'
+R0069.0 SJMUL1
+$1 ''                 'JOG.SPINDLE    OVERRIDE'
+R0069.1 SJDIV1
+R0069.2 SJMUL2
+R0069.3 SJ.LMT
+R0069.4 SJ.LM-
+R0069.5 SJ.LM+
+R0070.0 SPD.11
+$1 ''                 '                   -11'
+R0070.1 SPD.12
+R0070.2 SPD.14
+R0070.3 SPD.18
+R0070.4 SPD.21
+R0070.5 SPD.22
+R0070.6 SPD.24
+R0070.7 SPD.28
+R0071.0 SPD.31
+R0071.1 SPD.32
+R0071.2 SPD.34
+R0071.3 SPD.38
+R0071.4 SPD.41
+R0071.5 SPD.42
+R0071.6 SPD.44
+R0071.7 SPD.48
+R0072.0 SPE.11
+$1 ''                 '                   -11'
+R0072.1 SPE.12
+R0072.2 SPE.14
+R0072.3 SPE.18
+R0072.4 SPE.21
+R0072.5 SPE.22
+R0072.6 SPE.24
+R0072.7 SPE.28
+R0073.0 SPE.31
+R0073.1 SPE.32
+R0073.2 SPE.34
+R0073.3 SPE.38
+R0073.4 SPE.41
+R0073.5 SPE.42
+R0073.6 SPE.44
+R0073.7 SPE.48
+R0074.0 DISPL0
+R0074.1 DISPL1
+R0074.2 DISPL2
+R0074.3 DISPL3
+R0074.4 DISPL4
+R0074.5 DISPL5
+R0074.6 DISPL6
+R0074.7 DISPL7
+R0075.0 DISPH0
+R0075.1 DISPH1
+R0075.2 DISPH2
+R0075.3 DISPH3
+R0075.4 DISPH4
+R0075.5 DISPH5
+R0075.6 DISPH6
+R0075.7 DISPH7
+R0076.0 SOV.50
+$1 ''                 '          50%'
+R0076.1 SOV.60
+$1 ''                 '60%'
+R0076.2 SOV.70
+$1 ''                 '70%'
+R0076.3 SOV.80
+$1 ''                 '80%'
+R0076.4 SOV.90
+$1 ''                 '90%'
+R0076.5 SOV100
+$1 ''                 '100%'
+R0076.6 SOV110
+$1 ''                 '110%'
+R0076.7 SOV120
+$1 ''                 '120%'
+R0080.0 SPS.LO
+R0080.1 SPS.HI
+R0081.0 JF.00
+$1 ''                 '                   -0'
+R0081.1 JF.15
+$1 ''                 '                   -15'
+R0081.2 JF.20
+$1 ''                 '                   -20'
+R0081.3 JF.25
+$1 ''                 '                   -25'
+R0081.4 JF.30
+$1 ''                 '                   -30'
+R0081.5 JF.40
+$1 ''                 '                   -40'
+R0081.6 JF.50
+$1 ''                 '                   -50'
+R0081.7 JF.63
+$1 ''                 '                   -63'
+R0082.0 JF.80
+$1 ''                 '                   -80'
+R0082.1 JF.100
+$1 ''                 '                   -100'
+R0082.2 JF.125
+$1 ''                 '                   -125'
+R0082.3 JF.160
+$1 ''                 '                   -160'
+R0082.4 JF.200
+$1 ''                 '                   -200'
+R0082.5 JF.250
+$1 ''                 '                   -250'
+R0082.6 JF.300
+$1 ''                 '                   -300'
+R0082.7 JF.400
+$1 ''                 '                   -400'
+R0083.0 JF.500
+$1 ''                 '                   -500'
+R0083.1 JF.630
+$1 ''                 '                   -630'
+R0083.2 JF.800
+$1 ''                 '                   -800'
+R0083.3 JF1000
+$1 ''                 '                   1000'
+R0083.4 JF1250
+$1 ''                 '                   1250'
+R0083.5 JF1600
+$1 ''                 '                   1600'
+R0083.6 JF2000
+$1 ''                 '                   2000'
+R0083.7 JF2500
+$1 ''                 '                   2500'
+R0084.0 JR.0
+$1 ''                 '                       .00'
+R0084.1 JR.1
+$1 ''                 '                       .01'
+R0084.2 JR.2
+$1 ''                 '                       .02'
+R0084.3 JR.3
+$1 ''                 '.03'
+R0084.4 JR.4
+$1 ''                 '                       .04'
+R0084.5 JR.5
+$1 ''                 '.05'
+R0084.6 JR.6
+$1 ''                 '                       .06'
+R0084.7 JR.7
+$1 ''                 '.07'
+R0085.0 JR.8
+$1 ''                 '                       .08'
+R0085.1 JR.9
+$1 ''                 '.09'
+R0085.2 JR.10
+$1 ''                 '                       .10'
+R0085.3 JR.11
+$1 ''                 '.11'
+R0085.4 JR.12
+$1 ''                 '                       .12'
+R0085.5 JR.13
+$1 ''                 '                       .13'
+R0085.6 JR.14
+R0085.7 JR.15
+R0086.0 JP.0
+R0086.1 JP.1
+R0086.2 JP.2
+R0086.3 JP.3
+R0086.4 JP.4
+R0086.5 JP.5
+R0086.6 JP.6
+R0086.7 JP.7
+R0087.0 JP.8
+R0087.1 JP.9
+R0087.2 JP.10
+R0087.3 JP.11
+R0087.4 JP.12
+R0087.5 JP.13
+R0087.6 JP.14
+R0087.7 JP.15
+R0088.0 JN.0
+R0088.1 JN.1
+$1 ''                 '                      10'
+R0088.2 JN.2
+$1 ''                 '20'
+R0088.3 JN.3
+$1 ''                 '30'
+R0088.4 JN.4
+$1 ''                 '40'
+R0088.5 JN.5
+$1 ''                 '50'
+R0088.6 JN.6
+$1 ''                 '60'
+R0088.7 JN.7
+$1 ''                 '70'
+R0089.0 JN.8
+$1 ''                 '80'
+R0089.1 JN.9
+$1 ''                 '90'
+R0089.2 JN.10
+$1 ''                 '100'
+R0089.3 JN.11
+$1 ''                 '110'
+R0089.4 JN.12
+$1 ''                 '120'
+R0089.5 JN.13
+$1 ''                 '130'
+R0089.6 JN.14
+$1 ''                 '140'
+R0089.7 JN.15
+$1 ''                 '                     150'
+R0090.0 ROV.00
+R0090.1 ROV.10
+R0090.2 ROV.20
+R0090.3 ROV.30
+R0090.4 ROV.40
+R0090.5 ROV.50
+R0090.6 ROV.60
+R0090.7 ROV.70
+R0091.0 ROV.80
+R0091.1 ROV.90
+R0091.2 ROV100
+R0091.3 ROV110
+R0091.4 ROV120
+R0091.5 ROV130
+R0091.6 ROV140
+R0091.7 ROV150
+R0092.0 FJDIV0
+R0092.1 FJDIV1
+R0092.2 FJDIV2
+R0092.3 FJSUB1
+R0092.6 F-OV.1
+$1 ''                 '                    -1'
+R0092.7 F-OV.2
+$1 ''                 '                    -2'
+R0093.4 SPADD0
+R0093.5 SPADD1
+R0093.6 SPADD2
+R0093.7 SPADD3
+R0100.0 ATS.7
+R0100.1 ATS.1
+R0100.2 ATS.2
+R0100.3 ATS.3
+R0100.4 ATS.4
+R0100.5 ATS.5
+R0100.6 ATS.6
+R0100.7 ATS.8
+R0101.0 ATS.9
+R0101.1 ATS.10
+R0101.2 ATS.11
+R0101.3 ATS.12
+R0101.4 ATS.13
+R0101.5 ATS.14
+R0101.6 ATS.15
+R0101.7 ATS.16
+R0102.0 ATS.17
+R0102.1 ATS.18
+R0102.2 ATS.19
+R0102.3 ATS.20
+R0102.4 ATS.21
+R0102.5 ATS.22
+R0102.6 ATS.23
+R0102.7 ATS.24
+R0103.0 ATS.25
+R0103.2 ZP2.CK
+R0103.3 JOG.CK
+R0103.4 ORG.CK
+R0103.5 AT=ESP
+R0103.7 ATS.00
+R0104.0 AT.ORG
+R0104.1 AT.RST
+R0104.2 AT.AUT
+R0104.3 ATC.AT
+R0104.4 AT.OFF
+R0104.5 AT.SEL
+R0104.6 AT.CAN
+R0104.7 AT.REN
+R0105.0 AT.CYC
+R0105.1 STP.ST
+R0105.3 SQ.SET
+R0105.5 SQ.END
+R0105.6 SQ.FL1
+R0105.7 SQ.FL2
+R0106.0 SQ.ST
+R0106.1 SQ.N1
+R0106.2 SQ.N2
+R0106.3 SQ.N3
+R0107.0 MG.CTR
+R0107.1 MG.CNT
+R0107.2 CNT.R
+R0107.3 CNT.RR
+R0107.5 M.T0
+R0107.6 A.T0
+R0107.7 AT.T0
+R0108.0 M.COIN
+R0108.1 A.COIN
+R0108.2 REN.KL
+R0110.0 MG.STP
+R0110.1 MG.REN
+R0110.2 REN.2
+R0110.3 REN.SR
+R0110.4 REN.ST
+R0110.7 MG.ST
+R0111.0 MG.F
+R0111.1 MG.R
+R0111.2 MG.FC
+R0111.3 MG.F.T
+R0111.5 MG.RC
+R0111.6 MG.R.T
+R0111.7 MG.LSC
+R0112.0 MG.TMA
+R0112.1 MG.TMC
+R0112.2 MG.TMB
+R0113.0 AT.ORI
+R0116.0 AT.AMU
+R0116.2 AT.AMD
+R0116.6 TM.U.A
+R0117.0 AT.FOR
+R0117.2 AT.REV
+R0117.3 SP.QIK
+$1 ''                 '             -R'
+R0117.4 CW.QIK
+$1 ''                 '             -R'
+R0117.5 CCWQIK
+$1 ''                 '             -R'
+R0117.6 QIK.ST
+R0117.7 QIK.1S
+R0118.0 AT.UNC
+R0118.2 AT.CLM
+R0119.0 AT.STR
+R0119.1 AT.FLA
+R0119.2 AT.FLB
+R0119.3 AT.FLC
+R0119.6 FEED.F
+$1 ''                 'L-              -F'
+R0119.7 FEED.D
+$1 ''                 '        .       -D'
+R0120.0 S.PATN
+$1 ''                 '            -ST'
+R0120.1 S.ANGL
+$1 ''                 '    .'
+R0120.2 S.CIRC
+R0120.3 S.CORN
+R0120.4 S.POKT
+R0120.5 S.ETC2
+$1 ''                 '    -2'
+R0120.7 S.MEN
+R0122.0 S.SAID
+R0122.1 S.LIMT
+R0122.2 S.ARA
+R0122.3 S.ANA
+R0123.0 PLY-RE
+$1 ''                 '            -RE  (        )'
+R0123.1 PLY-ST
+$1 ''                 '            -ST  (        )'
+R0123.2 PLY-KI
+$1 ''                 '            -KI  (ERS.M-KILL)'
+R0134.1 M28.RR
+$1 ''                 'RIGID TAP-OFF  (AND G80)'
+R0134.2 M29.RR
+$1 ''                 'RIGID TAP-ON'
+R0134.3 RG.SFN
+$1 ''                 'RIGID TAP      SF-FIN.R'
+R0134.4 M29.TR
+$1 ''                 'RIGID TAP      TIME-ON.R'
+R0140.0 DOGLIM
+R0140.1 RT.KIL
+R0140.2 DOGRST
+R0140.4 DOG.R1
+R0140.5 DOG.R2
+R0140.6 DOG.R3
+R0140.7 DOG.R4
+R0141.0 D.+X
+R0141.1 STOP+X
+R0141.2 D.+XKK
+R0141.3 D.+XKI
+R0142.0 D.-X
+R0142.1 STOP-X
+R0142.2 D.-XKK
+R0142.3 D.-XKI
+R0143.0 D.+Y
+R0143.1 STOP+Y
+R0143.2 D.+YKK
+R0143.3 D.+YKI
+R0144.0 D.-Y
+R0144.1 STOP-Y
+R0144.2 D.-YKK
+R0144.3 D.-YKI
+R0145.0 D.+Z
+R0145.1 STOP+Z
+R0145.2 D.+ZKK
+R0145.3 D.+ZKI
+R0146.0 D.-Z
+R0146.1 STOP-Z
+R0146.2 D.-ZKK
+R0146.3 D.-ZKI
+R0151.0 S.MV1R
+$1 ''                 '                       -SP.MV1'
+R0151.1 S.MV2R
+$1 ''                 'SP.MV2'
+R0151.2 S.MV4R
+$1 ''                 'SP.MV4'
+R0151.3 S.MV8R
+$1 ''                 'SP.MV8'
+R0151.4 S.MVFR
+$1 ''                 'SP.MVF'
+R0152.0 SPS11J
+R0152.1 SPS12J
+R0152.2 SPS14J
+R0152.4 SPS21J
+R0152.5 SPS22J
+R0152.6 SPS24J
+R0152.7 SPS28J
+R0153.0 SPS31J
+R0153.1 SPS32J
+R0153.2 SPS34J
+R0153.3 SPS38J
+R0153.4 SPS41J
+R0153.5 SPS42J
+R0157.4 MD.JOG
+R0157.5 MD.NC
+$1 ''                 'NC'
+R0176.0 SPA.R
+$1 ''                 '      -'
+R0176.1 SPB.R
+R0176.2 SPC.R
+R0180.0 CON.ON
+$1 ''                 '     ON'
+R0180.1 COD.AL
+$1 ''                 '              --ALARM'
+R0180.2 FEED.R
+$1 ''                 'JOG/'
+R0180.3 FEED.V
+$1 ''                 '            /10'
+R0180.4 FEED.C
+R0180.5 FEED.M
+R0180.6 F.RAPD
+R0181.0 JOV1.R
+$1 ''                 '             -1'
+R0181.1 JOV2.R
+$1 ''                 '             -2'
+R0181.2 JOV4.R
+$1 ''                 '             -4'
+R0181.3 JOV8.R
+$1 ''                 '             -8'
+R0181.4 JOVF.R
+$1 ''                 '             -F'
+R0182.0 JF.0R
+$1 ''                 '                    -0R'
+R0182.1 JF.1R
+$1 ''                 '                    -1R'
+R0182.2 JF.2R
+$1 ''                 '                    -2R'
+R0182.3 JF.3R
+$1 ''                 '                    -3R'
+R0184.6 JR.6R
+$1 ''                 'JR.6 SET'
+R0190.0 ROV.1R
+$1 ''                 '                          -1R'
+R0190.1 ROV.2R
+$1 ''                 '                          -2R'
+R0190.2 ROV.4R
+$1 ''                 '                          -3R'
+R0190.3 ROV.8R
+$1 ''                 '                          -4R'
+R0190.4 ROV.FR
+$1 ''                 '-5R'
+R0191.0 OV.INT
+$1 ''                 '                      -INT'
+R0191.1 OV:INT
+R0192.0 ROV-00
+$1 ''                 '                      -INT'
+R0192.1 ROV-01
+R0192.2 ROV-25
+R0192.3 ROV-26
+R0192.4 ROV-51
+R0192.5 ROV-52
+R0193.4 D.MESS
+$1 ''                 'R993.4 MESSAGE'
+R0200.1 ESP.R2
+$1 ''                 'ST             *ESP-G & EMR2:B'
+R0200.2 M00.R0
+$1 ''                 'ST         INT'
+R0200.3 EMR2.R
+$1 ''                 'EMR2-AUX.R'
+R0200.5 TEC-ON
+R0200.6 TEC-IN
+$1 ''                 '            -IN'
+R0200.7 KEY.TR
+R0201.0 INST.R
+$1 ''                 '              . MDI-KEI:RELEY'
+R0201.1 ALTR.R
+$1 ''                 '              . MDI-KEY:RELEY'
+R0201.2 POSI.R
+$1 ''                 '            -R'
+R0201.3 TEC.CT
+$1 ''                 '            -CT CUT "        "'
+R0201.4 TEC.RT
+$1 ''                 '            -RT RAPID "      "'
+R0201.5 RST.T2
+$1 ''                 'EMR2 BZ.SP2-RST TIMER:2'
+R0201.6 RST.T3
+$1 ''                 'EMR3 BZ.SP3-RST TIMER:3'
+R0202.0 EDIT.R
+$1 ''                 'MDI & EDIT MODE'
+R0202.1 PROG.R
+$1 ''                 'MDI & MEMORY &  EDIT MODE'
+R0202.5 HIS.RR
+R0202.7 TECINT
+$1 ''                 '            INT'
+R0203.1 FT.CNG
+R0203.2 RT.CNG
+R0205.0 MDFF.A
+$1 ''                 '          -A'
+R0205.1 MDFF.B
+$1 ''                 '          -B'
+R0205.2 MDFF.C
+$1 ''                 '          -C'
+R0205.3 MDFF.D
+$1 ''                 '          -D'
+R0205.4 MDFF.E
+$1 ''                 '          -E'
+R0206.0 MD11.R
+R0206.1 MD12.R
+R0206.2 MD14.R
+R0206.3 MD18.R
+R0207.0 ST2
+R0207.1 STOK1
+$1 ''                 '                      (GAI)'
+R0207.2 P.STRT
+$1 ''                 '        START'
+R0207.3 REF.BZ
+$1 ''                 '                          -R'
+R0208.0 ST.STR
+$1 ''                 '                   (R-8.0)'
+R0210.2 M85.RR
+R0210.3 M85.KR
+$1 ''                 '       M85'
+R0210.4 M85.BZ
+R0210.5 M85FN3
+R0210.6 M85FN2
+R0210.7 M85FIN
+R0211.1 CUT.AA
+$1 ''                 '    /      -AA'
+R0211.2 CUT.AB
+$1 ''                 '    -A/      -B'
+R0211.3 CUT.BA
+$1 ''                 '    -B/      -A'
+R0211.4 AL.CUT
+$1 ''                 '    /      -ALM'
+R0211.5 CUT.TM
+$1 ''                 '    /      -ATM'
+R0211.6 AL.CBZ
+$1 ''                 '    /      -ALM'
+R0212.0 M01.RR
+$1 ''                 '                OPS.STOP-RR'
+R0215.2 SFR.R
+R0215.4 S.OF-R
+R0215.5 A.SP-I
+$1 ''                 '           /'
+R0215.6 SRV.R
+R0216.0 ZRN.RS
+R0216.1 JOG.RS
+R0216.2 MDI.RS
+R0216.3 MEM.RS
+R0216.4 DNC.RS
+R0216.5 EDT.RS
+R0217.0 BRK.FF
+$1 ''                 '            SW   /'
+R0217.1 BR.FFA
+$1 ''                 '            SW   /'
+R0217.2 BR.FFB
+$1 ''                 '            SW   /'
+R0217.5 CW.KIL
+$1 ''                 '        1'
+R0218.0 ZP2.L
+R0218.1 ZP2.R1
+R0218.2 ZP2.R2
+R0219.2 B-FLK1
+R0219.3 B-KLK2
+R0219.4 B-FLCK
+R0219.5 B2FLCK
+R0219.6 BZ.KIL
+$1 ''                 '          -ALM.GAI-L.SW CENTER'
+R0220.0 PATN.F
+R0220.1 ANA.F
+R0220.2 SP.STP
+$1 ''                 'M02/M30'
+R0223.4 FCK.R1
+$1 ''                 '        CHECK  L-     OK -R1'
+R0223.5 FCK.R2
+$1 ''                 '        CHECK  L-     NOT-R2'
+R0223.6 FCK.R3
+$1 ''                 '        CHECK  L-     2ND-R3'
+R0230.0 M0/01R
+$1 ''                 'M00,M01'
+R0230.1 JOG.MD
+$1 ''                 '        :JOG.MD'
+R0230.2 M.STOP
+$1 ''                 '              .        M00,M06'
+R0235.3 L.STRT
+$1 ''                 '                     START'
+R0236.0 GAI.BB
+$1 ''                 '                     SW.'
+R0236.1 JOG.SP
+$1 ''                 '                             1'
+R0236.2 JOG.ON
+R0236.3 CIRC.1
+$1 ''                 '             -1 KILL'
+R0236.4 CIRC.2
+$1 ''                 '             -2'
+R0236.5 LIMT.1
+$1 ''                 '                       -1 KILL'
+R0236.6 LIMT.2
+$1 ''                 '                       -2'
+R0239.6 AL-ME3
+R0241.0 HS1.ST
+$1 ''                 '                    -1'
+R0241.1 HS2.ST
+$1 ''                 '                    -2'
+R0241.2 HS3.ST
+$1 ''                 '                    -3'
+R0241.4 M87.RR
+$1 ''                 '      ON'
+R0241.5 M88.RR
+$1 ''                 'M88'
+R0245.0 M00.RR
+$1 ''                 'M00,M01                   -R'
+R0245.1 M00.TM
+$1 ''                 'M00.R KILL TIME & ST START-R'
+R0245.2 M00.LS
+$1 ''                 'M00,M01        .L-SW'
+R0245.3 M06.RS
+$1 ''                 'M06'
+R0245.4 M06.RR
+$1 ''                 'M06.RS       SW FIN    -R'
+R0245.5 M06.PS
+$1 ''                 'M06            PB-SW'
+R0245.6 M06.KL
+$1 ''                 'M06                       OK'
+R0245.7 M00.PS
+$1 ''                 'M00,M01        .PBSW'
+R0248.0 M88.TR
+$1 ''                 'M88'
+R0257.4 INT.TR
+R0258.1 ANGL.J
+$1 ''                 '    ,        -J'
+R0258.2 CRCL.J
+$1 ''                 '    ,      -J'
+R0258.3 CORN.J
+$1 ''                 '          -J'
+R0259.5 GAIJ-0
+$1 ''                 '           JOG         -0'
+R0259.6 M08.KR
+R0262.0 CL.RR1
+R0262.1 CL.RR2
+R0262.2 CL.DFD
+R0262.3 CL.RR
+R0262.4 BRK.FA
+R0262.5 BRK.FB
+R0262.6 M30.FA
+R0262.7 M30.FB
+R0263.0 DRN.FB
+R0263.1 AFL.FB
+R0263.2 MLK.FB
+R0263.3 MLK3FB
+R0263.4 SBK.FB
+R0263.5 OPS.FB
+R0263.6 BDT.FB
+R0263.7 HR5.FB
+R0264.0 AZ
+R0264.1 BZ
+R0264.2 CZ
+R0264.3 YY
+R0264.4 XX
+R0264.5 AA
+R0264.6 LL
+R0264.7 BB
+R0265.0 DRN.A
+R0265.1 DRN.B
+R0265.2 DRN.C
+R0265.3 DRN.JJ
+R0265.4 DRN.MA
+R0265.5 DRN.MB
+R0265.6 DRN.MC
+R0265.7 DRN.MM
+R0280.0 SUBB-R
+R0280.1 SUBB-0
+R0280.2 SUBB-T
+R0280.3 SUBB-G
+R0280.5 SUBB-M
+R0280.7 SUBB-A
+R0284.2 JR.2R
+$1 ''                 'JR.2'
+R0284.3 JR.3R
+R0284.4 JR.4R
+R0284.5 JR.5R
+R0285.1 JR.8R
+R0286.0 R.I+JG
+$1 ''                 '        INT'
+R0286.1 R.I-JG
+$1 ''                 '        INT'
+R0286.2 R.S+JG
+$1 ''                 '        INT OFF            OK'
+R0286.3 R.S-JG
+$1 ''                 '        INT OFF            OK'
+R0288.0 SBK.MR
+R0289.0 DNC.MR
+R0290.0 GT.INT
+R0291.0 GAI.MD
+R0292.0 GAIJST
+$1 ''                 '          JOG          MACRO-R'
+R0292.1 K.INSR
+$1 ''                 '              .SW-AL         -'
+R0292.5 ED."R"
+$1 ''                 'GT + "        " = " R "(SIFT)G'
+R0293.0 AL.GIN
+$1 ''                 '          -GAI.SW-AL         -'
+R0293.1 AL.CIN
+$1 ''                 '          -CUT SW-AL         -'
+R0293.4 AL-MES
+R0293.5 AL-ME2
+R0300.0 R01I.I
+R0300.1 R02I.I
+R0300.2 R03I.I
+R0300.3 R04I.I
+R0300.4 R05I.I
+R0300.5 R06I.I
+R0300.6 R07I.I
+R0300.7 R08I.I
+R0301.0 R09I.I
+R0301.1 R10I.I
+R0301.2 R11I.I
+R0301.3 R12I.I
+R0308.0 R01I.O
+R0308.1 R02I.O
+R0308.2 R03I.O
+R0308.3 R04I.O
+R0308.4 R05I.O
+R0308.5 R06I.O
+R0308.6 R07I.O
+R0308.7 R08I.O
+R0309.0 R09I.O
+R0309.1 R10I.O
+R0309.2 R11I.O
+R0309.3 R12I.O
+R0320.0 R01I.R
+R0320.1 R02I.R
+R0320.2 R03I.R
+R0320.3 R04I.R
+R0320.4 R05I.R
+R0320.5 R06I.R
+R0320.6 R07I.R
+R0320.7 R08I.R
+R0321.0 R09I.R
+R0321.1 R10I.R
+R0321.2 R11I.R
+R0321.3 R12I.R
+R0321.4 R05I.S
+R0330.0 SPJ100
+$1 ''                 'SPINDLE OVERRIDE 100%'
+R0340.0 OV1.IR
+$1 ''                 '                        -1'
+R0340.1 OV2.IR
+$1 ''                 '                        -2'
+R0340.2 OV4.IR
+$1 ''                 '                        -4'
+R0340.3 OV8.IR
+$1 ''                 '                        -8'
+R0340.4 OVF.IR
+$1 ''                 '                        -F'
+R0360.0 JF.01
+$1 ''                 '            -01'
+R0360.1 JF.02
+$1 ''                 '            -02'
+R0360.2 JF.04
+$1 ''                 '            -04'
+R0360.3 JF.08
+$1 ''                 '            -08'
+R0360.4 JF.0F
+$1 ''                 '            -0F'
+R0400.0 ABTQ.R
+$1 ''                 '                       "1"=ON'
+R0400.1 AB.STL
+R0400.2 AB.STR
+$1 ''                 '                       "1"=ON'
+R0400.3 AB.FED
+R0400.4 AB.KEP
+R0400.5 AB.DWL
+R0400.6 AB.MST
+R0401.0 AB-V0R
+R0401.1 AB-V1R
+R0401.2 AB-V2R
+R0401.3 AB-V3R
+R0402.0 AB.ST
+R0402.1 AB-WR1
+$1 ''                 'PMC'
+R0402.2 AB-WR2
+$1 ''                 'PMC'
+R0402.3 AB-WR3
+$1 ''                 'PMC'
+R0402.4 AB-WR4
+$1 ''                 'PMC                       -ST1'
+R0402.5 AB-WR5
+$1 ''                 'PMC                       -ST2'
+R0402.6 AB.TMG
+$1 ''                 '                   AB-TMG'
+R0403.0 AB-WI1
+$1 ''                 'PMC'
+R0403.1 AB-WI2
+$1 ''                 'PMC'
+R0403.2 AB-WI3
+$1 ''                 'PMC'
+R0403.4 AB-DX
+R0403.5 AB-DY
+R0403.6 AB-DZ
+R0404.0 AB.X
+R0404.1 NON.X
+R0404.2 AB.Y
+R0404.3 NON.Y
+R0404.4 AB.Z
+R0404.5 NON.Z
+R0404.7 AB.DSP
+R0405.0 XC
+$1 ''                 'AB.XCK'
+R0405.1 SET.X1
+$1 ''                 '                200.M SEC -1ST'
+R0405.2 SET.X2
+$1 ''                 '                SET X2'
+R0405.3 SET.X3
+$1 ''                 '                0.5 SEC -2ND'
+R0405.4 SET.X4
+$1 ''                 '                SET X4'
+R0405.5 SET.X5
+$1 ''                 '                1.SEC -3RD'
+R0405.6 SET.X6
+R0405.7 SET.X7
+R0406.1 SET.Y1
+$1 ''                 '                200.M SEC -1ST'
+R0406.2 SET.Y2
+$1 ''                 '                SET Y2'
+R0406.3 SET.Y3
+$1 ''                 '                0.5 SEC -2ND'
+R0406.4 SET.Y4
+$1 ''                 '                SET Y4'
+R0406.5 SET.Y5
+$1 ''                 '                1.SEC -3RD'
+R0406.6 SET.Y6
+R0406.7 SET.Y7
+R0407.1 SET.Z1
+$1 ''                 '                200.M SEC -1ST'
+R0407.2 SET.Z2
+$1 ''                 '                SET Z2'
+R0407.3 SET.Z3
+$1 ''                 '                0.5 SEC -2ND'
+R0407.4 SET.Z4
+$1 ''                 '                SET Z4'
+R0407.5 SET.Z5
+$1 ''                 '                1.SEC -3RD'
+R0407.6 SET.Z6
+R0407.7 SET.Z7
+R0408.0 ABS.X1
+R0408.1 ABS.X2
+R0408.2 ABS.Y1
+R0408.3 ABS.Y2
+R0408.4 ABS.Z1
+R0408.5 ABS.Z2
+R0409.0 X-DATA
+R0409.1 X+DATA
+R0409.2 Y-DATA
+R0409.3 Y+DATA
+R0409.4 Z-DATA
+R0409.5 Z+DATA
+R0410.0 AB:XDK
+R0410.1 AB:YDK
+R0410.2 AB:ZDK
+R0410.3 AB:XYZ
+$1 ''                 '                11111-SETING'
+R0410.4 AB:0DP
+$1 ''                 '                0-RESET'
+R0410.5 AB:XDP
+R0410.6 AB:YDP
+R0410.7 AB:ZDP
+R0411.0 OV.MLB
+$1 ''                 '                          -1'
+R0411.1 OV.DIV
+$1 ''                 '                          -2'
+R0411.2 FV.MLB
+$1 ''                 '                           -1'
+R0411.3 FV.DIV
+$1 ''                 '                           -2'
+R0412.0 AB.OV1
+$1 ''                 '                          -1'
+R0412.1 AB.OV2
+$1 ''                 '                          -2'
+R0412.2 AB.OV4
+$1 ''                 '                          -4'
+R0412.3 AB.OV8
+$1 ''                 '                          -8'
+R0496.0 REC.X0
+$1 ''                 '                     X0'
+R0496.1 REC.X1
+$1 ''                 '                     X1'
+R0496.2 REC.X2
+$1 ''                 '                     X2'
+R0496.3 REC.X3
+$1 ''                 '                     X3'
+R0496.4 REC.X4
+$1 ''                 '                     X4'
+R0496.5 REC.X5
+$1 ''                 '                     X5'
+R0497.0 REC.Y0
+$1 ''                 '                     Y0'
+R0497.1 REC.Y1
+$1 ''                 '                     Y1'
+R0497.2 REC.Y2
+$1 ''                 '                     Y2'
+R0497.3 REC.Y3
+$1 ''                 '                     Y3'
+R0497.4 REC.Y4
+$1 ''                 '                     Y4'
+R0497.5 REC.Y5
+$1 ''                 '                     Y5'
+R0498.0 REC.Z0
+$1 ''                 '                     Z0'
+R0498.1 REC.Z1
+$1 ''                 '                     Z1'
+R0498.2 REC.Z2
+$1 ''                 '                     Z2'
+R0498.3 REC.Z3
+$1 ''                 '                     Z3'
+R0498.4 REC.Z4
+$1 ''                 '                     Z4'
+R0498.5 REC.Z5
+$1 ''                 '                     Z5'
+R0502.0 AR.ST
+$1 ''                 'PMC'
+R0502.1 AR-WR1
+$1 ''                 'PMC'
+R0502.2 AR-WR2
+$1 ''                 'PMC'
+R0503.0 AR-WI1
+$1 ''                 'PMC'
+R0504.0 AR.RT+
+$1 ''                 '                "1"='
+R0505.6 RT.RR
+R0507.0 NON.RT
+$1 ''                 '                "1"='
+R0930.0 ACTWND
+R0930.1 STATUS
+R0950.0 ORG1
+R0950.1 ORG2
+R0950.2 ORG3
+R0951.0 DSET
+R0952.0 GMN0
+$1 ''                 '                            -0'
+R0952.1 GMN1
+$1 ''                 '                            -1'
+R0952.2 GMN2
+$1 ''                 '                            -2'
+R0952.3 GMN3
+$1 ''                 '                            -3'
+R0952.4 GMN4
+$1 ''                 '                            -4'
+R0954.0 GMD0
+$1 ''                 '                          -0'
+R0954.1 GMD1
+$1 ''                 '                          -1'
+R0954.2 GMD2
+$1 ''                 '                          -2'
+R0954.3 GMD3
+$1 ''                 '                          -3'
+R0954.4 GMD4
+$1 ''                 '                          -4'
+R0955.0 GST
+$1 ''                 '                       PMC-RST'
+R0955.1 GSP
+$1 ''                 '                        -GSP'
+R0955.2 RMT.ST
+$1 ''                 'MACRO          DNC START'
+R0957.0 TEC.CE
+$1 ''                 '            -CE MACRO'
+R0958.0 TCH
+$1 ''                 '               (        )'
+R0958.1 RTC
+$1 ''                 '                 (      )'
+R0958.2 PLAYBK
+R0959.0 M00-IN
+$1 ''                 '            M00 "        "'
+R0959.1 M85-IN
+$1 ''                 '            M85'
+R0959.2 M03-IN
+$1 ''                 '            M03 "        "'
+R0959.3 M04-IN
+$1 ''                 '            M04 "        "'
+R0959.4 M05-IN
+$1 ''                 '            M05 "        "'
+R0959.5 M06-IN
+$1 ''                 '            M06 "            "'
+R0959.6 M08-IN
+$1 ''                 '            M08 "          "'
+R0959.7 M09-IN
+$1 ''                 '            M09 "          "'
+R0960.0 GDT.0
+R0961.0 GI-ANG
+R0961.1 GI-CRC
+R0975.6 LIMT.A
+R0975.7 LIMT.O
+R0983.7 GDT.N
+R0991.6 ED.EOB
+$1 ''                 'GT + "        " = "EOB" /("E")'
+R0992.0 M.ALTR
+$1 ''                 '        "ALTER"  MDI-KEY:INPUT'
+R0992.1 M.INST
+$1 ''                 '        "INSERT" MDI-KEY:INPUT'
+R0992.2 ED.DEL
+$1 ''                 '    "        "  = "DELETE"'
+R0992.5 ED:"R"
+$1 ''                 'GT + "        " = " R "(SIFT)G'
+R0992.6 ED.C-R
+$1 ''                 '    "      "    = "          "'
+R0992.7 ED.C-L
+$1 ''                 '    "        "  = "          "'
+R0993.0 ED.POS
+$1 ''                 'G"            " = "    "'
+R0993.1 ED.PRO
+$1 ''                 'GT + "    "     = "          "'
+R0993.2 ED.OFF
+$1 ''                 'GT + "    "     = "          "'
+R0993.3 ED.SYS
+$1 ''                 'GT + "        " = "        "'
+R0993.4 ED.MES
+$1 ''                 'GT + "        " = "          "'
+R0993.5 ED.CUS
+$1 ''                 'GT + "    "     = "        "'
+R0994.2 ED.P-D
+$1 ''                 'GT + "        " = "         "'
+R0994.3 ED.P-U
+$1 ''                 'GT + "      "   = "         "'
+R0997.0 ED:"O"
+$1 ''                 'GT + "    "     = " O " /("P")'
+R0997.2 ED:"G"
+$1 ''                 'GT + "      "   = " G " /("R")'
+R0997.4 ED:"X"
+$1 ''                 '     ORG "    " = " X " /("U")'
+R0997.5 ED:"Y"
+$1 ''                 '     ORG "    " = " Y " /("V")'
+R0997.6 ED:"Z"
+$1 ''                 '     ORG "    " = " Z " /("W")'
+R0998.0 ED:"F"
+$1 ''                 'GT + "        " = " F " /("L")'
+R0998.1 ED:"H"
+$1 ''                 'GT + "      "   = " H " /("D")'
+R0998.4 ED:"M"
+$1 ''                 'GT + "      "   = " M " /("I")'
+R9000.0 SUB=00
+$1 ''                 '           ="0"'
+R9000.1 SUB:-
+$1 ''                 '           ="-"'
+A0000.0 A:0.0
+A0000.1 A:0.1
+A0000.3 A:0.3
+$1 ''                 '            /'
+A0000.4 A:0.4
+A0000.5 A:0.5
+A0000.6 A:0.6
+A0000.7 A:0.7
+$1 ''                 '                       NO.'
+A0001.0 A:1.0
+A0001.1 A:1.1
+A0001.3 A:1.3
+A0001.4 A:1.4
+A0001.5 A:1.5
+A0001.6 A:1.6
+A0001.7 A:1.7
+$1 ''                 '        ALARM'
+A0002.0 A:2.0
+$1 ''                 '                      NO.'
+K0000.0 SS.SCK
+$1 ''                 '     G01                CHECK'
+K0000.1 SS.KEY
+K0000.2 SS.M21
+$1 ''                 'M21            -(        )'
+K0000.3 SS.SPS
+$1 ''                 '               ORIENT(1=ORI)'
+K0000.4 SS.M85
+$1 ''                 'M85 4  ST    (1=        0=NC)'
+K0000.5 SS.APL
+$1 ''                 '           OFF'
+K0000.6 SS.BZ
+$1 ''                 '       OFF'
+K0000.7 SS.SAR
+K0001.0 MDI-B
+$1 ''                 'MDI-B'
+K0001.1 SS.REF
+K0001.2 SS.STP
+$1 ''                 '        .'
+K0001.3 SS.RST
+$1 ''                 '                        STOP=1'
+K0001.4 SS.PRE
+$1 ''                 'M02/M30              (STOP=0)'
+K0001.5 FED.DG
+$1 ''                 '                       STP'
+K0001.6 SS.PRN
+$1 ''                 'M02/M30              "1"='
+K0001.7 SS.NBR
+K0002.0 SS.SPT
+$1 ''                 '            SEC     (1=    )'
+K0002.1 SS.RIG
+$1 ''                 '(OP.) RIGID TAP'
+K0002.2 SS.LM2
+K0002.4 SS.FCK
+$1 ''                 '          .             (1=SP)'
+K0002.5 SS.ESP
+$1 ''                 '               ORIENT(1=ORI)'
+K0002.6 SS.PSW
+$1 ''                 '    ,                  (1=USE)'
+K0003.0 SS.ATC
+$1 ''                 '       TOOL MAN        (1=ATC)'
+K0003.2 SS.ORI
+K0003.3 SS.NEU
+$1 ''                 '    .                (1=    )'
+K0003.4 SS.HKL
+$1 ''                 '        .            (1=    )'
+K0003.5 SS.HOK
+$1 ''                 '    .                (1=    )'
+K0003.6 SS.PUL
+K0003.7 SS.PWR
+K0004.1 SS.4EP
+K0005.0 AB.XK
+$1 ''                 '                          .X'
+K0005.1 AB.YK
+$1 ''                 '                          .Y'
+K0005.2 AB.ZK
+$1 ''                 '                          .Z'
+K0005.6 AR.RTK
+$1 ''                 '                "1"=      KR'
+K0006.0 AB-OV0
+K0006.1 AB-OV1
+K0006.2 AB-OV2
+K0006.3 AB-OV3
+K0006.4 AB.TK4
+$1 ''                 '                       0.5 SEC'
+K0006.5 AB.TK5
+$1 ''                 '                       1.0 SEC'
+K0006.6 AB-BZ
+$1 ''                 '                          1=ON'
+K0006.7 AB-APL
+$1 ''                 '                          1=ON'
+K0007.0 MG.FCK
+K0007.1 MG.RCK
+K0007.3 MG.SET
+K0007.4 ZP2.OK
+K0007.5 ESP.OK
+K0007.6 AT-HOK
+K0008.0 SS.QIK
+$1 ''                 '                   (0=    )'
+K0008.1 PICH.S
+K0008.2 AUTOST
+$1 ''                 '              .'
+K0008.3 *SP.S
+$1 ''                 '        .'
+K0008.4 INT.HI
+$1 ''                 '                INT-ON = "1"'
+K0008.5 S.M0/6
+$1 ''                 '"M00" OR "M06"         "1"=M00'
+K0008.6 SS.XYM
+$1 ''                 'M00/M06 STOP    X,Y'
+K0008.7 HNDL.C
+$1 ''                 '              .  ,'
+K0009.0 AL.MES
+K0009.1 SS.EM1
+$1 ''                 '                        = 1'
+K0009.2 SS.EM2
+$1 ''                 '              .            =1'
+K0009.3 SS.EM3
+$1 ''                 '                        = 1'
+K0009.4 RT-TES
+$1 ''                 '              .(1=          )'
+K0009.5 FOV.50
+$1 ''                 '      -        (1= ALL  50%)'
+K0009.6 FOV200
+$1 ''                 '      -        (1= ALL 200%)'
+K0009.7 Z-CAN
+$1 ''                 '                    (0=  OFF)'
+K0010.0 Z-INT
+K0010.1 Z-SAOF
+$1 ''                 '    .            K10.1=0(ON)'
+K0010.2 FOLOW
+K0010.3 Z-OFF
+K0010.4 +Z:JIK
+K0010.5 -Z:JIK
+K0010.6 M01.SS
+$1 ''                 'M01'
+K0010.7 SBK.SS
+$1 ''                 '        BLOCK'
+K0011.0 SS.ETC
+$1 ''                 'NO.12 KEY (UPPER.RIGHT) ACTION'
+K0011.1 SS.M08
+K0011.2 SS.FLK
+$1 ''                 '                         ="0"'
+K0011.3 SS.APR
+$1 ''                 '                          ="0"'
+K0011.4 SS.SPI
+$1 ''                 '              .'
+K0013.0 X-SAOF
+$1 ''                 '    .            K13.0=1(ON)'
+K0013.1 Y-SAOF
+$1 ''                 '    .            K13.1=1(ON)'
+K0005
+$1 ''                 '               TOOL NO.'
+K0006
+K0008   MTC.NO
+K0009   ATC.00
+%
+%@3
+RD R180.0
+OR.NOT R180.0
+RD.STK.NOT R28.2
+OR.NOT R262.6
+AND.STK 
+AND X1012.4
+AND.NOT R0.4
+AND.NOT R0.0
+WRT G8.4
+RD G8.4
+AND.NOT R200.6
+AND.NOT R191.0
+WRT G8.0
+RD R18.0
+OR R18.2
+AND X1009.2
+OR R0.2
+AND.NOT R15.1
+WRT R0.2
+RD R157.5
+AND X1005.0
+OR R10.0
+AND.NOT R200.6
+AND R200.1
+AND.NOT R0.2
+AND.NOT R15.0
+WRT G8.5
+RD X1002.7
+AND.NOT X1002.4
+RD.STK R201.2
+AND.NOT R200.7
+OR.STK 
+AND.NOT R200.6
+WRT R201.2
+RD X1002.4
+AND R290.0
+RD.STK R201.3
+AND.NOT R200.7
+OR.STK 
+WRT R201.3
+RD X1002.6
+AND R290.0
+AND.NOT X1002.4
+RD.STK R201.4
+AND.NOT R200.7
+OR.STK 
+WRT R201.4
+RD X1002.5
+AND R290.0
+AND.NOT X1002.4
+RD.STK R959.0
+AND.NOT R200.7
+OR.STK 
+AND K8.5
+WRT R959.0
+RD X1002.5
+AND R290.0
+AND.NOT X1002.4
+RD.STK R959.5
+AND.NOT R200.7
+OR.STK 
+AND.NOT K8.5
+WRT R959.5
+RD X1006.1
+AND R290.0
+AND.NOT R210.3
+RD.STK R959.1
+AND.NOT R200.7
+OR.STK 
+AND.NOT R3.0
+AND.NOT R3.1
+AND R236.0
+AND K0.4
+WRT R959.1
+RD R959.1
+OR.NOT R290.0
+AND X1006.1
+AND.NOT R3.0
+AND.NOT R3.1
+AND R236.0
+RD.STK R210.3
+AND.NOT F1.1
+OR.STK 
+AND.NOT R210.6
+AND K0.4
+AND R10.0
+WRT R210.3
+SUB 1
+RD R236.0
+AND.NOT R157.5
+AND.NOT R5.0
+WRT G23.4
+RD F0.6
+AND F1.7
+WRT R0.3
+RD X1009.0
+AND R290.0
+RD.STK R959.2
+AND.NOT R200.7
+OR.STK 
+AND.NOT X1009.1
+AND.NOT R201.3
+AND.NOT R201.4
+AND K2.0
+WRT R959.2
+RD X1009.1
+AND R290.0
+RD.STK R959.3
+AND.NOT R200.7
+OR.STK 
+AND.NOT X1009.0
+AND.NOT R201.3
+AND.NOT R201.4
+AND K2.0
+WRT R959.3
+RD X1009.2
+AND R290.0
+RD.STK R959.4
+AND.NOT R200.7
+OR.STK 
+AND.NOT R201.3
+AND.NOT R201.4
+AND K2.0
+WRT R959.4
+RD X1013.6
+AND.NOT R259.6
+AND R290.0
+RD.STK R959.6
+AND.NOT R200.7
+OR.STK 
+AND.NOT R201.3
+AND.NOT R201.4
+AND K11.1
+WRT R959.6
+RD X1013.6
+AND R959.6
+OR R259.6
+AND R290.0
+AND.NOT R959.7
+WRT R259.6
+RD.NOT X1013.6
+AND R259.6
+AND R290.0
+RD.STK R959.7
+AND.NOT R200.7
+OR.STK 
+AND.NOT R201.3
+AND.NOT R201.4
+AND K11.1
+WRT R959.7
+RD.NOT R201.3
+AND.NOT R201.4
+AND.NOT R959.0
+AND.NOT R959.1
+AND.NOT R959.2
+AND.NOT R959.3
+AND.NOT R959.4
+WRT.NOT R200.5
+RD.NOT R200.5
+AND.NOT R959.5
+AND.NOT R959.6
+AND.NOT R959.7
+OR.NOT R290.0
+WRT.NOT R200.6
+RD R201.2
+AND.NOT X1002.7
+RD.STK R200.6
+AND R957.0
+OR.STK 
+OR F1.1
+SUB 24
+37
+50
+WRT R200.7
+RD F94.0
+OR R6.0
+AND.NOT R6.4
+AND R0.3
+WRT R6.0
+RD F94.1
+OR R6.1
+AND.NOT R6.4
+AND R0.3
+WRT R6.1
+RD F94.2
+OR R6.2
+AND.NOT R6.4
+AND R0.3
+WRT R6.2
+RD R6.0
+AND R6.1
+AND R6.2
+OR R6.4
+AND F1.7
+WRT R6.4
+RD.NOT F94.0
+OR.NOT F94.1
+OR.NOT F94.2
+RD.STK X1008.3
+OR R6.7
+AND.STK 
+AND.NOT K1.1
+AND G43.7
+AND X1005.0
+AND.NOT F1.1
+WRT R6.7
+RD.NOT X1008.3
+OR R7.0
+AND R6.7
+WRT R7.0
+RD R7.0
+AND F94.2
+SUB 24
+1
+300
+WRT R7.1
+RD R7.0
+AND F94.1
+SUB 24
+2
+300
+WRT R7.2
+RD R10.0
+AND.NOT G43.7
+WRT R157.4
+RD X1008.0
+WRT R950.0
+RD X1008.1
+WRT R950.1
+RD X1008.2
+WRT R950.2
+RD R157.4
+SUB 9
+0
+RD.NOT X1000.0
+AND.NOT X1000.1
+AND.NOT X1000.2
+AND.NOT X1000.3
+AND.NOT X1000.4
+AND.NOT X1000.5
+OR X1002.4
+WRT.NOT R57.0
+RD.NOT X1000.6
+AND.NOT X1000.7
+AND.NOT X1002.0
+AND.NOT X1002.1
+AND.NOT X1002.2
+AND.NOT X1002.3
+OR X1002.4
+WRT.NOT R57.1
+RD R57.0
+OR R57.1
+WRT R57.2
+RD R57.2
+OR R57.3
+AND.NOT R57.4
+WRT R57.3
+RD X1000.0
+AND.NOT X1002.4
+RD.STK.NOT R57.2
+AND R58.0
+OR.STK 
+AND.NOT R57.4
+WRT R58.0
+RD X1000.1
+AND.NOT X1002.4
+RD.STK.NOT R57.2
+AND R58.1
+OR.STK 
+AND.NOT R57.4
+WRT R58.1
+RD X1000.2
+AND.NOT X1002.4
+RD.STK.NOT R57.2
+AND R58.2
+OR.STK 
+AND.NOT R57.4
+WRT R58.2
+RD X1000.3
+AND.NOT X1002.4
+RD.STK.NOT R57.2
+AND R58.3
+OR.STK 
+AND.NOT R57.4
+WRT R58.3
+RD X1000.4
+AND.NOT X1002.4
+RD.STK.NOT R57.2
+AND R58.4
+OR.STK 
+AND.NOT R57.4
+WRT R58.4
+RD X1002.3
+AND.NOT X1002.4
+RD.STK.NOT R57.2
+AND R58.5
+OR.STK 
+AND.NOT R57.4
+WRT R58.5
+RD X1000.7
+AND.NOT X1002.4
+RD.STK.NOT R57.2
+AND R58.6
+OR.STK 
+AND.NOT R57.4
+WRT R58.6
+RD X1002.0
+AND.NOT X1002.4
+RD.STK.NOT R57.2
+AND R58.7
+OR.STK 
+AND.NOT R57.4
+WRT R58.7
+RD X1002.1
+AND.NOT X1002.4
+RD.STK.NOT R57.2
+AND R59.0
+OR.STK 
+AND.NOT R57.4
+WRT R59.0
+RD X1002.2
+AND.NOT X1002.4
+RD.STK.NOT R57.2
+AND R59.1
+OR.STK 
+AND.NOT R57.4
+WRT R59.1
+RD X1000.6
+AND.NOT X1002.4
+RD.STK.NOT R57.2
+AND R59.3
+OR.STK 
+AND.NOT R57.4
+WRT R59.3
+RD X1000.5
+AND.NOT X1002.4
+RD.STK.NOT R57.2
+AND R59.2
+OR.STK 
+AND.NOT R57.4
+WRT R59.2
+RD R57.3
+AND.NOT R57.2
+SUB 24
+31
+1280
+WRT R57.4
+RD R201.2
+AND.NOT X1002.4
+WRT R951.0
+RD.NOT R58.1
+AND.NOT R58.3
+AND.NOT R58.0
+AND.NOT R58.7
+AND.NOT R59.1
+AND.NOT R59.3
+WRT.NOT R952.0
+RD.NOT R58.2
+AND.NOT R58.3
+AND.NOT R58.6
+AND.NOT R58.7
+AND.NOT R58.5
+AND.NOT R59.3
+WRT.NOT R952.1
+RD.NOT R58.4
+AND.NOT R58.0
+AND.NOT R58.6
+AND.NOT R58.7
+AND.NOT R59.2
+WRT.NOT R952.2
+RD.NOT R59.0
+AND.NOT R59.1
+AND.NOT R58.5
+AND.NOT R59.3
+AND.NOT R59.2
+WRT.NOT R952.3
+RD R201.3
+AND.NOT R201.4
+WRT R958.0
+RD R201.4
+AND.NOT R201.3
+WRT R958.1
+RD.NOT R954.4
+AND.NOT R954.3
+AND.NOT R954.2
+AND.NOT R954.1
+AND R954.0
+WRT R258.1
+RD R258.1
+AND.NOT R19.4
+AND.NOT R958.2
+WRT Y1000.1
+RD.NOT R954.4
+AND.NOT R954.3
+AND.NOT R954.2
+AND R954.1
+AND.NOT R954.0
+WRT R258.2
+RD R258.2
+AND.NOT R19.4
+AND.NOT R958.2
+WRT Y1000.2
+RD.NOT R954.4
+AND.NOT R954.3
+AND.NOT R954.2
+AND R954.1
+AND R954.0
+WRT R258.3
+RD R258.3
+AND.NOT R19.4
+AND.NOT R958.2
+WRT Y1000.3
+RD.NOT R954.4
+AND.NOT R954.3
+AND R954.2
+AND.NOT R954.1
+AND.NOT R954.0
+AND.NOT R19.4
+AND.NOT R958.2
+WRT Y1001.0
+RD.NOT R954.4
+AND.NOT R954.3
+AND R954.2
+AND.NOT R954.1
+AND R954.0
+AND.NOT R19.4
+AND.NOT R958.2
+WRT Y1000.0
+RD.NOT R954.4
+AND.NOT R954.3
+AND R954.2
+AND.NOT R954.1
+AND R954.0
+WRT R220.0
+RD.NOT R954.4
+AND.NOT R954.3
+AND R954.2
+AND R954.1
+AND.NOT R954.0
+AND.NOT R19.4
+AND.NOT R958.2
+WRT Y1001.3
+RD.NOT R954.4
+AND.NOT R954.3
+AND R954.2
+AND R954.1
+AND R954.0
+AND.NOT R19.4
+AND.NOT R958.2
+WRT Y1002.0
+RD.NOT R954.4
+AND R954.3
+AND.NOT R954.2
+AND.NOT R954.1
+AND.NOT R954.0
+AND.NOT R19.4
+AND.NOT R958.2
+WRT Y1002.1
+RD.NOT R954.4
+AND R954.3
+AND.NOT R954.2
+AND.NOT R954.1
+AND R954.0
+AND.NOT R19.4
+AND.NOT R958.2
+WRT Y1002.2
+RD.NOT R954.4
+AND R954.3
+AND.NOT R954.2
+AND R954.1
+AND.NOT R954.0
+AND.NOT R19.4
+AND.NOT R958.2
+WRT Y1002.3
+RD.NOT R954.4
+AND R954.3
+AND.NOT R954.2
+AND R954.1
+AND.NOT R954.0
+WRT R220.1
+RD.NOT R954.4
+AND R954.3
+AND.NOT R954.2
+AND R954.1
+AND R954.0
+AND.NOT R19.4
+AND.NOT R958.2
+WRT Y1001.2
+RD.NOT R954.4
+AND R954.3
+AND R954.2
+AND.NOT R954.1
+AND.NOT R954.0
+AND.NOT R19.4
+AND.NOT R958.2
+WRT Y1001.1
+SUB 29
+RD.NOT X1011.6
+AND.NOT X1011.7
+WRT R236.0
+RD R258.1
+OR R258.2
+OR R258.3
+RD.STK R961.0
+OR R961.1
+AND.STK 
+WRT R292.0
+RD R292.0
+AND R11.0
+AND.NOT R236.2
+WRT R236.1
+RD R236.0
+OR R236.2
+AND R292.0
+AND.NOT R200.6
+AND.NOT F1.1
+WRT R236.2
+RD.NOT G8.4
+OR R0.4
+AND.NOT X1012.0
+AND.NOT G8.7
+WRT R0.4
+RD.NOT X1012.2
+AND.NOT X1012.3
+AND.NOT X1012.5
+AND.NOT X1012.6
+AND.NOT X1008.4
+AND.NOT X1008.5
+WRT R4.0
+RD R4.0
+AND R236.0
+AND G8.0
+AND G8.4
+AND.NOT R202.0
+WRT R2.2
+RD X1013.3
+AND R2.2
+AND.NOT K8.7
+WRT G18.0
+RD X1013.3
+AND R2.2
+AND K8.7
+WRT G18.1
+RD X1013.4
+AND R2.2
+AND.NOT K8.7
+WRT G18.5
+RD X1013.4
+AND R2.2
+AND K8.7
+WRT G18.4
+RD R2.2
+AND X1013.7
+AND G8.0
+WRT G19.0
+WRT G19.1
+RD G18.0
+OR G18.1
+AND F3.2
+AND.NOT G43.7
+RD.STK G41.0
+OR G41.1
+AND.NOT R19.4
+AND R2.5
+OR.STK 
+AND G130.0
+WRT Y1013.4
+RD G18.5
+OR G18.4
+AND F3.2
+AND.NOT G43.7
+RD.STK G41.5
+OR G41.4
+AND.NOT R19.4
+AND R2.5
+OR.STK 
+AND G130.1
+WRT Y1013.5
+RD G19.0
+AND G19.1
+AND F3.2
+AND.NOT G43.7
+RD.STK G42.0
+AND G42.1
+AND.NOT R19.4
+AND R2.5
+OR.STK 
+AND G130.2
+WRT Y1013.7
+RD R33.2
+AND.NOT K0.2
+OR R40.1
+AND.NOT F0.4
+OR G106.0
+AND.NOT R33.4
+AND.NOT R40.0
+AND.NOT F1.1
+AND.NOT R12.2
+AND.NOT X1012.0
+WRT G106.0
+RD R33.3
+AND.NOT K0.2
+OR R39.7
+AND.NOT F0.4
+OR G106.1
+AND.NOT R33.4
+AND.NOT R39.6
+AND.NOT F1.1
+AND.NOT R12.2
+AND.NOT X1012.0
+WRT G106.1
+RD R39.5
+AND.NOT F0.4
+OR G106.3
+AND.NOT R39.4
+AND.NOT F1.1
+AND.NOT R12.2
+AND.NOT X1012.0
+WRT G106.3
+RD R2.2
+OR R2.5
+OR R220.0
+OR R220.1
+AND X1013.5
+WRT G19.4
+RD X1012.2
+OR X1012.3
+OR X1012.5
+OR X1012.6
+AND G8.0
+AND R236.0
+AND.NOT R0.0
+AND G8.4
+WRT R3.0
+RD X1008.4
+OR X1008.5
+AND G8.0
+AND R236.0
+AND.NOT R0.0
+AND G8.4
+WRT R3.1
+RD R3.1
+RD.STK R3.0
+AND R3.2
+OR.STK 
+AND.NOT R3.3
+WRT R3.2
+RD R3.0
+RD.STK R3.1
+AND R3.3
+OR.STK 
+AND.NOT R3.2
+WRT R3.3
+RD R4.0
+OR R4.1
+RD.STK F3.2
+AND G8.0
+OR F4.5
+AND.STK 
+AND R236.0
+AND.NOT R200.6
+WRT R4.1
+RD G43.7
+AND X1012.7
+OR.NOT G43.7
+AND X1012.2
+AND R3.0
+AND.NOT R3.2
+RD.STK R7.0
+AND R7.2
+AND.NOT F94.0
+OR.STK 
+AND.NOT G102.0
+AND R4.1
+WRT G100.0
+RD G43.7
+AND X1012.7
+OR.NOT G43.7
+AND X1012.3
+AND R3.0
+AND.NOT R3.2
+AND.NOT G100.0
+AND R4.1
+WRT G102.0
+RD G43.7
+AND X1012.7
+OR.NOT G43.7
+AND X1012.5
+AND R3.0
+AND.NOT R3.2
+RD.STK R7.0
+AND R7.1
+AND.NOT F94.1
+OR.STK 
+AND.NOT G102.1
+AND R4.1
+WRT G100.1
+RD G43.7
+AND X1012.7
+OR.NOT G43.7
+AND X1012.6
+AND R3.0
+AND.NOT R3.2
+AND.NOT G100.1
+AND R4.1
+WRT G102.1
+RD X1008.4
+RD.STK R9.1
+OR R9.2
+AND R9.5
+OR.STK 
+RD.STK G43.7
+AND X1008.6
+OR.NOT G43.7
+AND.STK 
+AND R3.1
+RD.STK R7.0
+AND.NOT F94.2
+OR.STK 
+AND.NOT R3.3
+AND.NOT G102.2
+AND R4.1
+WRT G100.2
+RD G43.7
+AND X1008.6
+RD.STK.NOT G43.7
+AND.NOT R9.3
+AND.NOT R9.4
+OR.STK 
+AND X1008.5
+AND R3.1
+AND.NOT R3.3
+AND.NOT G100.2
+AND R4.1
+WRT G102.2
+RD.NOT K1.2
+AND X1008.5
+AND.NOT X1001.4
+AND.NOT F1.0
+AND.NOT X1012.7
+AND.NOT X1008.6
+WRT R9.7
+RD R9.7
+AND.NOT X1001.3
+WRT R9.1
+RD R9.7
+AND X1001.3
+WRT R9.2
+RD G102.2
+OR R9.5
+AND R9.1
+AND.NOT R9.6
+TMR 5
+WRT R9.3
+RD G102.2
+OR R9.5
+AND R9.2
+AND.NOT R9.6
+TMR 6
+WRT R9.4
+RD R9.3
+OR R9.4
+WRT R9.5
+RD R9.5
+AND G100.2
+TMR 7
+WRT R9.6
+RD X1011.4
+OR X1011.5
+WRT R211.1
+RD X1011.4
+AND.NOT X1011.5
+WRT R211.2
+RD.NOT X1011.4
+AND X1011.5
+WRT R211.3
+RD.NOT R211.1
+OR R211.4
+AND R11.0
+WRT R211.4
+RD R211.3
+AND R236.0
+AND.NOT R211.4
+AND.NOT F3.5
+WRT G20.0
+RD R211.1
+AND R236.0
+AND.NOT R211.4
+WRT G20.1
+WRT G20.2
+WRT G20.3
+RD X1011.6
+OR X1011.7
+WRT R11.0
+RD R236.2
+OR R955.0
+AND R211.2
+AND X1011.6
+AND.NOT R211.4
+WRT G86.0
+RD R236.2
+OR R955.0
+AND R211.2
+AND X1011.7
+AND.NOT R211.4
+WRT G86.1
+RD R236.2
+AND R211.3
+AND X1011.6
+AND.NOT R211.4
+WRT G86.2
+RD R236.2
+AND R211.3
+AND X1011.7
+AND.NOT R211.4
+WRT G86.3
+RD G8.4
+AND.NOT R0.1
+WRT R200.1
+RD R10.0
+AND.NOT F1.1
+WRT R291.0
+RD.NOT R31.3
+OR K3.0
+AND.NOT R30.0
+AND.NOT R30.1
+WRT R200.2
+RD R235.3
+RD.STK R245.0
+OR R245.4
+AND R245.1
+OR.STK 
+RD.STK.NOT K8.2
+RD.STK R207.2
+AND.NOT X1008.3
+OR.STK 
+AND.STK 
+OR R11.2
+AND R955.0
+AND R200.1
+AND R200.2
+AND.NOT R59.7
+WRT R11.2
+RD R207.2
+AND.NOT X1008.3
+OR R11.4
+AND R157.5
+AND.NOT R955.0
+AND R200.1
+AND R200.2
+AND.NOT R59.7
+WRT R11.4
+RD R11.2
+OR R11.4
+RD.STK R207.2
+AND.NOT X1008.3
+AND G46.1
+OR.STK 
+OR G7.2
+AND R200.1
+AND R200.2
+AND.NOT R59.7
+WRT G7.2
+RD Y1008.0
+OR Y1008.1
+AND R15.0
+OR.NOT R15.0
+AND R0.3
+WRT R208.0
+RD R236.0
+OR R235.3
+AND R211.1
+AND R955.0
+AND F3.5
+AND.NOT R59.7
+AND.NOT F0.5
+AND.NOT F1.1
+WRT R235.3
+RD R211.1
+AND R955.0
+RD.STK R157.5
+AND.NOT R955.0
+OR.STK 
+AND X1008.3
+AND R208.0
+OR R207.2
+AND R236.0
+AND.NOT R59.7
+AND.NOT F0.5
+AND.NOT F1.1
+WRT R207.2
+RD R955.0
+RD.STK R157.5
+AND.NOT R955.0
+OR.STK 
+AND G7.2
+SUB 24
+28
+25
+WRT R59.7
+RD R12.1
+AND R208.0
+AND X1008.3
+OR R8.1
+AND R157.5
+AND.NOT R8.2
+AND.NOT F1.1
+WRT R8.1
+RD R8.1
+AND.NOT X1008.3
+OR R8.2
+AND.NOT G4.3
+AND.NOT F1.1
+WRT R8.2
+RD.NOT K0.1
+OR F75.6
+WRT G46.3
+WRT G46.4
+WRT G46.5
+WRT G46.6
+RD R955.1
+RD.STK F9.5
+OR F9.4
+AND F1.3
+AND F7.0
+OR.STK 
+OR G8.7
+OR X1012.0
+AND.NOT R12.3
+RD.STK R0.3
+AND R12.5
+AND.NOT R28.0
+OR.STK 
+WRT G8.7
+RD F1.1
+OR X1012.0
+SUB 24
+29
+550
+WRT R12.3
+RD X1012.0
+AND R12.3
+AND R0.3
+SUB 24
+9
+1500
+WRT R12.5
+RD F7.0
+AND F1.3
+AND F9.7
+WRT R30.0
+RD F7.0
+AND F1.3
+AND F9.6
+WRT R30.1
+RD F7.0
+AND F1.3
+AND F9.5
+WRT R30.2
+RD F7.0
+AND F1.3
+AND F9.4
+WRT R30.3
+RD R31.2
+AND F1.3
+WRT R45.0
+RD R31.3
+AND F1.3
+WRT R45.1
+RD R31.6
+AND F1.3
+WRT R45.4
+RD R30.1
+AND Y1005.1
+OR R12.0
+AND.NOT G4.3
+AND.NOT F1.1
+WRT R12.0
+RD R30.0
+OR R12.0
+OR R45.1
+AND.NOT F1.0
+WRT R12.1
+RD R30.2
+OR R30.3
+OR R12.6
+RD.STK.NOT R12.4
+AND.NOT R28.1
+RD.STK R12.4
+AND.NOT R28.3
+OR.STK 
+OR.NOT F1.1
+AND.STK 
+AND.NOT X1012.0
+AND.NOT G7.2
+WRT R12.6
+RD.NOT F1.1
+OR.NOT R12.7
+OR R262.6
+AND R12.6
+WRT R12.2
+RD R12.2
+SUB 24
+32
+1500
+WRT R12.7
+RD R12.1
+OR R12.2
+WRT Y1009.6
+RD R19.2
+AND R19.4
+WRT Y1009.7
+RD R19.2
+AND.NOT X1010.4
+AND.NOT X1011.2
+RD.STK R12.1
+OR R12.2
+RD.STK R400.2
+AND K6.7
+OR.STK 
+OR.STK 
+AND.NOT K0.5
+WRT Y1009.1
+RD R12.1
+AND R236.0
+SUB 24
+44
+100
+WRT R230.1
+RD F94.0
+RD.STK F96.0
+AND.NOT R218.1
+OR.STK 
+WRT Y1010.3
+RD F94.1
+RD.STK F96.1
+AND.NOT R218.1
+OR.STK 
+WRT Y1010.4
+RD F94.2
+RD.STK F96.2
+AND.NOT R218.1
+OR.STK 
+WRT Y1010.5
+RD.NOT F96.0
+AND.NOT F96.1
+AND.NOT F96.2
+WRT.NOT R218.0
+RD R218.0
+AND.NOT R218.2
+SUB 24
+47
+400
+WRT R218.1
+RD R218.1
+SUB 24
+48
+100
+WRT R218.2
+RD R292.0
+RD.STK F0.5
+OR F0.4
+AND.NOT R12.1
+AND R955.0
+OR.STK 
+AND R236.0
+AND R211.1
+AND.NOT R211.4
+WRT R119.6
+RD R292.0
+RD.STK F0.5
+OR F0.4
+RD.STK.NOT R12.1
+OR R236.0
+AND.STK 
+AND R955.0
+OR.STK 
+AND R211.1
+AND.NOT R211.4
+WRT R119.7
+RD R292.0
+RD.STK.NOT R12.1
+RD.STK R12.1
+AND.NOT R19.7
+OR.STK 
+RD.STK F0.5
+OR F0.4
+AND.STK 
+AND R955.0
+OR.STK 
+AND R211.1
+AND.NOT R211.4
+WRT R19.6
+RD R19.6
+AND.NOT R19.7
+AND.NOT K11.2
+RD.STK R119.7
+AND K11.2
+OR.STK 
+AND R211.1
+AND.NOT R211.4
+WRT Y1013.6
+RD F0.5
+AND.NOT R12.1
+AND R157.5
+RD.STK R7.0
+AND G43.7
+OR.STK 
+RD.STK R19.6
+AND Y1000.0
+OR.STK 
+WRT Y1012.6
+RD F0.4
+AND.NOT Y1012.6
+AND.NOT R955.0
+SUB 24
+49
+100
+WRT Y1012.7
+RD F7.0
+SUB 25
+4
+F10
+3
+R31
+RD F7.0
+SUB 25
+4
+F10
+19
+R33
+RD F7.0
+SUB 25
+4
+F10
+43
+R36
+RD F7.0
+SUB 25
+4
+F10
+67
+R39
+RD F7.0
+SUB 25
+4
+F10
+75
+R40
+RD F7.0
+SUB 25
+4
+F10
+83
+R41
+RD R41.4
+OR R241.4
+AND.NOT R7.3
+AND.NOT F1.1
+WRT R241.4
+RD X1012.2
+AND F94.0
+RD.STK X1012.5
+AND F94.1
+OR.STK 
+RD.STK X1008.4
+AND F94.2
+OR.STK 
+AND F4.5
+AND.NOT F1.1
+WRT R207.3
+RD Y1010.1
+OR R241.4
+OR R207.3
+OR R12.1
+TMR 2
+WRT R7.3
+RD R210.7
+RD.STK R210.4
+AND.NOT R248.0
+OR.STK 
+AND.NOT F1.1
+WRT R210.4
+RD R41.5
+OR R241.5
+AND.NOT R248.0
+WRT R241.5
+RD R210.4
+OR R241.5
+SUB 24
+34
+24
+WRT R248.0
+RD Y1011.2
+RD.STK X1004.1
+AND.NOT Y1011.2
+OR.STK 
+AND R31.4
+RD.STK.NOT Y1011.2
+OR X1004.1
+AND R45.4
+OR.STK 
+AND.NOT K8.1
+RD.STK R39.6
+AND.NOT F108.1
+OR.STK 
+RD.STK R39.7
+AND F108.1
+OR.STK 
+RD.STK R40.0
+AND.NOT F108.0
+OR.STK 
+RD.STK R40.1
+AND F108.0
+OR.STK 
+RD.STK R210.7
+RD.STK G5.6
+AND.NOT Y1010.1
+OR.STK 
+AND R41.2
+AND K0.4
+OR.STK 
+RD.STK R41.4
+AND R241.4
+OR.STK 
+RD.STK R41.5
+AND R241.5
+OR.STK 
+OR R13.5
+AND.NOT R13.1
+WRT R13.5
+RD Y1008.0
+OR R215.5
+AND R31.0
+RD.STK Y1008.1
+OR R215.5
+AND R31.1
+OR.STK 
+RD.STK R17.5
+OR R17.0
+AND R45.0
+OR.STK 
+RD.STK R45.1
+AND R245.4
+AND F3.5
+OR.STK 
+RD.STK Y1008.4
+AND R31.4
+RD.STK.NOT Y1008.4
+AND R45.4
+OR.STK 
+AND K8.1
+OR.STK 
+RD.STK Y1008.3
+AND R31.5
+RD.STK.NOT Y1008.3
+OR R262.0
+AND R45.4
+OR.STK 
+OR.STK 
+RD.STK R36.1
+AND.NOT R46.7
+RD.STK R36.2
+AND R46.7
+OR.STK 
+OR.STK 
+RD.STK R36.5
+AND.NOT G6.4
+RD.STK R36.6
+AND G6.4
+OR.STK 
+OR.STK 
+OR R13.0
+AND.NOT R13.1
+WRT R13.0
+RD R245.2
+OR R245.7
+AND R245.0
+AND.NOT X1008.3
+RD.STK.NOT Y1005.1
+AND R30.1
+RD.STK R12.1
+AND R8.2
+OR.STK 
+OR.STK 
+OR R13.5
+OR R13.0
+OR G4.3
+AND.NOT R13.1
+WRT G4.3
+RD G4.3
+SUB 24
+10
+100
+WRT R13.1
+RD R236.0
+AND R12.1
+OR R245.2
+AND R211.1
+AND.NOT R245.0
+AND.NOT G7.2
+AND R157.4
+WRT R245.2
+RD X1008.3
+AND R12.1
+OR R245.7
+AND R236.0
+AND R211.1
+AND.NOT R245.0
+AND R157.4
+WRT R245.7
+RD R245.2
+AND R11.0
+RD.STK R245.7
+AND.NOT X1008.3
+OR.STK 
+RD.STK R245.0
+AND.NOT R245.1
+OR.STK 
+AND R211.1
+AND.NOT F1.1
+AND R157.4
+WRT R245.0
+RD R45.1
+AND R236.0
+OR R245.3
+AND.NOT R245.4
+AND R157.4
+AND.NOT R180.0
+WRT R245.3
+RD X1008.3
+AND R45.1
+OR R245.5
+AND R236.0
+AND R211.1
+AND.NOT R245.4
+AND R157.4
+AND.NOT R180.0
+WRT R245.5
+RD R11.0
+AND R245.3
+RD.STK R245.5
+AND.NOT X1008.3
+OR.STK 
+RD.STK R245.4
+AND.NOT R245.1
+OR.STK 
+AND.NOT F1.1
+AND.NOT R180.0
+WRT R245.4
+RD R45.1
+SUB 24
+41
+100
+WRT R245.6
+RD R245.0
+OR R245.4
+SUB 24
+30
+100
+WRT R245.1
+RD R0.2
+RD.STK.NOT Y1008.0
+AND.NOT Y1008.1
+OR R0.6
+AND R15.0
+OR.STK 
+AND.NOT F1.1
+AND.NOT R263.1
+WRT R15.0
+RD R15.0
+SUB 24
+5
+60
+WRT R15.1
+RD X1009.0
+AND R18.1
+RD.STK X1009.1
+AND R18.3
+OR.STK 
+OR R15.2
+AND R15.0
+AND.NOT R263.1
+WRT R15.2
+RD.NOT G8.4
+RD.STK.NOT F0.5
+AND X1009.2
+AND.NOT R0.2
+RD.STK R15.0
+AND.NOT R15.2
+AND.NOT X1009.4
+OR.STK 
+OR R45.0
+RD.STK R45.1
+AND.NOT R245.6
+OR.STK 
+RD.STK F1.1
+OR F1.0
+AND.NOT K1.3
+AND.NOT R10.0
+OR.STK 
+RD.STK R12.2
+AND.NOT K1.4
+AND.NOT R10.0
+OR.STK 
+RD.STK X1010.6
+OR X1010.5
+AND.STK 
+RD.STK R15.4
+AND.NOT R17.0
+OR.STK 
+AND.NOT R17.5
+OR.STK 
+WRT R15.4
+RD R215.4
+AND X1009.7
+TMR 12
+WRT R17.3
+RD R215.4
+AND.NOT X1009.7
+TMR 13
+WRT R17.4
+RD R17.3
+OR R17.4
+WRT R17.5
+RD.NOT R31.0
+AND.NOT R31.1
+AND.NOT X1009.0
+AND.NOT X1009.1
+AND.NOT X1009.4
+WRT.NOT R17.0
+RD R17.0
+RD.STK R17.1
+AND.NOT R0.7
+OR.STK 
+AND.NOT R15.4
+AND.NOT X1009.2
+WRT R17.1
+RD R17.1
+TMR 9
+WRT R17.2
+RD F1.5
+OR R36.6
+OR R215.5
+RD.STK Y1002.3
+OR Y1001.2
+AND.STK 
+RD.STK.NOT R36.5
+OR.NOT K11.4
+AND.STK 
+AND R955.0
+AND.NOT Y1008.0
+AND.NOT Y1008.1
+AND.NOT F1.1
+WRT R215.5
+RD X1009.0
+AND.NOT R15.0
+AND.NOT X1009.2
+RD.STK R15.2
+AND R18.1
+OR.STK 
+RD.STK R31.0
+AND.NOT R215.5
+AND R2.0
+OR.STK 
+AND R215.4
+RD.STK R15.5
+AND.NOT Y1008.0
+OR.STK 
+AND.NOT R15.4
+AND.NOT Y1008.1
+AND.NOT Y1008.6
+WRT R15.5
+RD R15.5
+AND R17.2
+OR R215.2
+RD.STK.NOT X1009.1
+AND.NOT R31.1
+OR.NOT K8.0
+AND.STK 
+AND.NOT R15.4
+AND.NOT Y1008.1
+AND.NOT Y1008.6
+WRT R215.2
+RD R215.2
+RD.STK X1009.4
+AND R0.6
+AND R17.2
+OR.STK 
+AND.NOT Y1009.4
+AND.NOT R15.4
+AND.NOT Y1008.1
+AND.NOT Y1008.6
+WRT Y1008.0
+RD Y1008.0
+RD.STK R18.1
+AND R15.0
+AND.NOT R19.4
+OR.STK 
+WRT Y1003.0
+RD X1009.1
+AND.NOT R15.0
+AND.NOT X1009.2
+RD.STK R15.2
+AND R18.3
+OR.STK 
+RD.STK R31.1
+AND.NOT R215.5
+AND R2.0
+OR.STK 
+AND R215.4
+RD.STK R15.6
+AND.NOT Y1008.1
+OR.STK 
+AND.NOT R15.4
+AND.NOT Y1008.0
+AND.NOT Y1008.6
+WRT R15.6
+RD R15.6
+AND R17.2
+OR R215.6
+RD.STK.NOT X1009.0
+AND.NOT R31.0
+OR.NOT K8.0
+AND.STK 
+AND.NOT R15.4
+AND.NOT Y1008.0
+AND.NOT Y1008.6
+WRT R215.6
+RD R215.6
+AND.NOT Y1009.4
+AND.NOT R15.4
+AND.NOT Y1008.0
+AND.NOT Y1008.6
+WRT Y1008.1
+RD Y1008.1
+RD.STK R18.3
+AND R15.0
+AND.NOT R19.4
+OR.STK 
+WRT Y1003.1
+RD.NOT Y1008.0
+AND.NOT Y1008.1
+AND.NOT X1010.6
+AND.NOT X1010.5
+AND.NOT R17.0
+WRT R215.4
+RD R15.4
+AND.NOT R17.3
+AND.NOT R17.4
+AND.NOT K0.3
+OR R262.4
+RD.STK X1009.5
+OR R21.2
+AND R21.0
+OR.STK 
+AND R215.4
+AND.NOT R17.1
+WRT Y1009.4
+WRT Y1003.2
+RD X1009.4
+RD.STK R0.6
+AND.NOT R0.7
+AND.NOT Y1008.0
+AND.NOT Y1008.1
+OR.STK 
+AND.NOT R215.2
+AND.NOT R215.6
+AND.NOT F1.1
+WRT R0.6
+RD R0.6
+AND.NOT X1009.4
+SUB 24
+27
+20
+WRT R0.7
+RD R15.4
+AND R215.4
+WRT R217.5
+RD R215.2
+AND Y1008.0
+OR R18.0
+AND R2.0
+AND.NOT R217.5
+WRT R18.0
+RD R18.0
+OR R18.1
+AND R15.0
+WRT R18.1
+RD R215.6
+AND Y1008.1
+OR R18.2
+AND R2.0
+AND.NOT R217.5
+WRT R18.2
+RD R18.2
+OR R18.3
+AND R15.0
+WRT R18.3
+RD X1013.6
+AND.NOT R262.1
+RD.STK.NOT R262.1
+OR.NOT X1013.6
+AND R262.0
+OR.STK 
+AND.NOT R31.6
+AND.NOT R20.6
+AND.NOT X1012.0
+WRT R262.0
+RD.NOT X1013.6
+AND R262.0
+RD.STK R262.0
+OR X1013.6
+AND R262.1
+OR.STK 
+AND.NOT R31.6
+AND.NOT R20.6
+AND.NOT X1012.0
+WRT R262.1
+RD.NOT X1013.6
+AND R262.3
+WRT R262.2
+RD X1013.6
+WRT R262.3
+RD R31.5
+AND.NOT G5.6
+RD.STK R20.6
+AND.NOT R262.2
+OR.STK 
+AND.NOT R45.4
+AND.NOT R0.4
+AND.NOT R0.0
+AND.NOT R0.1
+AND.NOT F1.1
+WRT R20.6
+RD R262.0
+RD.STK R20.7
+AND.NOT R262.2
+OR.STK 
+AND.NOT R45.4
+AND.NOT R0.4
+AND.NOT R0.0
+AND.NOT R0.1
+AND.NOT X1012.0
+WRT R20.7
+RD R20.6
+OR R20.7
+WRT Y1008.3
+WRT Y1006.0
+RD X1010.0
+OR X1010.1
+OR X1010.2
+RD.STK R0.0
+AND.NOT R1.0
+AND.NOT F1.1
+OR.STK 
+AND.NOT K9.1
+WRT R0.0
+RD X1012.0
+OR R1.0
+AND R0.0
+AND.NOT K9.1
+WRT R1.0
+RD F1.0
+AND.NOT F4.5
+RD.STK X1010.2
+OR X1010.3
+OR.STK 
+AND.NOT R12.4
+AND.NOT K9.2
+WRT R0.1
+RD.NOT F1.0
+AND.NOT X1012.0
+SUB 24
+35
+3000
+WRT R201.5
+RD R0.1
+OR R200.3
+AND.NOT R1.2
+AND.NOT R201.5
+WRT R200.3
+RD X1012.0
+AND R200.3
+OR R1.2
+AND.NOT X1001.1
+AND.NOT R201.5
+WRT R1.2
+RD X1010.4
+OR X1011.2
+AND.NOT K9.3
+AND R0.3
+WRT R1.3
+RD X1012.0
+OR F1.1
+OR R1.4
+AND R1.3
+AND.NOT R201.6
+WRT R1.4
+RD R1.4
+SUB 24
+36
+1800000
+WRT R201.6
+RD R215.4
+AND X1009.7
+AND G8.4
+AND.NOT Y1012.6
+AND.NOT X1010.2
+WRT R21.0
+RD X1009.6
+RD.STK R21.2
+AND.NOT R21.3
+OR.STK 
+AND R21.0
+AND.NOT X1009.5
+WRT R21.2
+RD R21.2
+TMR 3
+WRT R21.3
+RD X1009.5
+OR R21.2
+AND R21.0
+WRT Y1008.6
+RD Y1008.6
+TMR 10
+WRT R21.1
+RD X1009.5
+AND R21.1
+AND.NOT Y1008.5
+AND.NOT K8.1
+RD.STK R31.4
+OR Y1008.4
+AND.NOT R45.4
+AND.NOT F1.1
+AND K8.1
+OR.STK 
+AND.NOT X1010.2
+WRT Y1008.4
+RD R21.2
+AND R21.1
+AND.NOT Y1008.4
+AND.NOT X1010.2
+WRT Y1008.5
+RD R41.2
+AND.NOT G5.6
+OR R210.3
+AND.NOT R210.6
+AND.NOT R0.4
+AND.NOT R0.0
+AND.NOT R0.1
+AND.NOT F1.1
+WRT Y1010.1
+RD R31.4
+AND.NOT K8.1
+AND.NOT G5.6
+OR Y1011.2
+AND.NOT R45.4
+AND.NOT R0.4
+AND.NOT R0.0
+AND.NOT R0.1
+AND.NOT F1.1
+WRT Y1011.2
+RD G8.4
+WRT Y1010.2
+RD R36.6
+OR G6.4
+AND.NOT R36.5
+AND.NOT F1.1
+WRT G6.4
+RD.NOT X1006.2
+AND X1006.3
+AND X1006.4
+AND X1006.5
+AND X1006.6
+AND X1006.7
+WRT R191.1
+RD R191.1
+AND.NOT R340.0
+AND.NOT R340.1
+AND.NOT R340.2
+AND.NOT R340.3
+AND.NOT R340.4
+WRT R191.0
+RD R340.0
+AND X1006.2
+RD.STK.NOT X1006.3
+AND.NOT X1006.2
+OR.STK 
+WRT R340.0
+RD R340.1
+AND X1006.2
+RD.STK.NOT X1006.4
+AND.NOT X1006.2
+OR.STK 
+WRT R340.1
+RD R340.2
+AND X1006.2
+RD.STK.NOT X1006.5
+AND.NOT X1006.2
+OR.STK 
+WRT R340.2
+RD R340.3
+AND X1006.2
+RD.STK.NOT X1006.6
+AND.NOT X1006.2
+OR.STK 
+WRT R340.3
+RD R340.4
+AND X1006.2
+RD.STK.NOT X1006.7
+AND.NOT X1006.2
+OR.STK 
+WRT R340.4
+RD F1.1
+RD.STK R0.3
+AND.NOT X1006.2
+SUB 27
+2
+21
+R340
+R344
+0
+11
+21
+31
+41
+51
+61
+71
+81
+91
+101
+111
+121
+131
+141
+151
+161
+171
+181
+191
+201
+WRT R92.6
+RD F1.1
+RD.STK R0.3
+SUB 37
+1002
+R474
+R484
+G12
+WRT R92.7
+RD X1003.3
+AND X1003.4
+AND X1003.5
+AND X1003.6
+AND X1003.7
+WRT R81.0
+RD.NOT X1003.3
+AND.NOT X1003.2
+WRT R360.0
+RD.NOT X1003.4
+AND.NOT X1003.2
+WRT R360.1
+RD.NOT X1003.5
+AND.NOT X1003.2
+WRT R360.2
+RD.NOT X1003.6
+AND.NOT X1003.2
+WRT R360.3
+RD.NOT X1003.7
+AND.NOT X1003.2
+WRT R360.4
+RD.NOT X1012.7
+OR.NOT R3.0
+RD.STK.NOT X1008.6
+OR.NOT R3.1
+AND.STK 
+WRT R203.1
+RD X1012.7
+AND R3.0
+AND.NOT R3.2
+RD.STK X1008.6
+AND R3.1
+AND.NOT R3.3
+OR.STK 
+WRT R203.2
+RD F1.1
+RD.STK R203.1
+AND.NOT X1003.2
+SUB 27
+2
+25
+R360
+R364
+0
+76
+101
+126
+151
+201
+251
+316
+401
+501
+626
+801
+1001
+1251
+1601
+2001
+2501
+3151
+4001
+5001
+6251
+10001
+20001
+3001
+4001
+WRT R180.1
+RD F1.1
+RD.STK R157.4
+OR R157.5
+AND R203.1
+AND.NOT X1006.2
+SUB 27
+2
+21
+R340
+R368
+0
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+WRT R180.4
+RD F1.1
+RD.STK R157.4
+OR R157.5
+SUB 38
+1004
+R364
+R368
+R372
+WRT R180.5
+RD F1.1
+RD.STK R157.4
+OR R157.5
+SUB 39
+4
+R372
+10
+R376
+WRT R180.3
+RD F1.1
+RD.STK R157.4
+RD.STK R157.5
+AND G46.7
+OR.STK 
+AND R203.1
+AND R0.3
+SUB 37
+1002
+R474
+R420
+G10
+WRT R180.2
+RD F1.1
+RD.STK R157.4
+AND R203.2
+AND.NOT K9.4
+SUB 36
+2
+R474
+25535
+G10
+WRT R180.6
+RD R180.0
+OR.NOT R180.0
+WRT R180.0
+RD R0.3
+SUB 25
+1
+R340
+0
+R192
+RD.NOT R192.0
+AND.NOT R192.1
+AND.NOT R192.4
+AND.NOT R192.5
+WRT.NOT G14.0
+RD.NOT R192.0
+AND.NOT R192.1
+AND.NOT R192.2
+AND.NOT R192.3
+WRT.NOT G14.1
+RD.NOT K8.6
+OR.NOT R230.1
+AND G8.4
+AND G8.0
+AND.NOT R191.0
+WRT G130.0
+WRT G130.1
+RD G8.4
+AND G8.0
+AND.NOT R191.0
+WRT G130.2
+RD R0.0
+AND.NOT R219.2
+AND.NOT R1.0
+RD.STK R0.1
+AND.NOT R219.2
+AND.NOT R1.2
+OR.STK 
+RD.STK R1.3
+AND.NOT R1.4
+OR F1.2
+RD.STK R400.2
+AND K6.6
+OR.STK 
+AND.NOT R219.4
+OR.STK 
+RD.STK Y1010.1
+OR R241.4
+OR R207.3
+OR R230.2
+AND.NOT R7.3
+OR.STK 
+RD.STK R210.4
+OR R241.5
+AND.NOT R248.0
+OR.STK 
+RD.STK R12.1
+AND.NOT R7.3
+OR.STK 
+AND.NOT K0.6
+AND X1012.4
+WRT Y1008.7
+RD R41.2
+OR R210.3
+AND X1012.1
+OR R210.7
+AND.NOT R210.6
+AND.NOT F1.1
+WRT R210.7
+RD R210.7
+OR R210.6
+AND.NOT R210.5
+AND.NOT F1.1
+WRT R210.6
+RD R210.6
+AND.NOT X1012.1
+SUB 24
+40
+100
+WRT R210.5
+RD.NOT F1.0
+AND R200.1
+AND.NOT R0.0
+AND.NOT R0.1
+AND.NOT R1.3
+WRT.NOT R19.2
+RD.NOT R19.2
+AND.NOT R202.5
+AND.NOT R15.0
+WRT.NOT R19.3
+RD R19.3
+AND.NOT R19.5
+SUB 24
+22
+400
+WRT R19.4
+RD R12.1
+RD.STK R119.6
+AND.NOT K11.2
+OR.STK 
+AND.NOT R19.5
+SUB 24
+42
+900
+WRT R19.7
+RD R19.4
+OR R19.7
+SUB 24
+23
+100
+WRT R19.5
+RD R19.7
+AND.NOT R26.2
+RD.STK.NOT R26.2
+OR.NOT R19.7
+AND R26.1
+OR.STK 
+RD.STK.NOT R211.1
+OR R211.4
+AND.STK 
+WRT R26.1
+RD.NOT R19.7
+AND R26.1
+RD.STK R26.1
+OR R19.7
+AND R26.2
+OR.STK 
+WRT R26.2
+RD R0.0
+OR R0.1
+AND.NOT R219.3
+SUB 24
+20
+50
+WRT R219.2
+RD R219.2
+SUB 24
+21
+250
+WRT R219.3
+RD R1.3
+OR F1.2
+RD.STK R400.2
+AND K6.6
+OR.STK 
+AND.NOT R219.5
+SUB 24
+24
+50
+WRT R219.4
+RD R219.4
+SUB 24
+25
+3000
+WRT R219.5
+RD K13.0
+WRT G126.0
+WRT G126.1
+WRT G126.2
+RD R180.0
+SUB 41
+17
+RD X1010.0
+AND.NOT K9.1
+WRT A0.0
+RD.NOT X1012.4
+RD.STK A0.3
+AND.NOT F0.6
+OR.STK 
+AND.NOT K9.1
+WRT A0.3
+RD X1012.4
+AND R0.4
+AND.NOT R0.0
+RD.STK A0.4
+AND.NOT F0.6
+OR.STK 
+AND.NOT K9.1
+WRT A0.4
+RD X1010.1
+AND.NOT K9.1
+WRT A0.5
+RD X1010.2
+OR X1010.3
+AND.NOT K9.2
+WRT A0.6
+RD X1010.4
+AND.NOT K9.3
+WRT A1.0
+RD X1011.2
+AND.NOT K9.3
+WRT A1.1
+RD F1.2
+WRT A1.3
+RD K9.0
+AND.NOT R211.1
+WRT A1.4
+RD K9.1
+WRT A1.5
+RD K9.2
+WRT A1.6
+RD K9.3
+WRT A1.7
+RD F1.0
+AND.NOT K9.2
+AND.NOT R180.0
+WRT A2.0
+RD.NOT X1007.0
+AND.NOT X1007.1
+AND.NOT X1007.2
+AND.NOT X1007.3
+WRT G43.7
+RD X1007.0
+OR.NOT X1007.0
+AND.NOT X1007.1
+AND.NOT X1007.2
+AND.NOT X1007.3
+WRT R10.0
+RD X1007.0
+AND X1007.1
+AND.NOT X1007.2
+AND.NOT X1007.3
+WRT R5.1
+RD.NOT X1007.0
+AND X1007.1
+AND.NOT X1007.2
+AND.NOT X1007.3
+WRT R5.2
+RD.NOT X1007.0
+AND X1007.1
+AND X1007.2
+AND.NOT X1007.3
+WRT G43.5
+RD X1007.0
+AND X1007.1
+AND X1007.2
+AND.NOT X1007.3
+WRT R5.0
+RD.NOT R5.0
+AND.NOT R5.1
+AND.NOT R5.2
+AND.NOT G43.5
+WRT.NOT R157.5
+RD.NOT R5.1
+WRT G43.0
+RD.NOT R955.0
+AND.NOT R5.1
+AND.NOT R5.2
+AND R5.0
+AND.NOT G43.5
+WRT G43.1
+RD.NOT R955.0
+RD.STK R245.2
+OR R245.4
+AND R230.1
+OR.STK 
+AND.NOT R5.1
+AND.NOT R5.2
+AND.NOT R5.0
+AND.NOT G43.5
+WRT G43.2
+RD.NOT F3.2
+AND.NOT F3.7
+WRT.NOT R1.6
+RD.NOT F3.3
+AND.NOT F3.5
+AND.NOT G43.5
+WRT.NOT R2.0
+RD.NOT F3.3
+AND.NOT F3.6
+WRT.NOT R202.0
+RD.NOT F3.3
+AND.NOT F3.5
+AND.NOT F3.6
+WRT.NOT R202.1
+RD X1009.3
+AND.NOT R262.5
+RD.STK.NOT R262.5
+OR.NOT X1009.3
+AND R262.4
+OR.STK 
+WRT R262.4
+RD.NOT X1009.3
+AND R262.4
+RD.STK R262.4
+OR X1009.3
+AND R262.5
+OR.STK 
+WRT R262.5
+RD X1005.1
+AND.NOT R262.7
+RD.STK.NOT R262.7
+OR.NOT X1005.1
+AND R262.6
+OR.STK 
+AND.NOT X1012.0
+WRT R262.6
+WRT Y1006.1
+RD.NOT X1005.1
+AND R262.6
+RD.STK R262.6
+OR X1005.1
+AND R262.7
+OR.STK 
+AND.NOT X1012.0
+WRT R262.7
+RD R30.3
+OR R12.4
+AND R262.6
+WRT R12.4
+RD.NOT R12.4
+OR R28.0
+AND R12.2
+RD.STK R12.5
+AND.NOT R12.2
+OR.STK 
+SUB 24
+51
+100
+WRT R28.0
+RD R12.2
+SUB 24
+52
+1000
+WRT R28.1
+RD R12.2
+AND.NOT R28.0
+SUB 24
+53
+5000
+WRT R28.2
+RD.NOT R28.0
+AND R28.2
+OR R28.0
+AND R12.2
+AND R262.6
+SUB 24
+54
+5000
+WRT R28.3
+RD R262.6
+AND R28.2
+AND R28.3
+OR Y1009.0
+AND R12.4
+WRT Y1009.0
+RD X1004.7
+AND.NOT R265.1
+AND R157.4
+WRT R265.0
+RD X1004.7
+AND R157.4
+WRT R265.1
+RD R265.3
+AND R265.0
+WRT R265.2
+RD.NOT R265.3
+AND R265.0
+OR R265.3
+AND.NOT R265.2
+AND R157.4
+WRT R265.3
+RD X1004.7
+AND.NOT R265.5
+AND R157.5
+WRT R265.4
+RD X1004.7
+AND R157.5
+WRT R265.5
+RD R265.7
+AND R265.4
+WRT R265.6
+RD.NOT R265.7
+AND R265.4
+OR R265.7
+AND.NOT R265.6
+AND R157.5
+AND.NOT R12.2
+AND.NOT R4.3
+AND.NOT F1.1
+WRT R265.7
+RD R36.2
+OR R46.7
+AND.NOT R36.1
+AND.NOT R12.2
+AND.NOT F1.1
+WRT R46.7
+RD R265.3
+OR R265.7
+AND.NOT R46.7
+AND.NOT F1.5
+WRT G46.7
+WRT Y1005.3
+RD R265.7
+AND R157.5
+AND.NOT F0.5
+TMR 20
+WRT R4.3
+RD X1004.1
+AND.NOT R263.1
+RD.STK.NOT R263.1
+OR.NOT X1004.1
+AND G5.6
+OR.STK 
+WRT G5.6
+WRT Y1004.1
+RD.NOT X1004.1
+AND G5.6
+RD.STK G5.6
+OR X1004.1
+AND R263.1
+OR.STK 
+WRT R263.1
+RD X1004.2
+AND.NOT R263.2
+RD.STK.NOT R263.2
+OR.NOT X1004.2
+AND G44.1
+OR.STK 
+WRT G44.1
+WRT Y1004.2
+RD.NOT X1004.2
+AND G44.1
+RD.STK G44.1
+OR X1004.2
+AND R263.2
+OR.STK 
+WRT R263.2
+RD X1004.3
+AND.NOT R263.3
+RD.STK.NOT R263.3
+OR.NOT X1004.3
+AND G108.2
+OR.STK 
+WRT G108.2
+WRT Y1004.3
+RD.NOT X1004.3
+AND G108.2
+RD.STK G108.2
+OR X1004.3
+AND R263.3
+OR.STK 
+WRT R263.3
+RD X1004.4
+AND.NOT R263.4
+RD.STK.NOT R263.4
+OR.NOT X1004.4
+AND G46.1
+OR.STK 
+RD.STK F3.5
+AND F2.4
+OR.STK 
+RD.STK K10.7
+OR R288.0
+OR.STK 
+WRT G46.1
+WRT Y1005.0
+RD.NOT X1004.4
+AND G46.1
+RD.STK G46.1
+OR X1004.4
+AND R263.4
+OR.STK 
+WRT R263.4
+RD X1004.5
+AND.NOT R263.5
+RD.STK.NOT R263.5
+OR.NOT X1004.5
+AND Y1005.1
+OR.STK 
+WRT Y1005.1
+RD.NOT X1004.5
+AND Y1005.1
+RD.STK Y1005.1
+OR X1004.5
+AND R263.5
+OR.STK 
+WRT R263.5
+RD X1004.6
+AND.NOT R263.6
+RD.STK.NOT R263.6
+OR.NOT X1004.6
+AND G44.0
+OR.STK 
+WRT G44.0
+WRT Y1005.2
+RD.NOT X1004.6
+AND G44.0
+RD.STK G44.0
+OR X1004.6
+AND R263.6
+OR.STK 
+WRT R263.6
+RD X1004.0
+AND.NOT R263.7
+RD.STK.NOT R263.7
+OR.NOT X1004.0
+AND R2.5
+OR.STK 
+AND R157.5
+AND G8.0
+AND.NOT R12.2
+AND.NOT F1.1
+WRT R2.5
+RD.NOT X1004.0
+AND R2.5
+RD.STK R2.5
+OR X1004.0
+AND R263.7
+OR.STK 
+AND R157.5
+AND G8.0
+AND.NOT R12.2
+AND.NOT F1.1
+WRT R263.7
+RD.NOT X1013.3
+OR R241.0
+AND R2.5
+WRT R241.0
+RD.NOT X1013.4
+OR R241.1
+AND R2.5
+WRT R241.1
+RD.NOT X1013.7
+OR R241.2
+AND R2.5
+WRT R241.2
+RD R241.0
+OR.NOT K8.4
+AND X1013.3
+AND R2.5
+AND.NOT K8.7
+WRT G41.0
+RD R241.0
+OR.NOT K8.4
+AND X1013.3
+AND R2.5
+AND K8.7
+WRT G41.1
+RD R241.1
+OR.NOT K8.4
+AND X1013.4
+AND R2.5
+AND.NOT K8.7
+WRT G41.5
+RD R241.1
+OR.NOT K8.4
+AND X1013.4
+AND R2.5
+AND K8.7
+WRT G41.4
+RD R241.2
+OR.NOT K8.4
+AND X1013.7
+AND R2.5
+WRT G42.0
+WRT G42.1
+RD.NOT G41.0
+AND.NOT G41.1
+AND.NOT G41.4
+AND.NOT G41.5
+AND.NOT G42.0
+AND.NOT G42.1
+WRT.NOT R202.5
+RD R202.5
+OR R2.5
+AND.NOT R19.4
+WRT Y1004.0
+RD R0.3
+AND.NOT R20.2
+AND.NOT X1010.4
+WRT Y1010.0
+RD Y1010.0
+TMR 15
+WRT R20.1
+RD R20.1
+RD.STK R20.2
+AND.NOT R12.5
+OR.STK 
+AND.NOT R20.5
+WRT R20.2
+RD R20.2
+AND.NOT R20.4
+SUB 24
+45
+59950
+WRT R20.3
+RD R20.3
+SUB 24
+46
+50
+WRT R20.4
+RD.NOT R0.3
+RD.STK.NOT R0.3
+RD.STK.NOT R20.2
+RD.STK R20.3
+AND.NOT R20.5
+SUB 5
+1
+WRT R20.5
+RD R955.0
+AND.NOT F1.1
+WRT R955.0
+RD R0.3
+AND R400.6
+AND.NOT R402.2
+WRT R402.0
+RD F1.1
+RD.STK R402.0
+SUB 36
+2
+R474
+211
+R430
+WRT R403.0
+RD F1.1
+RD.STK R402.0
+SUB 36
+2
+R474
+0
+R436
+WRT R403.1
+RD F1.1
+RD.STK R402.0
+SUB 36
+2
+R474
+-1
+R438
+WRT R403.2
+RD R402.0
+SUB 51
+R430
+WRT R402.1
+RD R402.1
+OR R402.2
+AND.NOT R402.3
+AND R0.3
+WRT R402.2
+RD R0.3
+AND R400.6
+AND.NOT R502.2
+WRT R502.0
+RD F1.1
+RD.STK R502.0
+SUB 36
+2
+R474
+26
+R530
+WRT R503.0
+RD R502.0
+SUB 51
+R530
+WRT R502.1
+RD R502.1
+OR R502.2
+AND.NOT R402.3
+AND R0.3
+WRT R502.2
+RD R402.2
+AND R502.2
+SUB 24
+64
+500
+WRT R402.3
+RD R402.2
+AND R502.2
+SUB 24
+65
+50
+WRT R402.4
+RD R402.2
+AND R402.4
+SUB 24
+66
+50
+WRT R402.5
+RD R402.4
+AND.NOT R402.5
+WRT R402.6
+RD R402.6
+SUB 32
+4
+2050
+R540
+RD R402.6
+AND R9000.1
+WRT R504.0
+RD R402.6
+AND.NOT R9000.1
+WRT R507.0
+RD R504.0
+OR K5.6
+AND.NOT R507.0
+WRT K5.6
+RD.NOT R3.0
+OR.NOT X1012.7
+RD.STK.NOT R3.1
+OR.NOT X1008.6
+AND.STK 
+AND.NOT K5.6
+AND.NOT F2.1
+WRT.NOT R505.6
+RD R402.6
+SUB 32
+1002
+R440
+R474
+RD R9000.1
+OR R409.0
+AND R402.6
+AND.NOT R409.1
+WRT R409.0
+RD.NOT R9000.1
+OR R409.1
+AND R402.6
+AND.NOT R409.0
+WRT R409.1
+RD F1.1
+RD.STK R402.6
+AND R409.0
+SUB 38
+2
+R440
+-1
+R490
+WRT R408.0
+RD F1.1
+RD.STK R402.6
+AND R409.1
+SUB 38
+2
+R440
+1
+R490
+WRT R408.1
+RD R402.6
+AND F102.1
+SUB 32
+1002
+R442
+R474
+RD R9000.1
+OR R409.2
+AND R402.6
+AND.NOT R409.3
+WRT R409.2
+RD.NOT R9000.1
+OR R409.3
+AND R402.6
+AND.NOT R409.2
+WRT R409.3
+RD F1.1
+RD.STK R402.6
+AND R409.2
+SUB 38
+2
+R442
+-1
+R492
+WRT R408.2
+RD F1.1
+RD.STK R402.6
+AND R409.3
+SUB 38
+2
+R442
+1
+R492
+WRT R408.3
+RD R402.6
+AND F102.2
+SUB 32
+1002
+R444
+R474
+RD R9000.1
+OR R409.4
+AND R402.6
+AND.NOT R409.5
+WRT R409.4
+RD.NOT R9000.1
+OR R409.5
+AND R402.6
+AND.NOT R409.4
+WRT R409.5
+RD F1.1
+RD.STK R402.6
+AND R409.4
+SUB 38
+2
+R444
+-1
+R494
+WRT R408.4
+RD F1.1
+RD.STK R402.6
+AND R409.5
+SUB 38
+2
+R444
+1
+R494
+WRT R408.5
+RD F1.1
+RD.STK R402.6
+SUB 36
+1002
+R474
+R490
+D2
+WRT R403.4
+RD F1.1
+RD.STK R402.6
+SUB 36
+1002
+R474
+R492
+D12
+WRT R403.5
+RD F1.1
+RD.STK R402.6
+SUB 36
+1002
+R474
+R494
+D22
+WRT R403.6
+RD.NOT K6.0
+AND.NOT K6.1
+AND.NOT K6.2
+AND.NOT K6.3
+WRT.NOT R400.0
+RD.NOT F0.5
+OR R191.0
+AND.NOT R3.0
+AND.NOT R3.1
+AND.NOT R11.0
+OR R81.0
+WRT.NOT R400.3
+RD R400.3
+OR R400.6
+AND R0.3
+AND.NOT F1.1
+WRT R400.6
+RD R400.2
+OR R400.4
+AND R400.0
+AND.NOT R400.3
+AND.NOT F1.1
+WRT R400.4
+RD R400.0
+AND R400.3
+AND.NOT R505.6
+AND.NOT F1.1
+SUB 24
+63
+500
+WRT R400.5
+RD R400.5
+AND R402.6
+WRT R400.1
+RD R400.1
+AND F102.0
+SUB 32
+1002
+D0
+R490
+RD R400.1
+AND F102.0
+AND R9000.1
+WRT R404.0
+RD R400.1
+AND F102.0
+AND.NOT R9000.1
+WRT R404.1
+RD R404.0
+OR K5.0
+AND F102.0
+AND.NOT R404.1
+WRT K5.0
+RD R400.1
+AND F102.0
+AND K5.0
+AND.NOT R505.6
+WRT R496.0
+RD R496.0
+SUB 32
+1002
+D6
+R490
+RD R496.0
+AND R9000.1
+WRT R496.1
+RD R496.0
+AND.NOT R9000.1
+WRT R496.2
+RD R496.1
+OR R496.3
+AND.NOT R496.2
+AND K5.0
+WRT R496.3
+RD F1.1
+RD.STK K5.0
+AND R496.3
+AND.NOT R505.6
+SUB 36
+1002
+R474
+R490
+D6
+WRT R496.4
+RD F1.1
+RD.STK.NOT K5.0
+AND.NOT R496.3
+AND.NOT R405.7
+SUB 36
+2
+R474
+0
+D6
+WRT R496.5
+RD R400.1
+OR R405.1
+AND K5.0
+AND R400.5
+AND.NOT R505.6
+WRT R405.1
+RD.NOT R400.1
+OR R405.2
+AND R405.1
+WRT R405.2
+RD R400.1
+AND K5.0
+OR R405.3
+AND R405.2
+AND R400.5
+WRT R405.3
+RD.NOT R400.1
+OR R405.4
+AND R405.3
+WRT R405.4
+RD R400.1
+AND K5.0
+OR R405.5
+AND R405.4
+AND R400.5
+WRT R405.5
+RD R410.0
+OR R405.6
+AND R400.4
+WRT R405.6
+RD.NOT K6.4
+AND.NOT K6.5
+AND R405.1
+RD.STK K6.4
+AND.NOT K6.5
+AND R405.3
+OR.STK 
+RD.STK K6.5
+AND R405.5
+OR.STK 
+AND K5.0
+OR R410.0
+AND R400.5
+WRT R410.0
+RD R410.0
+OR R405.6
+WRT R405.7
+RD R400.1
+AND F102.1
+SUB 32
+1002
+D10
+R492
+RD R400.1
+AND F102.1
+AND R9000.1
+WRT R404.2
+RD R400.1
+AND F102.1
+AND.NOT R9000.1
+WRT R404.3
+RD R404.2
+OR K5.1
+AND F102.1
+AND.NOT R404.3
+WRT K5.1
+RD R400.1
+AND F102.1
+AND K5.1
+AND.NOT R505.6
+WRT R497.0
+RD R497.0
+SUB 32
+1002
+D16
+R492
+RD R497.0
+AND R9000.1
+WRT R497.1
+RD R497.0
+AND.NOT R9000.1
+WRT R497.2
+RD R497.1
+OR R497.3
+AND.NOT R497.2
+AND K5.1
+WRT R497.3
+RD F1.1
+RD.STK K5.1
+AND R497.3
+AND.NOT R505.6
+SUB 36
+1002
+R474
+R492
+D16
+WRT R497.4
+RD F1.1
+RD.STK.NOT K5.1
+AND.NOT R497.3
+AND.NOT R406.7
+SUB 36
+2
+R474
+0
+D16
+WRT R497.5
+RD R400.1
+OR R406.1
+AND K5.1
+AND R400.5
+AND.NOT R505.6
+WRT R406.1
+RD.NOT R400.1
+OR R406.2
+AND R406.1
+WRT R406.2
+RD R400.1
+AND K5.1
+OR R406.3
+AND R406.2
+AND R400.5
+WRT R406.3
+RD.NOT R400.1
+OR R406.4
+AND R406.3
+WRT R406.4
+RD R400.1
+AND K5.1
+OR R406.5
+AND R406.4
+AND R400.5
+WRT R406.5
+RD R410.1
+OR R406.6
+AND R400.4
+WRT R406.6
+RD.NOT K6.4
+AND.NOT K6.5
+AND R406.1
+RD.STK K6.4
+AND.NOT K6.5
+AND R406.3
+OR.STK 
+RD.STK K6.5
+AND R406.5
+OR.STK 
+AND K5.1
+OR R410.1
+AND R400.5
+WRT R410.1
+RD R410.1
+OR R406.6
+WRT R406.7
+RD R400.1
+AND F102.2
+SUB 32
+1002
+D20
+R494
+RD R400.1
+AND F102.2
+AND R9000.1
+WRT R404.4
+RD R400.1
+AND F102.2
+AND.NOT R9000.1
+WRT R404.5
+RD R404.4
+OR K5.2
+AND F102.2
+AND.NOT R404.5
+WRT K5.2
+RD R400.1
+AND F102.2
+AND K5.2
+AND.NOT R505.6
+WRT R498.0
+RD R498.0
+SUB 32
+1002
+D26
+R494
+RD R498.0
+AND R9000.1
+WRT R498.1
+RD R498.0
+AND.NOT R9000.1
+WRT R498.2
+RD R498.1
+OR R498.3
+AND.NOT R498.2
+AND K5.2
+WRT R498.3
+RD F1.1
+RD.STK K5.2
+AND R498.3
+AND.NOT R505.6
+SUB 36
+1002
+R474
+R494
+D26
+WRT R498.4
+RD F1.1
+RD.STK.NOT K5.2
+AND.NOT R498.3
+AND.NOT R407.7
+SUB 36
+2
+R474
+0
+D26
+WRT R498.5
+RD R400.1
+OR R407.1
+AND K5.2
+AND R400.5
+AND.NOT R505.6
+WRT R407.1
+RD.NOT R400.1
+OR R407.2
+AND R407.1
+WRT R407.2
+RD R400.1
+AND K5.2
+OR R407.3
+AND R407.2
+AND R400.5
+WRT R407.3
+RD.NOT R400.1
+OR R407.4
+AND R407.3
+WRT R407.4
+RD R400.1
+AND K5.2
+OR R407.5
+AND R407.4
+AND R400.5
+WRT R407.5
+RD R410.2
+OR R407.6
+AND R400.4
+WRT R407.6
+RD.NOT K6.4
+AND.NOT K6.5
+AND R407.1
+RD.STK K6.4
+AND.NOT K6.5
+AND R407.3
+OR.STK 
+RD.STK K6.5
+AND R407.5
+OR.STK 
+AND K5.2
+OR R410.2
+AND R400.5
+WRT R410.2
+RD R410.2
+OR R407.6
+WRT R407.7
+RD R410.0
+OR R410.1
+OR R410.2
+AND R400.0
+AND R400.5
+AND.NOT R505.6
+WRT R400.2
+RD R400.2
+AND K6.0
+WRT R401.0
+RD R400.2
+AND.NOT K6.0
+AND K6.1
+WRT R401.1
+RD R400.2
+AND.NOT K6.0
+AND.NOT K6.1
+AND K6.2
+WRT R401.2
+RD R400.2
+AND.NOT K6.0
+AND.NOT K6.1
+AND.NOT K6.2
+AND K6.3
+WRT R401.3
+RD.NOT R401.1
+AND.NOT R401.2
+AND.NOT R401.3
+AND R400.2
+OR.NOT R400.2
+WRT.NOT R412.0
+RD.NOT R401.1
+AND.NOT R401.3
+AND R400.2
+WRT.NOT R412.1
+RD.NOT R401.2
+AND.NOT R401.3
+AND R400.2
+OR.NOT R400.2
+WRT.NOT R412.2
+RD R400.2
+WRT.NOT R412.3
+RD F1.1
+RD.STK R180.0
+SUB 38
+1004
+R376
+R412
+R416
+WRT R411.0
+RD F1.1
+RD.STK R180.0
+SUB 39
+4
+R416
+10
+R420
+WRT R411.1
+RD F1.1
+RD.STK R180.0
+SUB 38
+1004
+R344
+R412
+R480
+WRT R411.2
+RD F1.1
+RD.STK R180.0
+SUB 39
+4
+R480
+10
+R484
+WRT R411.3
+RD.NOT R405.7
+AND.NOT R406.7
+AND.NOT R407.7
+WRT R404.7
+RD F1.1
+RD.STK R405.7
+OR R406.7
+OR R407.7
+SUB 36
+2
+R474
+11111
+R476
+WRT R410.3
+RD F1.1
+RD.STK R404.7
+SUB 36
+2
+R474
+0
+R476
+WRT R410.4
+RD F1.1
+RD.STK R405.7
+OR R404.7
+SUB 36
+1002
+R474
+R476
+D4
+WRT R410.5
+RD F1.1
+RD.STK R406.7
+OR R404.7
+SUB 36
+1002
+R474
+R476
+D14
+WRT R410.6
+RD F1.1
+RD.STK R407.7
+OR R404.7
+SUB 36
+1002
+R474
+R476
+D24
+WRT R410.7
+SUB 2
+%
+%@4
+A00.0 1010@BCADBCDEB8@ @D3B0C0@ @B5@-@CADEDB@-@C4DE@                                              "@B7AEB3C3DEDDCADEDDC5B2@ @B6B8C6DDBCC3B8C0DEBBB2@"
+A00.1 1020@BCADBCDEB8@ @DAB2B7ACB8@ @B5B2D9@ @B2BCDEAEB3@                                           (@CCDBB0C4@,@D3B0C0@)
+A00.2 1030@CBBCDEAEB3@ @C3B2BC@ @BCDEAEB3C0B2C3DEBD@
+A00.3 1040@CBBCDEAEB3@ @C3B2BC@/@B5B0CADEC4D7CDDED9BCDEAEB3C0B2C3DEBD@
+A00.4 1050"@B6B2BCDEAE@/@D8BEAFC4@ @CEDEC0DDA6@ @B5BCC3B8C0DEBBB2@"
+A00.5 1060@BEAFBBB8D5D3@-@C0@ @B5@-@CADEDB@-@C4DE@                                               "@B7AEB3C3DEDDCADEDDC5B2@ @B6B8C6DDBCC3B8C0DEBBB2@"
+A00.6 1070@BAB3B8DEC1ACB8C0DEC2D3@-@C0@ @B5@-@CADEDBB0C4DE@                                          "@B7AEB3C3DEDDCADEDDC5B2@ @B6B8C6DDBCC3B8C0DEBBB2@"
+A00.7 1080@BADDCCDFDAAFBBB0@ @B8B3B7@ @B1C2D8AEB8@ @CCBFB8C3DEBD@
+A01.0 2010@BCADB3C4DEB3D2DD@ @B5B2D9CEDFDDCCDF@ @B5@-@CADEDB@-@C4DE@
+A01.1 2020@BCADB3C4DEB3D2DD@ @B5B2D9B6DECCBFB8BCC3B2CFBD@                                          "@B7ADB3D5BCC3B8C0DEBBB2@"
+A01.2 2030@C3DEDDBFB3CADEDD@ @C4DEB1B5B0CCDFDD@
+A01.3 2040@CADEAFC3D8@ @B1D7B0D1@                                                      "@C3DEDDB9DEDDA6B5C4BBBDDEC6@ @C3DEDDC1A6BAB3B6DDBCC3B8C0DEBBB2@"
+A01.4 2050@B1D7B0D1@ @D2AFBEB0BCDE@ @CBAEB3BCDE@ @BEAFC3B2@ @C1ADB3@ K9.0="1"
+A01.5 2060@BCADBCDEB8@ @B9B2@ @B1D7B0D1@ @B7AEB3BEB2@ @B6B2BCDEAE@  K9.1="1"
+A01.6 2070@CEBCDEAE@ @B7B6B2@ @B1D7B0D1@ @B7AEB3BEB2@ @B6B2BCDEAE@  K9.2="1"
+A01.7 2080@BCADB3C4DEB3@ @D2DD@ @B1D7B0D1@ @B7AEB3BEB2@ @B6B2BCDEAE@ K9.3="1"
+A02.0 3000NC@B1D7B0D1@ "NO.@B6B8C6DDBC@ @B6B2BCDEAE@/@D8BEAFC4@ @CEDEC0DDA6@ @B5BCC3B8C0DEBBB2@"
+%
+%@5
+%
+%@E
+

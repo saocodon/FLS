@@ -1,0 +1,1851 @@
+{
+  "source": "FANUC PMC Programming Manual B-64513EN/01, section 2.1.9",
+  "entries": [
+    {
+      "sub": 1,
+      "name": "END1",
+      "meaning": "End of first-level program",
+      "classification": "Active",
+      "manual_section": "2.1.9",
+      "manual_page": 64
+    },
+    {
+      "sub": 2,
+      "name": "END2",
+      "meaning": "End of second-level program",
+      "classification": "Active",
+      "manual_section": "2.1.9",
+      "manual_page": 64
+    },
+    {
+      "sub": 3,
+      "name": "TMR",
+      "meaning": "Timer processing",
+      "classification": "Active",
+      "manual_section": "2.1.9",
+      "manual_page": 64,
+      "aliases": [
+        "T"
+      ]
+    },
+    {
+      "sub": 4,
+      "name": "DEC",
+      "meaning": "Decoding",
+      "classification": "Active",
+      "manual_section": "2.1.9",
+      "manual_page": 64,
+      "aliases": [
+        "D"
+      ]
+    },
+    {
+      "sub": 5,
+      "name": "CTR",
+      "meaning": "Counter processing",
+      "classification": "Active",
+      "manual_section": "2.1.9",
+      "manual_page": 64
+    },
+    {
+      "sub": 6,
+      "name": "ROT",
+      "meaning": "Rotation control",
+      "classification": "Active",
+      "manual_section": "2.1.9",
+      "manual_page": 64
+    },
+    {
+      "sub": 7,
+      "name": "COD",
+      "meaning": "Code conversion",
+      "classification": "Active",
+      "manual_section": "2.1.9",
+      "manual_page": 64
+    },
+    {
+      "sub": 8,
+      "name": "MOVE",
+      "meaning": "Data transfer after logical product",
+      "classification": "Active",
+      "manual_section": "2.1.9",
+      "manual_page": 64
+    },
+    {
+      "sub": 9,
+      "name": "COM",
+      "meaning": "Common line control",
+      "classification": "Active",
+      "manual_section": "2.1.9",
+      "manual_page": 64
+    },
+    {
+      "sub": 10,
+      "name": "JMP",
+      "meaning": "Jump",
+      "classification": "Active",
+      "manual_section": "2.1.9",
+      "manual_page": 64
+    },
+    {
+      "sub": 11,
+      "name": "PARI",
+      "meaning": "Parity check",
+      "classification": "Active",
+      "manual_section": "2.1.9",
+      "manual_page": 64
+    },
+    {
+      "sub": 14,
+      "name": "DCNV",
+      "meaning": "Data conversion",
+      "classification": "Active",
+      "manual_section": "2.1.9",
+      "manual_page": 64
+    },
+    {
+      "sub": 15,
+      "name": "COMP",
+      "meaning": "Comparison",
+      "classification": "Active",
+      "manual_section": "2.1.9",
+      "manual_page": 64
+    },
+    {
+      "sub": 16,
+      "name": "COIN",
+      "meaning": "Coincidence check",
+      "classification": "Active",
+      "manual_section": "2.1.9",
+      "manual_page": 64
+    },
+    {
+      "sub": 17,
+      "name": "DSCH",
+      "meaning": "Data search",
+      "classification": "Active",
+      "manual_section": "2.1.9",
+      "manual_page": 64
+    },
+    {
+      "sub": 18,
+      "name": "XMOV",
+      "meaning": "Index modification data transfer",
+      "classification": "Active",
+      "manual_section": "2.1.9",
+      "manual_page": 64
+    },
+    {
+      "sub": 19,
+      "name": "ADD",
+      "meaning": "Addition",
+      "classification": "Active",
+      "manual_section": "2.1.9",
+      "manual_page": 64
+    },
+    {
+      "sub": 20,
+      "name": "SUB",
+      "meaning": "Subtraction",
+      "classification": "Active",
+      "manual_section": "2.1.9",
+      "manual_page": 64
+    },
+    {
+      "sub": 21,
+      "name": "MUL",
+      "meaning": "Multiplication",
+      "classification": "Active",
+      "manual_section": "2.1.9",
+      "manual_page": 64
+    },
+    {
+      "sub": 22,
+      "name": "DIV",
+      "meaning": "Division",
+      "classification": "Active",
+      "manual_section": "2.1.9",
+      "manual_page": 64
+    },
+    {
+      "sub": 23,
+      "name": "NUME",
+      "meaning": "Constant definition",
+      "classification": "Active",
+      "manual_section": "2.1.9",
+      "manual_page": 64
+    },
+    {
+      "sub": 24,
+      "name": "TMRB",
+      "meaning": "Fixed-timer processing",
+      "classification": "Active",
+      "manual_section": "2.1.9",
+      "manual_page": 64
+    },
+    {
+      "sub": 25,
+      "name": "DECB",
+      "meaning": "Binary decoding",
+      "classification": "Active",
+      "manual_section": "2.1.9",
+      "manual_page": 64
+    },
+    {
+      "sub": 26,
+      "name": "ROTB",
+      "meaning": "Binary rotation control",
+      "classification": "Active",
+      "manual_section": "2.1.9",
+      "manual_page": 64
+    },
+    {
+      "sub": 27,
+      "name": "CODB",
+      "meaning": "Binary code conversion",
+      "classification": "Active",
+      "manual_section": "2.1.9",
+      "manual_page": 64
+    },
+    {
+      "sub": 28,
+      "name": "MOVOR",
+      "meaning": "Data transfer after logical sum",
+      "classification": "Active",
+      "manual_section": "2.1.9",
+      "manual_page": 64
+    },
+    {
+      "sub": 29,
+      "name": "COME",
+      "meaning": "End of common line control",
+      "classification": "Active",
+      "manual_section": "2.1.9",
+      "manual_page": 64
+    },
+    {
+      "sub": 30,
+      "name": "JMPE",
+      "meaning": "End of jump",
+      "classification": "Active",
+      "manual_section": "2.1.9",
+      "manual_page": 64
+    },
+    {
+      "sub": 31,
+      "name": "DCNVB",
+      "meaning": "Extended data conversion",
+      "classification": "Active",
+      "manual_section": "2.1.9",
+      "manual_page": 64
+    },
+    {
+      "sub": 32,
+      "name": "COMPB",
+      "meaning": "Binary comparison",
+      "classification": "Active",
+      "manual_section": "2.1.9",
+      "manual_page": 64
+    },
+    {
+      "sub": 33,
+      "name": "SFT",
+      "meaning": "Shift register",
+      "classification": "Active",
+      "manual_section": "2.1.9",
+      "manual_page": 64
+    },
+    {
+      "sub": 34,
+      "name": "DSCHB",
+      "meaning": "Binary data search",
+      "classification": "Active",
+      "manual_section": "2.1.9",
+      "manual_page": 64
+    },
+    {
+      "sub": 35,
+      "name": "XMOVB",
+      "meaning": "Index modification binary data transfer",
+      "classification": "Active",
+      "manual_section": "2.1.9",
+      "manual_page": 64
+    },
+    {
+      "sub": 36,
+      "name": "ADDB",
+      "meaning": "Binary addition",
+      "classification": "Active",
+      "manual_section": "2.1.9",
+      "manual_page": 64
+    },
+    {
+      "sub": 37,
+      "name": "SUBB",
+      "meaning": "Binary subtraction",
+      "classification": "Active",
+      "manual_section": "2.1.9",
+      "manual_page": 64
+    },
+    {
+      "sub": 38,
+      "name": "MULB",
+      "meaning": "Binary multiplication",
+      "classification": "Active",
+      "manual_section": "2.1.9",
+      "manual_page": 64
+    },
+    {
+      "sub": 39,
+      "name": "DIVB",
+      "meaning": "Binary division",
+      "classification": "Active",
+      "manual_section": "2.1.9",
+      "manual_page": 64
+    },
+    {
+      "sub": 40,
+      "name": "NUMEB",
+      "meaning": "Binary constant definition",
+      "classification": "Active",
+      "manual_section": "2.1.9",
+      "manual_page": 64
+    },
+    {
+      "sub": 41,
+      "name": "DISPB",
+      "meaning": "Message display",
+      "classification": "Active",
+      "manual_section": "2.1.9",
+      "manual_page": 64
+    },
+    {
+      "sub": 42,
+      "name": "EXIN",
+      "meaning": "External data input",
+      "classification": "Active",
+      "manual_section": "2.1.9",
+      "manual_page": 64
+    },
+    {
+      "sub": 43,
+      "name": "MOVB",
+      "meaning": "1-byte transfer",
+      "classification": "Active",
+      "manual_section": "2.1.9",
+      "manual_page": 64
+    },
+    {
+      "sub": 44,
+      "name": "MOVW",
+      "meaning": "2-byte transfer",
+      "classification": "Active",
+      "manual_section": "2.1.9",
+      "manual_page": 64
+    },
+    {
+      "sub": 45,
+      "name": "MOVN",
+      "meaning": "Transfer of arbitrary number of bytes",
+      "classification": "Active",
+      "manual_section": "2.1.9",
+      "manual_page": 64
+    },
+    {
+      "sub": 46,
+      "name": "SPCNT",
+      "meaning": "Spindle control",
+      "classification": "Legacy NOP",
+      "manual_section": "2.1.9",
+      "manual_page": 64
+    },
+    {
+      "sub": 47,
+      "name": "MOVD",
+      "meaning": "4-byte transfer",
+      "classification": "Active",
+      "manual_section": "2.1.9",
+      "manual_page": 65
+    },
+    {
+      "sub": 48,
+      "name": "END3",
+      "meaning": "End of third-level program",
+      "classification": "Active",
+      "manual_section": "2.1.9",
+      "manual_page": 65
+    },
+    {
+      "sub": 49,
+      "name": "DISP",
+      "meaning": "Message display",
+      "classification": "Legacy NOP",
+      "manual_section": "2.1.9",
+      "manual_page": 65
+    },
+    {
+      "sub": 50,
+      "name": "PSGNL",
+      "meaning": "Position signal",
+      "classification": "Active",
+      "manual_section": "2.1.9",
+      "manual_page": 65
+    },
+    {
+      "sub": 51,
+      "name": "WINDR",
+      "meaning": "CNC window data read",
+      "classification": "Active",
+      "manual_section": "2.1.9",
+      "manual_page": 65
+    },
+    {
+      "sub": 52,
+      "name": "WINDW",
+      "meaning": "CNC window data write",
+      "classification": "Active",
+      "manual_section": "2.1.9",
+      "manual_page": 65
+    },
+    {
+      "sub": 53,
+      "name": "AXCTL",
+      "meaning": "PMC axis control",
+      "classification": "Active",
+      "manual_section": "2.1.9",
+      "manual_page": 65
+    },
+    {
+      "sub": 54,
+      "name": "TMRC",
+      "meaning": "Timer processing",
+      "classification": "Active",
+      "manual_section": "2.1.9",
+      "manual_page": 65
+    },
+    {
+      "sub": 55,
+      "name": "CTRC",
+      "meaning": "Counter processing",
+      "classification": "Active",
+      "manual_section": "2.1.9",
+      "manual_page": 65
+    },
+    {
+      "sub": 56,
+      "name": "CTRB",
+      "meaning": "Counter processing",
+      "classification": "Active",
+      "manual_section": "2.1.9",
+      "manual_page": 65
+    },
+    {
+      "sub": 57,
+      "name": "DIFU",
+      "meaning": "Rising-edge detection",
+      "classification": "Active",
+      "manual_section": "2.1.9",
+      "manual_page": 65
+    },
+    {
+      "sub": 58,
+      "name": "DIFD",
+      "meaning": "Falling-edge detection",
+      "classification": "Active",
+      "manual_section": "2.1.9",
+      "manual_page": 65
+    },
+    {
+      "sub": 59,
+      "name": "EOR",
+      "meaning": "Exclusive OR",
+      "classification": "Active",
+      "manual_section": "2.1.9",
+      "manual_page": 65
+    },
+    {
+      "sub": 60,
+      "name": "AND",
+      "meaning": "Logical AND",
+      "classification": "Active",
+      "manual_section": "2.1.9",
+      "manual_page": 65
+    },
+    {
+      "sub": 61,
+      "name": "OR",
+      "meaning": "Logical OR",
+      "classification": "Active",
+      "manual_section": "2.1.9",
+      "manual_page": 65
+    },
+    {
+      "sub": 62,
+      "name": "NOT",
+      "meaning": "Logical NOT",
+      "classification": "Active",
+      "manual_section": "2.1.9",
+      "manual_page": 65
+    },
+    {
+      "sub": 63,
+      "name": "PSGN2",
+      "meaning": "Position signal",
+      "classification": "Active",
+      "manual_section": "2.1.9",
+      "manual_page": 65
+    },
+    {
+      "sub": 64,
+      "name": "END",
+      "meaning": "End of ladder program",
+      "classification": "Active",
+      "manual_section": "2.1.9",
+      "manual_page": 65
+    },
+    {
+      "sub": 65,
+      "name": "CALL",
+      "meaning": "Conditional subprogram call",
+      "classification": "Active",
+      "manual_section": "2.1.9",
+      "manual_page": 65
+    },
+    {
+      "sub": 66,
+      "name": "CALLU",
+      "meaning": "Unconditional subprogram call",
+      "classification": "Active",
+      "manual_section": "2.1.9",
+      "manual_page": 65
+    },
+    {
+      "sub": 68,
+      "name": "JMPB",
+      "meaning": "Label jump 1",
+      "classification": "Active",
+      "manual_section": "2.1.9",
+      "manual_page": 65
+    },
+    {
+      "sub": 69,
+      "name": "LBL",
+      "meaning": "Label",
+      "classification": "Active",
+      "manual_section": "2.1.9",
+      "manual_page": 65
+    },
+    {
+      "sub": 70,
+      "name": "NOP",
+      "meaning": "No operation",
+      "classification": "Active",
+      "manual_section": "2.1.9",
+      "manual_page": 65
+    },
+    {
+      "sub": 71,
+      "name": "SP",
+      "meaning": "Subprogram",
+      "classification": "Active",
+      "manual_section": "2.1.9",
+      "manual_page": 65
+    },
+    {
+      "sub": 72,
+      "name": "SPE",
+      "meaning": "End of subprogram",
+      "classification": "Active",
+      "manual_section": "2.1.9",
+      "manual_page": 65
+    },
+    {
+      "sub": 73,
+      "name": "JMPC",
+      "meaning": "Label jump 2",
+      "classification": "Active",
+      "manual_section": "2.1.9",
+      "manual_page": 65
+    },
+    {
+      "sub": 74,
+      "name": "CS",
+      "meaning": "Case call",
+      "classification": "Active",
+      "manual_section": "2.1.9",
+      "manual_page": 65
+    },
+    {
+      "sub": 75,
+      "name": "CM",
+      "meaning": "Sub program call in case call",
+      "classification": "Active",
+      "manual_section": "2.1.9",
+      "manual_page": 65
+    },
+    {
+      "sub": 76,
+      "name": "CE",
+      "meaning": "End of case call",
+      "classification": "Active",
+      "manual_section": "2.1.9",
+      "manual_page": 65
+    },
+    {
+      "sub": 77,
+      "name": "TMRBF",
+      "meaning": "Fixed off-delay timer",
+      "classification": "Active",
+      "manual_section": "2.1.9",
+      "manual_page": 65
+    },
+    {
+      "sub": 90,
+      "name": "FNC90",
+      "meaning": "Arbitrary-function instruction 1",
+      "classification": "Legacy NOP",
+      "manual_section": "2.1.9",
+      "manual_page": 65
+    },
+    {
+      "sub": 91,
+      "name": "FNC91",
+      "meaning": "Arbitrary-function instruction 2",
+      "classification": "Legacy NOP",
+      "manual_section": "2.1.9",
+      "manual_page": 65
+    },
+    {
+      "sub": 92,
+      "name": "FNC92",
+      "meaning": "Arbitrary-function instruction 3",
+      "classification": "Legacy NOP",
+      "manual_section": "2.1.9",
+      "manual_page": 65
+    },
+    {
+      "sub": 93,
+      "name": "FNC93",
+      "meaning": "Arbitrary-function instruction 4",
+      "classification": "Legacy NOP",
+      "manual_section": "2.1.9",
+      "manual_page": 65
+    },
+    {
+      "sub": 94,
+      "name": "FNC94",
+      "meaning": "Arbitrary-function instruction 5",
+      "classification": "Legacy NOP",
+      "manual_section": "2.1.9",
+      "manual_page": 65
+    },
+    {
+      "sub": 95,
+      "name": "FNC95",
+      "meaning": "Arbitrary-function instruction 6",
+      "classification": "Legacy NOP",
+      "manual_section": "2.1.9",
+      "manual_page": 65
+    },
+    {
+      "sub": 96,
+      "name": "FNC96",
+      "meaning": "Arbitrary-function instruction 7",
+      "classification": "Legacy NOP",
+      "manual_section": "2.1.9",
+      "manual_page": 65
+    },
+    {
+      "sub": 97,
+      "name": "FNC97",
+      "meaning": "Arbitrary-function instruction 8",
+      "classification": "Legacy NOP",
+      "manual_section": "2.1.9",
+      "manual_page": 65
+    },
+    {
+      "sub": 98,
+      "name": "MMCWR",
+      "meaning": "MMC window data read",
+      "classification": "Legacy NOP",
+      "manual_section": "2.1.9",
+      "manual_page": 65
+    },
+    {
+      "sub": 99,
+      "name": "MMCWW",
+      "meaning": "MMC window data write",
+      "classification": "Legacy NOP",
+      "manual_section": "2.1.9",
+      "manual_page": 65
+    },
+    {
+      "sub": 200,
+      "name": "EQB",
+      "meaning": "Signed Binary Comparison (=)(1 byte length)",
+      "classification": "Active",
+      "manual_section": "2.1.9",
+      "manual_page": 66
+    },
+    {
+      "sub": 201,
+      "name": "EQW",
+      "meaning": "Signed Binary Comparison (=)(2 byte length)",
+      "classification": "Active",
+      "manual_section": "2.1.9",
+      "manual_page": 66
+    },
+    {
+      "sub": 202,
+      "name": "EQD",
+      "meaning": "Signed Binary Comparison (=)(4 byte length)",
+      "classification": "Active",
+      "manual_section": "2.1.9",
+      "manual_page": 66
+    },
+    {
+      "sub": 203,
+      "name": "NEB",
+      "meaning": "Signed Binary Comparison (≠)(1 byte length)",
+      "classification": "Active",
+      "manual_section": "2.1.9",
+      "manual_page": 66
+    },
+    {
+      "sub": 204,
+      "name": "NEW",
+      "meaning": "Signed Binary Comparison (≠)(2 byte length)",
+      "classification": "Active",
+      "manual_section": "2.1.9",
+      "manual_page": 66
+    },
+    {
+      "sub": 205,
+      "name": "NED",
+      "meaning": "Signed Binary Comparison (≠)(4 byte length)",
+      "classification": "Active",
+      "manual_section": "2.1.9",
+      "manual_page": 66
+    },
+    {
+      "sub": 206,
+      "name": "GTB",
+      "meaning": "Signed Binary Comparison (>)(1 byte length)",
+      "classification": "Active",
+      "manual_section": "2.1.9",
+      "manual_page": 66
+    },
+    {
+      "sub": 207,
+      "name": "GTW",
+      "meaning": "Signed Binary Comparison (>)(2 byte length)",
+      "classification": "Active",
+      "manual_section": "2.1.9",
+      "manual_page": 66
+    },
+    {
+      "sub": 208,
+      "name": "GTD",
+      "meaning": "Signed Binary Comparison (>)(4 byte length)",
+      "classification": "Active",
+      "manual_section": "2.1.9",
+      "manual_page": 66
+    },
+    {
+      "sub": 209,
+      "name": "LTB",
+      "meaning": "Signed Binary Comparison (<)(1 byte length)",
+      "classification": "Active",
+      "manual_section": "2.1.9",
+      "manual_page": 66
+    },
+    {
+      "sub": 210,
+      "name": "LTW",
+      "meaning": "Signed Binary Comparison (<)(2 byte length)",
+      "classification": "Active",
+      "manual_section": "2.1.9",
+      "manual_page": 66
+    },
+    {
+      "sub": 211,
+      "name": "LTD",
+      "meaning": "Signed Binary Comparison (<)(4 byte length)",
+      "classification": "Active",
+      "manual_section": "2.1.9",
+      "manual_page": 66
+    },
+    {
+      "sub": 212,
+      "name": "GEB",
+      "meaning": "Signed Binary Comparison (≧)(1 byte length)",
+      "classification": "Active",
+      "manual_section": "2.1.9",
+      "manual_page": 66
+    },
+    {
+      "sub": 213,
+      "name": "GEW",
+      "meaning": "Signed Binary Comparison (≧)(2 byte length)",
+      "classification": "Active",
+      "manual_section": "2.1.9",
+      "manual_page": 66
+    },
+    {
+      "sub": 214,
+      "name": "GED",
+      "meaning": "Signed Binary Comparison (≧)(4 byte length)",
+      "classification": "Active",
+      "manual_section": "2.1.9",
+      "manual_page": 66
+    },
+    {
+      "sub": 215,
+      "name": "LEB",
+      "meaning": "Signed Binary Comparison (≦)(1 byte length)",
+      "classification": "Active",
+      "manual_section": "2.1.9",
+      "manual_page": 66
+    },
+    {
+      "sub": 216,
+      "name": "LEW",
+      "meaning": "Signed Binary Comparison (≦)(2 byte length)",
+      "classification": "Active",
+      "manual_section": "2.1.9",
+      "manual_page": 66
+    },
+    {
+      "sub": 217,
+      "name": "LED",
+      "meaning": "Signed Binary Comparison (≦)(4 byte length)",
+      "classification": "Active",
+      "manual_section": "2.1.9",
+      "manual_page": 66
+    },
+    {
+      "sub": 218,
+      "name": "RNGB",
+      "meaning": "Signed Binary Comparison (range)(1 byte length)",
+      "classification": "Active",
+      "manual_section": "2.1.9",
+      "manual_page": 66
+    },
+    {
+      "sub": 219,
+      "name": "RNGW",
+      "meaning": "Signed Binary Comparison (range)(2 byte length)",
+      "classification": "Active",
+      "manual_section": "2.1.9",
+      "manual_page": 66
+    },
+    {
+      "sub": 220,
+      "name": "RNGD",
+      "meaning": "Signed Binary Comparison (range)(4 byte length)",
+      "classification": "Active",
+      "manual_section": "2.1.9",
+      "manual_page": 66
+    },
+    {
+      "sub": 221,
+      "name": "TMRST",
+      "meaning": "Stop watch timer (1 ms accuracy)",
+      "classification": "Active",
+      "manual_section": "2.1.9",
+      "manual_page": 66
+    },
+    {
+      "sub": 222,
+      "name": "TMRSS",
+      "meaning": "Stop watch timer (1 sec accuracy)",
+      "classification": "Active",
+      "manual_section": "2.1.9",
+      "manual_page": 66
+    },
+    {
+      "sub": 223,
+      "name": "CTRD",
+      "meaning": "Counter processing (4 byte length)",
+      "classification": "Active",
+      "manual_section": "2.1.9",
+      "manual_page": 66
+    },
+    {
+      "sub": 224,
+      "name": "MOVBT",
+      "meaning": "Bit transfer",
+      "classification": "Active",
+      "manual_section": "2.1.9",
+      "manual_page": 66
+    },
+    {
+      "sub": 225,
+      "name": "SETNB",
+      "meaning": "Data setting (1 byte length)",
+      "classification": "Active",
+      "manual_section": "2.1.9",
+      "manual_page": 66
+    },
+    {
+      "sub": 226,
+      "name": "SETNW",
+      "meaning": "Data setting (2 byte length)",
+      "classification": "Active",
+      "manual_section": "2.1.9",
+      "manual_page": 66
+    },
+    {
+      "sub": 227,
+      "name": "SETND",
+      "meaning": "Data setting (4 byte length)",
+      "classification": "Active",
+      "manual_section": "2.1.9",
+      "manual_page": 66
+    },
+    {
+      "sub": 228,
+      "name": "XCHGB",
+      "meaning": "Data exchange (1 byte length)",
+      "classification": "Active",
+      "manual_section": "2.1.9",
+      "manual_page": 66
+    },
+    {
+      "sub": 229,
+      "name": "XCHGW",
+      "meaning": "Data exchange (2 byte length)",
+      "classification": "Active",
+      "manual_section": "2.1.9",
+      "manual_page": 66
+    },
+    {
+      "sub": 230,
+      "name": "XCHGD",
+      "meaning": "Data exchange (4 byte length)",
+      "classification": "Active",
+      "manual_section": "2.1.9",
+      "manual_page": 66
+    },
+    {
+      "sub": 231,
+      "name": "SWAPW",
+      "meaning": "Data swap (2 byte length)",
+      "classification": "Active",
+      "manual_section": "2.1.9",
+      "manual_page": 66
+    },
+    {
+      "sub": 232,
+      "name": "SWAPD",
+      "meaning": "Data swap (4 byte length)",
+      "classification": "Active",
+      "manual_section": "2.1.9",
+      "manual_page": 66
+    },
+    {
+      "sub": 233,
+      "name": "TBLRB",
+      "meaning": "Reading data from table (1 byte length)",
+      "classification": "Active",
+      "manual_section": "2.1.9",
+      "manual_page": 66
+    },
+    {
+      "sub": 234,
+      "name": "TBLRW",
+      "meaning": "Reading data from table (2 byte length)",
+      "classification": "Active",
+      "manual_section": "2.1.9",
+      "manual_page": 66
+    },
+    {
+      "sub": 235,
+      "name": "TBLRD",
+      "meaning": "Reading data from table (4 byte length)",
+      "classification": "Active",
+      "manual_section": "2.1.9",
+      "manual_page": 66
+    },
+    {
+      "sub": 236,
+      "name": "TBLRN",
+      "meaning": "Reading data from table (Arbitrary byte length)",
+      "classification": "Active",
+      "manual_section": "2.1.9",
+      "manual_page": 66
+    },
+    {
+      "sub": 237,
+      "name": "TBLWB",
+      "meaning": "Writing data to table (1 byte length)",
+      "classification": "Active",
+      "manual_section": "2.1.9",
+      "manual_page": 66
+    },
+    {
+      "sub": 238,
+      "name": "TBLWW",
+      "meaning": "Writing data to table (2 byte length)",
+      "classification": "Active",
+      "manual_section": "2.1.9",
+      "manual_page": 66
+    },
+    {
+      "sub": 239,
+      "name": "TBLWD",
+      "meaning": "Writing data to table (4 byte length)",
+      "classification": "Active",
+      "manual_section": "2.1.9",
+      "manual_page": 66
+    },
+    {
+      "sub": 240,
+      "name": "TBLWN",
+      "meaning": "Writing data to table (Arbitrary byte length)",
+      "classification": "Active",
+      "manual_section": "2.1.9",
+      "manual_page": 67
+    },
+    {
+      "sub": 241,
+      "name": "DSEQB",
+      "meaning": "Searching data from table (=)(1 byte length)",
+      "classification": "Active",
+      "manual_section": "2.1.9",
+      "manual_page": 67
+    },
+    {
+      "sub": 242,
+      "name": "DSEQW",
+      "meaning": "Searching data from table (=)(2 byte length)",
+      "classification": "Active",
+      "manual_section": "2.1.9",
+      "manual_page": 67
+    },
+    {
+      "sub": 243,
+      "name": "DSEQD",
+      "meaning": "Searching data from table (=)(4 byte length)",
+      "classification": "Active",
+      "manual_section": "2.1.9",
+      "manual_page": 67
+    },
+    {
+      "sub": 244,
+      "name": "DSNEB",
+      "meaning": "Searching data from table (≠)(1 byte length)",
+      "classification": "Active",
+      "manual_section": "2.1.9",
+      "manual_page": 67
+    },
+    {
+      "sub": 245,
+      "name": "DSNEW",
+      "meaning": "Searching data from table (≠)(2 byte length)",
+      "classification": "Active",
+      "manual_section": "2.1.9",
+      "manual_page": 67
+    },
+    {
+      "sub": 246,
+      "name": "DSNED",
+      "meaning": "Searching data from table (≠)(4 byte length)",
+      "classification": "Active",
+      "manual_section": "2.1.9",
+      "manual_page": 67
+    },
+    {
+      "sub": 247,
+      "name": "DSGTB",
+      "meaning": "Searching data from table (>)(1 byte length)",
+      "classification": "Active",
+      "manual_section": "2.1.9",
+      "manual_page": 67
+    },
+    {
+      "sub": 248,
+      "name": "DSGTW",
+      "meaning": "Searching data from table (>)(2 byte length)",
+      "classification": "Active",
+      "manual_section": "2.1.9",
+      "manual_page": 67
+    },
+    {
+      "sub": 249,
+      "name": "DSGTD",
+      "meaning": "Searching data from table (>)(4 byte length)",
+      "classification": "Active",
+      "manual_section": "2.1.9",
+      "manual_page": 67
+    },
+    {
+      "sub": 250,
+      "name": "DSLTB",
+      "meaning": "Searching data from table (<)(1 byte length)",
+      "classification": "Active",
+      "manual_section": "2.1.9",
+      "manual_page": 67
+    },
+    {
+      "sub": 251,
+      "name": "DSLTW",
+      "meaning": "Searching data from table (<)(2 byte length)",
+      "classification": "Active",
+      "manual_section": "2.1.9",
+      "manual_page": 67
+    },
+    {
+      "sub": 252,
+      "name": "DSLTD",
+      "meaning": "Searching data from table (<)(4 byte length)",
+      "classification": "Active",
+      "manual_section": "2.1.9",
+      "manual_page": 67
+    },
+    {
+      "sub": 253,
+      "name": "DSGEB",
+      "meaning": "Searching data from table (≧)(1 byte length)",
+      "classification": "Active",
+      "manual_section": "2.1.9",
+      "manual_page": 67
+    },
+    {
+      "sub": 254,
+      "name": "DSGEW",
+      "meaning": "Searching data from table (≧)(2 byte length)",
+      "classification": "Active",
+      "manual_section": "2.1.9",
+      "manual_page": 67
+    },
+    {
+      "sub": 255,
+      "name": "DSGED",
+      "meaning": "Searching data from table (≧)(4 byte length)",
+      "classification": "Active",
+      "manual_section": "2.1.9",
+      "manual_page": 67
+    },
+    {
+      "sub": 256,
+      "name": "DSLEB",
+      "meaning": "Searching data from table (≦)(1 byte length)",
+      "classification": "Active",
+      "manual_section": "2.1.9",
+      "manual_page": 67
+    },
+    {
+      "sub": 257,
+      "name": "DSLEW",
+      "meaning": "Searching data from table (≦)(2 byte length)",
+      "classification": "Active",
+      "manual_section": "2.1.9",
+      "manual_page": 67
+    },
+    {
+      "sub": 258,
+      "name": "DSLED",
+      "meaning": "Searching data from table (≦)(4 byte length)",
+      "classification": "Active",
+      "manual_section": "2.1.9",
+      "manual_page": 67
+    },
+    {
+      "sub": 259,
+      "name": "DMAXB",
+      "meaning": "Maximum data (1 byte length)",
+      "classification": "Active",
+      "manual_section": "2.1.9",
+      "manual_page": 67
+    },
+    {
+      "sub": 260,
+      "name": "DMAXW",
+      "meaning": "Maximum data (2 byte length)",
+      "classification": "Active",
+      "manual_section": "2.1.9",
+      "manual_page": 67
+    },
+    {
+      "sub": 261,
+      "name": "DMAXD",
+      "meaning": "Maximum data (4 byte length)",
+      "classification": "Active",
+      "manual_section": "2.1.9",
+      "manual_page": 67
+    },
+    {
+      "sub": 262,
+      "name": "DMINB",
+      "meaning": "Minimum data (1 byte length)",
+      "classification": "Active",
+      "manual_section": "2.1.9",
+      "manual_page": 67
+    },
+    {
+      "sub": 263,
+      "name": "DMINW",
+      "meaning": "Minimum data (2 byte length)",
+      "classification": "Active",
+      "manual_section": "2.1.9",
+      "manual_page": 67
+    },
+    {
+      "sub": 264,
+      "name": "DMIND",
+      "meaning": "Minimum data (4 byte length)",
+      "classification": "Active",
+      "manual_section": "2.1.9",
+      "manual_page": 67
+    },
+    {
+      "sub": 265,
+      "name": "EORB",
+      "meaning": "Exclusive OR (1 byte length)",
+      "classification": "Active",
+      "manual_section": "2.1.9",
+      "manual_page": 67
+    },
+    {
+      "sub": 266,
+      "name": "EORW",
+      "meaning": "Exclusive OR (2 byte length)",
+      "classification": "Active",
+      "manual_section": "2.1.9",
+      "manual_page": 67
+    },
+    {
+      "sub": 267,
+      "name": "EORD",
+      "meaning": "Exclusive OR (4 byte length)",
+      "classification": "Active",
+      "manual_section": "2.1.9",
+      "manual_page": 67
+    },
+    {
+      "sub": 268,
+      "name": "ANDB",
+      "meaning": "Logical AND (1 byte length)",
+      "classification": "Active",
+      "manual_section": "2.1.9",
+      "manual_page": 67
+    },
+    {
+      "sub": 269,
+      "name": "ANDW",
+      "meaning": "Logical AND (2 byte length)",
+      "classification": "Active",
+      "manual_section": "2.1.9",
+      "manual_page": 67
+    },
+    {
+      "sub": 270,
+      "name": "ANDD",
+      "meaning": "Logical AND (4 byte length)",
+      "classification": "Active",
+      "manual_section": "2.1.9",
+      "manual_page": 67
+    },
+    {
+      "sub": 271,
+      "name": "ORB",
+      "meaning": "Logical OR (1 byte length)",
+      "classification": "Active",
+      "manual_section": "2.1.9",
+      "manual_page": 67
+    },
+    {
+      "sub": 272,
+      "name": "ORW",
+      "meaning": "Logical OR (2 byte length)",
+      "classification": "Active",
+      "manual_section": "2.1.9",
+      "manual_page": 67
+    },
+    {
+      "sub": 273,
+      "name": "ORD",
+      "meaning": "Logical OR (4 byte length)",
+      "classification": "Active",
+      "manual_section": "2.1.9",
+      "manual_page": 67
+    },
+    {
+      "sub": 274,
+      "name": "NOTB",
+      "meaning": "Logical NOT (1 byte length)",
+      "classification": "Active",
+      "manual_section": "2.1.9",
+      "manual_page": 67
+    },
+    {
+      "sub": 275,
+      "name": "NOTW",
+      "meaning": "Logical NOT (2 byte length)",
+      "classification": "Active",
+      "manual_section": "2.1.9",
+      "manual_page": 67
+    },
+    {
+      "sub": 276,
+      "name": "NOTD",
+      "meaning": "Logical NOT (4 byte length)",
+      "classification": "Active",
+      "manual_section": "2.1.9",
+      "manual_page": 67
+    },
+    {
+      "sub": 277,
+      "name": "SHLB",
+      "meaning": "Bit shift left (1 byte length)",
+      "classification": "Active",
+      "manual_section": "2.1.9",
+      "manual_page": 67
+    },
+    {
+      "sub": 278,
+      "name": "SHLW",
+      "meaning": "Bit shift left (2 byte length)",
+      "classification": "Active",
+      "manual_section": "2.1.9",
+      "manual_page": 67
+    },
+    {
+      "sub": 279,
+      "name": "SHLD",
+      "meaning": "Bit shift left (4 byte length)",
+      "classification": "Active",
+      "manual_section": "2.1.9",
+      "manual_page": 67
+    },
+    {
+      "sub": 280,
+      "name": "SHLN",
+      "meaning": "Bit shift left (Arbitrary byte length)",
+      "classification": "Active",
+      "manual_section": "2.1.9",
+      "manual_page": 68
+    },
+    {
+      "sub": 281,
+      "name": "SHRB",
+      "meaning": "Bit shift right (1 byte length)",
+      "classification": "Active",
+      "manual_section": "2.1.9",
+      "manual_page": 68
+    },
+    {
+      "sub": 282,
+      "name": "SHRW",
+      "meaning": "Bit shift right (2 byte length)",
+      "classification": "Active",
+      "manual_section": "2.1.9",
+      "manual_page": 68
+    },
+    {
+      "sub": 283,
+      "name": "SHRD",
+      "meaning": "Bit shift right (4 byte length)",
+      "classification": "Active",
+      "manual_section": "2.1.9",
+      "manual_page": 68
+    },
+    {
+      "sub": 284,
+      "name": "SHRN",
+      "meaning": "Bit shift right (Arbitrary byte length)",
+      "classification": "Active",
+      "manual_section": "2.1.9",
+      "manual_page": 68
+    },
+    {
+      "sub": 285,
+      "name": "ROLB",
+      "meaning": "Bit rotation left (1 byte length)",
+      "classification": "Active",
+      "manual_section": "2.1.9",
+      "manual_page": 68
+    },
+    {
+      "sub": 286,
+      "name": "ROLW",
+      "meaning": "Bit rotation left (2 byte length)",
+      "classification": "Active",
+      "manual_section": "2.1.9",
+      "manual_page": 68
+    },
+    {
+      "sub": 287,
+      "name": "ROLD",
+      "meaning": "Bit rotation left (4 byte length)",
+      "classification": "Active",
+      "manual_section": "2.1.9",
+      "manual_page": 68
+    },
+    {
+      "sub": 288,
+      "name": "ROLN",
+      "meaning": "Bit rotation left (Arbitrary byte length)",
+      "classification": "Active",
+      "manual_section": "2.1.9",
+      "manual_page": 68
+    },
+    {
+      "sub": 289,
+      "name": "RORB",
+      "meaning": "Bit rotation right (1 byte length)",
+      "classification": "Active",
+      "manual_section": "2.1.9",
+      "manual_page": 68
+    },
+    {
+      "sub": 290,
+      "name": "RORW",
+      "meaning": "Bit rotation right (2 byte length)",
+      "classification": "Active",
+      "manual_section": "2.1.9",
+      "manual_page": 68
+    },
+    {
+      "sub": 291,
+      "name": "RORD",
+      "meaning": "Bit rotation right (4 byte length)",
+      "classification": "Active",
+      "manual_section": "2.1.9",
+      "manual_page": 68
+    },
+    {
+      "sub": 292,
+      "name": "RORN",
+      "meaning": "Bit rotation right (Arbitrary byte length)",
+      "classification": "Active",
+      "manual_section": "2.1.9",
+      "manual_page": 68
+    },
+    {
+      "sub": 293,
+      "name": "BSETB",
+      "meaning": "Bit set (1 byte length)",
+      "classification": "Active",
+      "manual_section": "2.1.9",
+      "manual_page": 68
+    },
+    {
+      "sub": 294,
+      "name": "BSETW",
+      "meaning": "Bit set (2 byte length)",
+      "classification": "Active",
+      "manual_section": "2.1.9",
+      "manual_page": 68
+    },
+    {
+      "sub": 295,
+      "name": "BSETD",
+      "meaning": "Bit set (4 byte length)",
+      "classification": "Active",
+      "manual_section": "2.1.9",
+      "manual_page": 68
+    },
+    {
+      "sub": 296,
+      "name": "BSETN",
+      "meaning": "Bit set (Arbitrary byte length)",
+      "classification": "Active",
+      "manual_section": "2.1.9",
+      "manual_page": 68
+    },
+    {
+      "sub": 297,
+      "name": "BRSTB",
+      "meaning": "Bit reset (1 byte length)",
+      "classification": "Active",
+      "manual_section": "2.1.9",
+      "manual_page": 68
+    },
+    {
+      "sub": 298,
+      "name": "BRSTW",
+      "meaning": "Bit reset (2 byte length)",
+      "classification": "Active",
+      "manual_section": "2.1.9",
+      "manual_page": 68
+    },
+    {
+      "sub": 299,
+      "name": "BRSTD",
+      "meaning": "Bit reset (4 byte length)",
+      "classification": "Active",
+      "manual_section": "2.1.9",
+      "manual_page": 68
+    },
+    {
+      "sub": 300,
+      "name": "BRSTN",
+      "meaning": "Bit reset (Arbitrary byte length)",
+      "classification": "Active",
+      "manual_section": "2.1.9",
+      "manual_page": 68
+    },
+    {
+      "sub": 301,
+      "name": "BTSTB",
+      "meaning": "Bit test (1 byte length)",
+      "classification": "Active",
+      "manual_section": "2.1.9",
+      "manual_page": 68
+    },
+    {
+      "sub": 302,
+      "name": "BTSTW",
+      "meaning": "Bit test (2 byte length)",
+      "classification": "Active",
+      "manual_section": "2.1.9",
+      "manual_page": 68
+    },
+    {
+      "sub": 303,
+      "name": "BTSTD",
+      "meaning": "Bit test (4 byte length)",
+      "classification": "Active",
+      "manual_section": "2.1.9",
+      "manual_page": 68
+    },
+    {
+      "sub": 304,
+      "name": "BTSTN",
+      "meaning": "Bit test (Arbitrary byte length)",
+      "classification": "Active",
+      "manual_section": "2.1.9",
+      "manual_page": 68
+    },
+    {
+      "sub": 305,
+      "name": "BPOSB",
+      "meaning": "Bit search (1 byte length)",
+      "classification": "Active",
+      "manual_section": "2.1.9",
+      "manual_page": 68
+    },
+    {
+      "sub": 306,
+      "name": "BPOSW",
+      "meaning": "Bit search (2 byte length)",
+      "classification": "Active",
+      "manual_section": "2.1.9",
+      "manual_page": 68
+    },
+    {
+      "sub": 307,
+      "name": "BPOSD",
+      "meaning": "Bit search (4 byte length)",
+      "classification": "Active",
+      "manual_section": "2.1.9",
+      "manual_page": 68
+    },
+    {
+      "sub": 308,
+      "name": "BPOSN",
+      "meaning": "Bit search (Arbitrary byte length)",
+      "classification": "Active",
+      "manual_section": "2.1.9",
+      "manual_page": 68
+    },
+    {
+      "sub": 309,
+      "name": "BCNTB",
+      "meaning": "Bit count (1 byte length)",
+      "classification": "Active",
+      "manual_section": "2.1.9",
+      "manual_page": 68
+    },
+    {
+      "sub": 310,
+      "name": "BCNTW",
+      "meaning": "Bit count (2 byte length)",
+      "classification": "Active",
+      "manual_section": "2.1.9",
+      "manual_page": 68
+    },
+    {
+      "sub": 311,
+      "name": "BCNTD",
+      "meaning": "Bit count (4 byte length)",
+      "classification": "Active",
+      "manual_section": "2.1.9",
+      "manual_page": 68
+    },
+    {
+      "sub": 312,
+      "name": "BCNTN",
+      "meaning": "Bit count (Arbitrary byte length)",
+      "classification": "Active",
+      "manual_section": "2.1.9",
+      "manual_page": 68
+    },
+    {
+      "sub": 313,
+      "name": "TBCDB",
+      "meaning": "Binary to BCD conversion (1 byte length)",
+      "classification": "Active",
+      "manual_section": "2.1.9",
+      "manual_page": 68
+    },
+    {
+      "sub": 314,
+      "name": "TBCDW",
+      "meaning": "Binary to BCD conversion (2 byte length)",
+      "classification": "Active",
+      "manual_section": "2.1.9",
+      "manual_page": 68
+    },
+    {
+      "sub": 315,
+      "name": "TBCDD",
+      "meaning": "Binary to BCD conversion (4 byte length)",
+      "classification": "Active",
+      "manual_section": "2.1.9",
+      "manual_page": 68
+    },
+    {
+      "sub": 316,
+      "name": "FBCDB",
+      "meaning": "BCD to Binary conversion (1 byte length)",
+      "classification": "Active",
+      "manual_section": "2.1.9",
+      "manual_page": 68
+    },
+    {
+      "sub": 317,
+      "name": "FBCDW",
+      "meaning": "BCD to Binary conversion (2 byte length)",
+      "classification": "Active",
+      "manual_section": "2.1.9",
+      "manual_page": 68
+    },
+    {
+      "sub": 318,
+      "name": "FBCDD",
+      "meaning": "BCD to Binary conversion (4 byte length)",
+      "classification": "Active",
+      "manual_section": "2.1.9",
+      "manual_page": 68
+    },
+    {
+      "sub": 319,
+      "name": "ADDSB",
+      "meaning": "Addition (1 byte length)",
+      "classification": "Active",
+      "manual_section": "2.1.9",
+      "manual_page": 68
+    },
+    {
+      "sub": 320,
+      "name": "ADDSW",
+      "meaning": "Addition (2 byte length)",
+      "classification": "Active",
+      "manual_section": "2.1.9",
+      "manual_page": 69
+    },
+    {
+      "sub": 321,
+      "name": "ADDSD",
+      "meaning": "Addition (4 byte length)",
+      "classification": "Active",
+      "manual_section": "2.1.9",
+      "manual_page": 69
+    },
+    {
+      "sub": 322,
+      "name": "SUBSB",
+      "meaning": "Subtraction (1 byte length)",
+      "classification": "Active",
+      "manual_section": "2.1.9",
+      "manual_page": 69
+    },
+    {
+      "sub": 323,
+      "name": "SUBSW",
+      "meaning": "Subtraction (2 byte length)",
+      "classification": "Active",
+      "manual_section": "2.1.9",
+      "manual_page": 69
+    },
+    {
+      "sub": 324,
+      "name": "SUBSD",
+      "meaning": "Subtraction (4 byte length; chapter 2 says 3 in error)",
+      "classification": "Active",
+      "manual_section": "2.1.9",
+      "manual_page": 69
+    },
+    {
+      "sub": 325,
+      "name": "MULSB",
+      "meaning": "Multiplication (1 byte length)",
+      "classification": "Active",
+      "manual_section": "2.1.9",
+      "manual_page": 69
+    },
+    {
+      "sub": 326,
+      "name": "MULSW",
+      "meaning": "Multiplication (2 byte length)",
+      "classification": "Active",
+      "manual_section": "2.1.9",
+      "manual_page": 69
+    },
+    {
+      "sub": 327,
+      "name": "MULSD",
+      "meaning": "Multiplication (4 byte length)",
+      "classification": "Active",
+      "manual_section": "2.1.9",
+      "manual_page": 69
+    },
+    {
+      "sub": 328,
+      "name": "DIVSB",
+      "meaning": "Division (1 byte length)",
+      "classification": "Active",
+      "manual_section": "2.1.9",
+      "manual_page": 69
+    },
+    {
+      "sub": 329,
+      "name": "DIVSW",
+      "meaning": "Division (2 byte length)",
+      "classification": "Active",
+      "manual_section": "2.1.9",
+      "manual_page": 69
+    },
+    {
+      "sub": 330,
+      "name": "DIVSD",
+      "meaning": "Division (4 byte length)",
+      "classification": "Active",
+      "manual_section": "2.1.9",
+      "manual_page": 69
+    },
+    {
+      "sub": 331,
+      "name": "MODSB",
+      "meaning": "Remainder (1 byte length)",
+      "classification": "Active",
+      "manual_section": "2.1.9",
+      "manual_page": 69
+    },
+    {
+      "sub": 332,
+      "name": "MODSW",
+      "meaning": "Remainder (2 byte length)",
+      "classification": "Active",
+      "manual_section": "2.1.9",
+      "manual_page": 69
+    },
+    {
+      "sub": 333,
+      "name": "MODSD",
+      "meaning": "Remainder (4 byte length)",
+      "classification": "Active",
+      "manual_section": "2.1.9",
+      "manual_page": 69
+    },
+    {
+      "sub": 334,
+      "name": "INCSB",
+      "meaning": "Increment (1 byte length)",
+      "classification": "Active",
+      "manual_section": "2.1.9",
+      "manual_page": 69
+    },
+    {
+      "sub": 335,
+      "name": "INCSW",
+      "meaning": "Increment (2 byte length)",
+      "classification": "Active",
+      "manual_section": "2.1.9",
+      "manual_page": 69
+    },
+    {
+      "sub": 336,
+      "name": "INCSD",
+      "meaning": "Increment (4 byte length)",
+      "classification": "Active",
+      "manual_section": "2.1.9",
+      "manual_page": 69
+    },
+    {
+      "sub": 337,
+      "name": "DECSB",
+      "meaning": "Decrement (1 byte length)",
+      "classification": "Active",
+      "manual_section": "2.1.9",
+      "manual_page": 69
+    },
+    {
+      "sub": 338,
+      "name": "DECSW",
+      "meaning": "Decrement (2 byte length)",
+      "classification": "Active",
+      "manual_section": "2.1.9",
+      "manual_page": 69
+    },
+    {
+      "sub": 339,
+      "name": "DECSD",
+      "meaning": "Decrement (4 byte length)",
+      "classification": "Active",
+      "manual_section": "2.1.9",
+      "manual_page": 69
+    },
+    {
+      "sub": 340,
+      "name": "ABSSB",
+      "meaning": "Absolute value (1 byte length)",
+      "classification": "Active",
+      "manual_section": "2.1.9",
+      "manual_page": 69
+    },
+    {
+      "sub": 341,
+      "name": "ABSSW",
+      "meaning": "Absolute value (2 byte length)",
+      "classification": "Active",
+      "manual_section": "2.1.9",
+      "manual_page": 69
+    },
+    {
+      "sub": 342,
+      "name": "ABSSD",
+      "meaning": "Absolute value (4 byte length)",
+      "classification": "Active",
+      "manual_section": "2.1.9",
+      "manual_page": 69
+    },
+    {
+      "sub": 343,
+      "name": "NEGSB",
+      "meaning": "Sign inversion (1 byte length)",
+      "classification": "Active",
+      "manual_section": "2.1.9",
+      "manual_page": 69
+    },
+    {
+      "sub": 344,
+      "name": "NEGSW",
+      "meaning": "Sign inversion (2 byte length)",
+      "classification": "Active",
+      "manual_section": "2.1.9",
+      "manual_page": 69
+    },
+    {
+      "sub": 345,
+      "name": "NEGSD",
+      "meaning": "Sign inversion (4 byte length)",
+      "classification": "Active",
+      "manual_section": "2.1.9",
+      "manual_page": 69
+    }
+  ]
+}

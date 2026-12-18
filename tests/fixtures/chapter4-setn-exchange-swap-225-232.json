@@ -1,0 +1,266 @@
+{
+  "fixture_id": "CH4-SETN-EXCHANGE-SWAP-225-232",
+  "manual": "FANUC B-64513EN/01",
+  "sections": [
+    "4.5.10",
+    "4.5.11",
+    "4.5.12"
+  ],
+  "pages": [
+    289,
+    291,
+    293
+  ],
+  "cases": [
+    {
+      "id": "SETN-225-minimum",
+      "sub_id": 225,
+      "case_kind": "boundary",
+      "op": "set",
+      "args": [
+        3,
+        -128,
+        "R100"
+      ],
+      "width_bytes": 1,
+      "initial_hex": "a5a5a5",
+      "expected_hex": "808080",
+      "expected_w1": 1
+    },
+    {
+      "id": "SETN-225-maximum",
+      "sub_id": 225,
+      "case_kind": "valid",
+      "op": "set",
+      "args": [
+        1,
+        127,
+        "R100"
+      ],
+      "width_bytes": 1,
+      "initial_hex": "a5",
+      "expected_hex": "7f",
+      "expected_w1": 1
+    },
+    {
+      "id": "SETN-226-minimum",
+      "sub_id": 226,
+      "case_kind": "boundary",
+      "op": "set",
+      "args": [
+        3,
+        -32768,
+        "R100"
+      ],
+      "width_bytes": 2,
+      "initial_hex": "a5a5a5a5a5a5",
+      "expected_hex": "008000800080",
+      "expected_w1": 1
+    },
+    {
+      "id": "SETN-226-maximum",
+      "sub_id": 226,
+      "case_kind": "valid",
+      "op": "set",
+      "args": [
+        1,
+        32767,
+        "R100"
+      ],
+      "width_bytes": 2,
+      "initial_hex": "a5a5",
+      "expected_hex": "ff7f",
+      "expected_w1": 1
+    },
+    {
+      "id": "SETN-227-minimum",
+      "sub_id": 227,
+      "case_kind": "boundary",
+      "op": "set",
+      "args": [
+        3,
+        -2147483648,
+        "R100"
+      ],
+      "width_bytes": 4,
+      "initial_hex": "a5a5a5a5a5a5a5a5a5a5a5a5",
+      "expected_hex": "000000800000008000000080",
+      "expected_w1": 1
+    },
+    {
+      "id": "SETN-227-maximum",
+      "sub_id": 227,
+      "case_kind": "valid",
+      "op": "set",
+      "args": [
+        1,
+        2147483647,
+        "R100"
+      ],
+      "width_bytes": 4,
+      "initial_hex": "a5a5a5a5",
+      "expected_hex": "ffffff7f",
+      "expected_w1": 1
+    },
+    {
+      "id": "XCHG-228-different",
+      "sub_id": 228,
+      "case_kind": "valid",
+      "op": "exchange",
+      "args": [
+        "R100",
+        "R200"
+      ],
+      "width_bytes": 1,
+      "initial_a_hex": "10",
+      "initial_b_hex": "a0",
+      "expected_a_hex": "a0",
+      "expected_b_hex": "10",
+      "expected_w1": 1
+    },
+    {
+      "id": "XCHG-228-same",
+      "sub_id": 228,
+      "case_kind": "boundary",
+      "op": "exchange",
+      "args": [
+        "R100",
+        "R200"
+      ],
+      "width_bytes": 1,
+      "initial_a_hex": "10",
+      "initial_b_hex": "10",
+      "expected_a_hex": "10",
+      "expected_b_hex": "10",
+      "expected_w1": 1
+    },
+    {
+      "id": "XCHG-229-different",
+      "sub_id": 229,
+      "case_kind": "valid",
+      "op": "exchange",
+      "args": [
+        "R100",
+        "R200"
+      ],
+      "width_bytes": 2,
+      "initial_a_hex": "1011",
+      "initial_b_hex": "a0a1",
+      "expected_a_hex": "a0a1",
+      "expected_b_hex": "1011",
+      "expected_w1": 1
+    },
+    {
+      "id": "XCHG-229-same",
+      "sub_id": 229,
+      "case_kind": "boundary",
+      "op": "exchange",
+      "args": [
+        "R100",
+        "R200"
+      ],
+      "width_bytes": 2,
+      "initial_a_hex": "1011",
+      "initial_b_hex": "1011",
+      "expected_a_hex": "1011",
+      "expected_b_hex": "1011",
+      "expected_w1": 1
+    },
+    {
+      "id": "XCHG-230-different",
+      "sub_id": 230,
+      "case_kind": "valid",
+      "op": "exchange",
+      "args": [
+        "R100",
+        "R200"
+      ],
+      "width_bytes": 4,
+      "initial_a_hex": "10111213",
+      "initial_b_hex": "a0a1a2a3",
+      "expected_a_hex": "a0a1a2a3",
+      "expected_b_hex": "10111213",
+      "expected_w1": 1
+    },
+    {
+      "id": "XCHG-230-same",
+      "sub_id": 230,
+      "case_kind": "boundary",
+      "op": "exchange",
+      "args": [
+        "R100",
+        "R200"
+      ],
+      "width_bytes": 4,
+      "initial_a_hex": "10111213",
+      "initial_b_hex": "10111213",
+      "expected_a_hex": "10111213",
+      "expected_b_hex": "10111213",
+      "expected_w1": 1
+    },
+    {
+      "id": "SWAP-231-two-items",
+      "sub_id": 231,
+      "case_kind": "valid",
+      "op": "swap",
+      "args": [
+        2,
+        "R100",
+        "R200"
+      ],
+      "width_bytes": 2,
+      "source_hex": "01020304",
+      "destination_before_hex": "ffffffff",
+      "expected_hex": "02010403",
+      "expected_w1": 1
+    },
+    {
+      "id": "SWAP-231-one-item",
+      "sub_id": 231,
+      "case_kind": "boundary",
+      "op": "swap",
+      "args": [
+        1,
+        "R100",
+        "R200"
+      ],
+      "width_bytes": 2,
+      "source_hex": "0102",
+      "destination_before_hex": "ffff",
+      "expected_hex": "0201",
+      "expected_w1": 1
+    },
+    {
+      "id": "SWAP-232-two-items",
+      "sub_id": 232,
+      "case_kind": "valid",
+      "op": "swap",
+      "args": [
+        2,
+        "R100",
+        "R200"
+      ],
+      "width_bytes": 4,
+      "source_hex": "0102030405060708",
+      "destination_before_hex": "ffffffffffffffff",
+      "expected_hex": "0304010207080506",
+      "expected_w1": 1
+    },
+    {
+      "id": "SWAP-232-one-item",
+      "sub_id": 232,
+      "case_kind": "boundary",
+      "op": "swap",
+      "args": [
+        1,
+        "R100",
+        "R200"
+      ],
+      "width_bytes": 4,
+      "source_hex": "01020304",
+      "destination_before_hex": "ffffffff",
+      "expected_hex": "03040102",
+      "expected_w1": 1
+    }
+  ]
+}

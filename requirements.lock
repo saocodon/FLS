@@ -1,0 +1,5 @@
+# Pinned runtime/build requirements. For offline installation, download these
+# wheels on a connected machine for CPython 3.13 / Windows x86-64, then install
+# with: python -m pip install --no-index --find-links <wheelhouse> -r requirements.lock
+PySide6==6.12.0
+setuptools==80.9.0

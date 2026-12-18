@@ -1,0 +1,15 @@
+# Python / tooling
+.venv/
+.uv-cache/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+build/
+
+# Local build output and scratch files
+dist/
+tmp/
+
+# Local agent/tool state
+.opencode/

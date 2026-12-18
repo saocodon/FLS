@@ -1,0 +1,66 @@
+{
+  "fixture_id": "CH4-CONSTANT-DEFINITION-23-40",
+  "manual": "FANUC B-64513EN/01",
+  "sections": [
+    "4.10.9",
+    "4.10.10"
+  ],
+  "pages": [
+    457,
+    459
+  ],
+  "cases": [
+    {
+      "id": "NUME-two-digit",
+      "sub_id": 23,
+      "case_kind": "valid",
+      "op": "bcd",
+      "args": [42, "R100"],
+      "expected_hex": "42"
+    },
+    {
+      "id": "NUME-four-digit",
+      "sub_id": 23,
+      "case_kind": "boundary",
+      "op": "bcd",
+      "args": [9999, "R100"],
+      "expected_hex": "9999"
+    },
+    {
+      "id": "NUMEB-signed-byte-min",
+      "sub_id": 40,
+      "case_kind": "boundary",
+      "op": "binary",
+      "args": [
+        "0001",
+        -128,
+        "R100"
+      ],
+      "expected_hex": "80"
+    },
+    {
+      "id": "NUMEB-array-two-byte",
+      "sub_id": 40,
+      "case_kind": "valid",
+      "op": "binary",
+      "args": [
+        "0032",
+        -1,
+        "R100"
+      ],
+      "expected_hex": "ffffffffffff"
+    },
+    {
+      "id": "NUMEB-out-of-range",
+      "sub_id": 40,
+      "case_kind": "error",
+      "op": "binary",
+      "args": [
+        "0001",
+        256,
+        "R100"
+      ],
+      "compile_valid": false
+    }
+  ]
+}

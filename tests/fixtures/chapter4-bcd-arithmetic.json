@@ -1,0 +1,21 @@
+{
+  "fixture_id": "CH4-BCD-19-22-ARITHMETIC",
+  "manual": "FANUC PMC Programming Manual B-64513EN/01",
+  "manual_sections": {
+    "19": {"section": "4.10.5", "printed_pages": [449, 450]},
+    "20": {"section": "4.10.6", "printed_pages": [451, 452]},
+    "21": {"section": "4.10.7", "printed_pages": [453, 454]},
+    "22": {"section": "4.10.8", "printed_pages": [455, 456]}
+  },
+  "derivation": "Each expected result is calculated from the BCD operation specified by the cited manual section. W1 is 1 for a result outside the selected two-digit BCD width or for a negative difference/division by zero, as specified by the manual error descriptions.",
+  "cases": [
+    {"id": "ADD-19-VALID", "sub_id": 19, "operation": "ADD", "augend_bcd": 114, "constant": 19, "expected_bcd": 145, "expected_w1": 0, "case_kind": "valid"},
+    {"id": "ADD-19-OVERFLOW", "sub_id": 19, "operation": "ADD", "augend_bcd": 144, "constant": 20, "initial_destination_bcd": 85, "expected_destination_bcd": 85, "expected_w1": 1, "case_kind": "overflow boundary"},
+    {"id": "SUB-20-VALID", "sub_id": 20, "operation": "SUB", "minuend_bcd": 129, "constant": 32, "expected_bcd": 73, "expected_w1": 0, "case_kind": "valid"},
+    {"id": "SUB-20-NEGATIVE", "sub_id": 20, "operation": "SUB", "minuend_bcd": 18, "constant": 20, "initial_destination_bcd": 85, "expected_destination_bcd": 85, "expected_w1": 1, "case_kind": "negative boundary"},
+    {"id": "MUL-21-VALID", "sub_id": 21, "operation": "MUL", "multiplicand_bcd": 35, "constant": 4, "expected_bcd": 146, "expected_w1": 0, "case_kind": "valid"},
+    {"id": "MUL-21-OVERFLOW", "sub_id": 21, "operation": "MUL", "multiplicand_bcd": 80, "constant": 2, "initial_destination_bcd": 85, "expected_destination_bcd": 85, "expected_w1": 1, "case_kind": "overflow boundary"},
+    {"id": "DIV-22-VALID", "sub_id": 22, "operation": "DIV", "dividend_bcd": 129, "constant": 3, "expected_bcd": 39, "expected_w1": 0, "case_kind": "valid"},
+    {"id": "DIV-22-ZERO-DIVISOR", "sub_id": 22, "operation": "DIV", "dividend_bcd": 69, "constant": 0, "initial_destination_bcd": 85, "expected_destination_bcd": 85, "expected_w1": 1, "case_kind": "error boundary"}
+  ]
+}

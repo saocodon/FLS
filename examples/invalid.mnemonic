@@ -1,0 +1,6 @@
+; Deliberate error: bit address must be X0.0 through X0.7
+SUB 1
+RD X0.8
+WRT Y0.0
+SUB 2
+SUB 64

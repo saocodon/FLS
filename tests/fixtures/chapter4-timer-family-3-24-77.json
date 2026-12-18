@@ -1,0 +1,118 @@
+{
+  "fixture_id": "CH4-TIMER-FAMILY-3-24-77",
+  "manual": "FANUC B-64513EN/01",
+  "sections": [
+    "4.3.1",
+    "4.3.2",
+    "4.3.3"
+  ],
+  "pages": [
+    239,
+    241,
+    243
+  ],
+  "cases": [
+    {
+      "id": "TMR-variable-resolution",
+      "sub_id": 3,
+      "case_kind": "valid",
+      "mnemonic": "TMR",
+      "source": "SUB 1\nRD X0.0\nTMR 9\nWRT Y0.0\nSUB 2\nSUB 64",
+      "seed_area": "T",
+      "seed_address": 16,
+      "seed_value": 3,
+      "seed_width": 2,
+      "cycle_ms": 8,
+      "cycles": 4,
+      "expected_outputs": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "TMR-last-memory-timer",
+      "sub_id": 3,
+      "case_kind": "boundary",
+      "runtime_check": "timer-count-boundary",
+      "profile": "A",
+      "timer_number": 40,
+      "rejected_timer_number": 41
+    },
+    {
+      "id": "TMR-timer-outside-profile",
+      "sub_id": 3,
+      "case_kind": "error",
+      "runtime_check": "timer-count-error",
+      "profile": "A",
+      "timer_number": 41
+    },
+    {
+      "id": "TMRB-fixed-on-delay",
+      "sub_id": 24,
+      "case_kind": "boundary",
+      "args": [
+        1,
+        16
+      ],
+      "cycles": 3,
+      "expected_outputs": [
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "TMRBF-fixed-off-delay",
+      "sub_id": 77,
+      "case_kind": "valid",
+      "args": [
+        1,
+        16
+      ],
+      "input_sequence": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "expected_outputs": [
+        1,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "id": "TMRB-duplicate-id",
+      "sub_id": 24,
+      "case_kind": "error",
+      "args": [
+        1,
+        16
+      ],
+      "compile_valid": false,
+      "duplicate_timer": true
+    },
+    {
+      "id": "TMRBF-minimum-off-delay",
+      "sub_id": 77,
+      "case_kind": "boundary",
+      "args": [
+        1,
+        1
+      ],
+      "input_sequence": [
+        1,
+        0,
+        0
+      ],
+      "expected_outputs": [
+        1,
+        1,
+        0
+      ]
+    }
+  ]
+}

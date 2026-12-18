@@ -1,0 +1,26 @@
+{
+  "fixture_id": "CH4-BINARY-BCD-CONVERSION-313-318",
+  "manual": "FANUC B-64513EN/01",
+  "sections": ["4.9.7", "4.9.8"],
+  "pages": [436, 438],
+  "cases": [
+    {"id":"TBCDB-zero","sub_id":313,"case_kind":"valid","direction":"to_bcd","width_bytes":1,"source_value":0,"expected_value":0,"expected_w1":1},
+    {"id":"TBCDB-max","sub_id":313,"case_kind":"boundary","direction":"to_bcd","width_bytes":1,"source_value":99,"expected_value":99,"expected_w1":1},
+    {"id":"TBCDB-negative","sub_id":313,"case_kind":"error","direction":"to_bcd","width_bytes":1,"source_value":-1,"initial_output":42,"expected_value":42,"expected_w1":0},
+    {"id":"TBCDW-zero","sub_id":314,"case_kind":"valid","direction":"to_bcd","width_bytes":2,"source_value":0,"expected_value":0,"expected_w1":1},
+    {"id":"TBCDW-max","sub_id":314,"case_kind":"boundary","direction":"to_bcd","width_bytes":2,"source_value":9999,"expected_value":9999,"expected_w1":1},
+    {"id":"TBCDW-overflow","sub_id":314,"case_kind":"error","direction":"to_bcd","width_bytes":2,"source_value":10000,"initial_output":1234,"expected_value":1234,"expected_w1":0},
+    {"id":"TBCDD-zero","sub_id":315,"case_kind":"valid","direction":"to_bcd","width_bytes":4,"source_value":0,"expected_value":0,"expected_w1":1},
+    {"id":"TBCDD-max","sub_id":315,"case_kind":"boundary","direction":"to_bcd","width_bytes":4,"source_value":99999999,"expected_value":99999999,"expected_w1":1},
+    {"id":"TBCDD-overflow","sub_id":315,"case_kind":"error","direction":"to_bcd","width_bytes":4,"source_value":100000000,"initial_output":12345678,"expected_value":12345678,"expected_w1":0},
+    {"id":"FBCDB-zero","sub_id":316,"case_kind":"valid","direction":"from_bcd","width_bytes":1,"source_value":0,"expected_value":0,"expected_w1":1},
+    {"id":"FBCDB-max","sub_id":316,"case_kind":"boundary","direction":"from_bcd","width_bytes":1,"source_value":153,"expected_value":99,"expected_w1":1},
+    {"id":"FBCDB-invalid-nibble","sub_id":316,"case_kind":"error","direction":"from_bcd","width_bytes":1,"source_value":250,"initial_output":42,"expected_value":42,"expected_w1":0},
+    {"id":"FBCDW-zero","sub_id":317,"case_kind":"valid","direction":"from_bcd","width_bytes":2,"source_value":0,"expected_value":0,"expected_w1":1},
+    {"id":"FBCDW-max","sub_id":317,"case_kind":"boundary","direction":"from_bcd","width_bytes":2,"source_value":39321,"expected_value":9999,"expected_w1":1},
+    {"id":"FBCDW-invalid-nibble","sub_id":317,"case_kind":"error","direction":"from_bcd","width_bytes":2,"source_value":61695,"initial_output":1234,"expected_value":1234,"expected_w1":0},
+    {"id":"FBCDD-zero","sub_id":318,"case_kind":"valid","direction":"from_bcd","width_bytes":4,"source_value":0,"expected_value":0,"expected_w1":1},
+    {"id":"FBCDD-max","sub_id":318,"case_kind":"boundary","direction":"from_bcd","width_bytes":4,"source_value":2576980377,"expected_value":99999999,"expected_w1":1},
+    {"id":"FBCDD-invalid-nibble","sub_id":318,"case_kind":"error","direction":"from_bcd","width_bytes":4,"source_value":4294967295,"initial_output":12345678,"expected_value":12345678,"expected_w1":0}
+  ]
+}

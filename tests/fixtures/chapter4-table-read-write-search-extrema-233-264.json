@@ -1,0 +1,1115 @@
+{
+  "fixture_id": "CH4-TABLE-READ-WRITE-SEARCH-EXTREMA-233-264",
+  "manual": "FANUC B-64513EN/01",
+  "sections": [
+    "4.6.1",
+    "4.6.2",
+    "4.6.3",
+    "4.6.4",
+    "4.6.5",
+    "4.6.6"
+  ],
+  "pages": [
+    302,
+    305,
+    308,
+    311,
+    317
+  ],
+  "cases": [
+    {
+      "id": "TBLR-233-position-1",
+      "sub_id": 233,
+      "case_kind": "valid",
+      "op": "read",
+      "args": [
+        3,
+        "D100",
+        1,
+        "R200"
+      ],
+      "table_seed_hex": "101112",
+      "destination_before_hex": "cc",
+      "expected_output_hex": "11",
+      "expected_w1": 1,
+      "output_width": 1
+    },
+    {
+      "id": "TBLR-233-invalid-index",
+      "sub_id": 233,
+      "case_kind": "error",
+      "op": "read",
+      "args": [
+        3,
+        "D100",
+        -1,
+        "R200"
+      ],
+      "table_seed_hex": "101112",
+      "destination_before_hex": "cc",
+      "expected_output_hex": "cc",
+      "expected_w1": 0,
+      "output_width": 1,
+      "boundary_case": true
+    },
+    {
+      "id": "TBLR-234-position-1",
+      "sub_id": 234,
+      "case_kind": "valid",
+      "op": "read",
+      "args": [
+        3,
+        "D100",
+        1,
+        "R200"
+      ],
+      "table_seed_hex": "101112131415",
+      "destination_before_hex": "cccc",
+      "expected_output_hex": "1213",
+      "expected_w1": 1,
+      "output_width": 2
+    },
+    {
+      "id": "TBLR-234-invalid-index",
+      "sub_id": 234,
+      "case_kind": "error",
+      "op": "read",
+      "args": [
+        3,
+        "D100",
+        -1,
+        "R200"
+      ],
+      "table_seed_hex": "101112131415",
+      "destination_before_hex": "cccc",
+      "expected_output_hex": "cccc",
+      "expected_w1": 0,
+      "output_width": 2,
+      "boundary_case": true
+    },
+    {
+      "id": "TBLR-235-position-1",
+      "sub_id": 235,
+      "case_kind": "valid",
+      "op": "read",
+      "args": [
+        3,
+        "D100",
+        1,
+        "R200"
+      ],
+      "table_seed_hex": "101112131415161718191a1b",
+      "destination_before_hex": "cccccccc",
+      "expected_output_hex": "14151617",
+      "expected_w1": 1,
+      "output_width": 4
+    },
+    {
+      "id": "TBLR-235-invalid-index",
+      "sub_id": 235,
+      "case_kind": "error",
+      "op": "read",
+      "args": [
+        3,
+        "D100",
+        -1,
+        "R200"
+      ],
+      "table_seed_hex": "101112131415161718191a1b",
+      "destination_before_hex": "cccccccc",
+      "expected_output_hex": "cccccccc",
+      "expected_w1": 0,
+      "output_width": 4,
+      "boundary_case": true
+    },
+    {
+      "id": "TBLRN-position-1",
+      "sub_id": 236,
+      "case_kind": "valid",
+      "op": "read",
+      "args": [
+        2,
+        3,
+        "D100",
+        1,
+        "R200"
+      ],
+      "table_seed_hex": "616263646566",
+      "destination_before_hex": "636363",
+      "expected_output_hex": "646566",
+      "expected_w1": 1,
+      "output_width": 3
+    },
+    {
+      "id": "TBLRN-position--1",
+      "sub_id": 236,
+      "case_kind": "error",
+      "op": "read",
+      "args": [
+        2,
+        3,
+        "D100",
+        -1,
+        "R200"
+      ],
+      "table_seed_hex": "616263646566",
+      "destination_before_hex": "636363",
+      "expected_output_hex": "636363",
+      "expected_w1": 0,
+      "output_width": 3,
+      "boundary_case": true
+    },
+    {
+      "id": "TBLW-237-position-2",
+      "sub_id": 237,
+      "case_kind": "valid",
+      "op": "write-fixed",
+      "args": [
+        3,
+        "D100",
+        2,
+        -2
+      ],
+      "table_seed_hex": "000000",
+      "expected_table_hex": "0000fe",
+      "table_size": 3,
+      "expected_w1": 1
+    },
+    {
+      "id": "TBLW-237-invalid-index",
+      "sub_id": 237,
+      "case_kind": "error",
+      "op": "write-fixed",
+      "args": [
+        3,
+        "D100",
+        -1,
+        -2
+      ],
+      "table_seed_hex": "000000",
+      "expected_table_hex": "000000",
+      "table_size": 3,
+      "expected_w1": 0,
+      "boundary_case": true
+    },
+    {
+      "id": "TBLW-238-position-2",
+      "sub_id": 238,
+      "case_kind": "valid",
+      "op": "write-fixed",
+      "args": [
+        3,
+        "D100",
+        2,
+        -2
+      ],
+      "table_seed_hex": "000000000000",
+      "expected_table_hex": "00000000feff",
+      "table_size": 6,
+      "expected_w1": 1
+    },
+    {
+      "id": "TBLW-238-invalid-index",
+      "sub_id": 238,
+      "case_kind": "error",
+      "op": "write-fixed",
+      "args": [
+        3,
+        "D100",
+        -1,
+        -2
+      ],
+      "table_seed_hex": "000000000000",
+      "expected_table_hex": "000000000000",
+      "table_size": 6,
+      "expected_w1": 0,
+      "boundary_case": true
+    },
+    {
+      "id": "TBLW-239-position-2",
+      "sub_id": 239,
+      "case_kind": "valid",
+      "op": "write-fixed",
+      "args": [
+        3,
+        "D100",
+        2,
+        -2
+      ],
+      "table_seed_hex": "000000000000000000000000",
+      "expected_table_hex": "0000000000000000feffffff",
+      "table_size": 12,
+      "expected_w1": 1
+    },
+    {
+      "id": "TBLW-239-invalid-index",
+      "sub_id": 239,
+      "case_kind": "error",
+      "op": "write-fixed",
+      "args": [
+        3,
+        "D100",
+        -1,
+        -2
+      ],
+      "table_seed_hex": "000000000000000000000000",
+      "expected_table_hex": "000000000000000000000000",
+      "table_size": 12,
+      "expected_w1": 0,
+      "boundary_case": true
+    },
+    {
+      "id": "TBLWN-position-1",
+      "sub_id": 240,
+      "case_kind": "valid",
+      "op": "write-bytes",
+      "args": [
+        2,
+        3,
+        "D100",
+        1,
+        "R200"
+      ],
+      "table_seed_hex": "000000000000",
+      "source_seed_hex": "78797a",
+      "expected_table_hex": "00000078797a",
+      "table_size": 6,
+      "expected_w1": 1
+    },
+    {
+      "id": "TBLWN-position--1",
+      "sub_id": 240,
+      "case_kind": "error",
+      "op": "write-bytes",
+      "args": [
+        2,
+        3,
+        "D100",
+        -1,
+        "R200"
+      ],
+      "table_seed_hex": "000000000000",
+      "source_seed_hex": "78797a",
+      "expected_table_hex": "000000000000",
+      "table_size": 6,
+      "expected_w1": 0,
+      "boundary_case": true
+    },
+    {
+      "id": "DSEQ-1-found",
+      "sub_id": 241,
+      "case_kind": "valid",
+      "op": "search",
+      "args": [
+        3,
+        "D100",
+        0,
+        1,
+        "D200"
+      ],
+      "table_seed_hex": "ff0102",
+      "expected_index": 1,
+      "expected_w1": 1
+    },
+    {
+      "id": "DSEQ-1-invalid-start",
+      "sub_id": 241,
+      "case_kind": "error",
+      "op": "search",
+      "args": [
+        3,
+        "D100",
+        -1,
+        1,
+        "D200"
+      ],
+      "table_seed_hex": "ff0102",
+      "expected_index": -1,
+      "expected_w1": 0,
+      "boundary_case": true
+    },
+    {
+      "id": "DSEQ-2-found",
+      "sub_id": 242,
+      "case_kind": "valid",
+      "op": "search",
+      "args": [
+        3,
+        "D100",
+        0,
+        1,
+        "D200"
+      ],
+      "table_seed_hex": "ffff01000200",
+      "expected_index": 1,
+      "expected_w1": 1
+    },
+    {
+      "id": "DSEQ-2-invalid-start",
+      "sub_id": 242,
+      "case_kind": "error",
+      "op": "search",
+      "args": [
+        3,
+        "D100",
+        -1,
+        1,
+        "D200"
+      ],
+      "table_seed_hex": "ffff01000200",
+      "expected_index": -1,
+      "expected_w1": 0,
+      "boundary_case": true
+    },
+    {
+      "id": "DSEQ-4-found",
+      "sub_id": 243,
+      "case_kind": "valid",
+      "op": "search",
+      "args": [
+        3,
+        "D100",
+        0,
+        1,
+        "D200"
+      ],
+      "table_seed_hex": "ffffffff0100000002000000",
+      "expected_index": 1,
+      "expected_w1": 1
+    },
+    {
+      "id": "DSEQ-4-invalid-start",
+      "sub_id": 243,
+      "case_kind": "error",
+      "op": "search",
+      "args": [
+        3,
+        "D100",
+        -1,
+        1,
+        "D200"
+      ],
+      "table_seed_hex": "ffffffff0100000002000000",
+      "expected_index": -1,
+      "expected_w1": 0,
+      "boundary_case": true
+    },
+    {
+      "id": "DSNE-1-found",
+      "sub_id": 244,
+      "case_kind": "valid",
+      "op": "search",
+      "args": [
+        3,
+        "D100",
+        0,
+        1,
+        "D200"
+      ],
+      "table_seed_hex": "ff0102",
+      "expected_index": 0,
+      "expected_w1": 1
+    },
+    {
+      "id": "DSNE-1-invalid-start",
+      "sub_id": 244,
+      "case_kind": "error",
+      "op": "search",
+      "args": [
+        3,
+        "D100",
+        -1,
+        1,
+        "D200"
+      ],
+      "table_seed_hex": "ff0102",
+      "expected_index": -1,
+      "expected_w1": 0,
+      "boundary_case": true
+    },
+    {
+      "id": "DSNE-2-found",
+      "sub_id": 245,
+      "case_kind": "valid",
+      "op": "search",
+      "args": [
+        3,
+        "D100",
+        0,
+        1,
+        "D200"
+      ],
+      "table_seed_hex": "ffff01000200",
+      "expected_index": 0,
+      "expected_w1": 1
+    },
+    {
+      "id": "DSNE-2-invalid-start",
+      "sub_id": 245,
+      "case_kind": "error",
+      "op": "search",
+      "args": [
+        3,
+        "D100",
+        -1,
+        1,
+        "D200"
+      ],
+      "table_seed_hex": "ffff01000200",
+      "expected_index": -1,
+      "expected_w1": 0,
+      "boundary_case": true
+    },
+    {
+      "id": "DSNE-4-found",
+      "sub_id": 246,
+      "case_kind": "valid",
+      "op": "search",
+      "args": [
+        3,
+        "D100",
+        0,
+        1,
+        "D200"
+      ],
+      "table_seed_hex": "ffffffff0100000002000000",
+      "expected_index": 0,
+      "expected_w1": 1
+    },
+    {
+      "id": "DSNE-4-invalid-start",
+      "sub_id": 246,
+      "case_kind": "error",
+      "op": "search",
+      "args": [
+        3,
+        "D100",
+        -1,
+        1,
+        "D200"
+      ],
+      "table_seed_hex": "ffffffff0100000002000000",
+      "expected_index": -1,
+      "expected_w1": 0,
+      "boundary_case": true
+    },
+    {
+      "id": "DSGT-1-found",
+      "sub_id": 247,
+      "case_kind": "valid",
+      "op": "search",
+      "args": [
+        3,
+        "D100",
+        0,
+        1,
+        "D200"
+      ],
+      "table_seed_hex": "ff0102",
+      "expected_index": 2,
+      "expected_w1": 1
+    },
+    {
+      "id": "DSGT-1-invalid-start",
+      "sub_id": 247,
+      "case_kind": "error",
+      "op": "search",
+      "args": [
+        3,
+        "D100",
+        -1,
+        1,
+        "D200"
+      ],
+      "table_seed_hex": "ff0102",
+      "expected_index": -1,
+      "expected_w1": 0,
+      "boundary_case": true
+    },
+    {
+      "id": "DSGT-2-found",
+      "sub_id": 248,
+      "case_kind": "valid",
+      "op": "search",
+      "args": [
+        3,
+        "D100",
+        0,
+        1,
+        "D200"
+      ],
+      "table_seed_hex": "ffff01000200",
+      "expected_index": 2,
+      "expected_w1": 1
+    },
+    {
+      "id": "DSGT-2-invalid-start",
+      "sub_id": 248,
+      "case_kind": "error",
+      "op": "search",
+      "args": [
+        3,
+        "D100",
+        -1,
+        1,
+        "D200"
+      ],
+      "table_seed_hex": "ffff01000200",
+      "expected_index": -1,
+      "expected_w1": 0,
+      "boundary_case": true
+    },
+    {
+      "id": "DSGT-4-found",
+      "sub_id": 249,
+      "case_kind": "valid",
+      "op": "search",
+      "args": [
+        3,
+        "D100",
+        0,
+        1,
+        "D200"
+      ],
+      "table_seed_hex": "ffffffff0100000002000000",
+      "expected_index": 2,
+      "expected_w1": 1
+    },
+    {
+      "id": "DSGT-4-invalid-start",
+      "sub_id": 249,
+      "case_kind": "error",
+      "op": "search",
+      "args": [
+        3,
+        "D100",
+        -1,
+        1,
+        "D200"
+      ],
+      "table_seed_hex": "ffffffff0100000002000000",
+      "expected_index": -1,
+      "expected_w1": 0,
+      "boundary_case": true
+    },
+    {
+      "id": "DSLT-1-found",
+      "sub_id": 250,
+      "case_kind": "valid",
+      "op": "search",
+      "args": [
+        3,
+        "D100",
+        0,
+        1,
+        "D200"
+      ],
+      "table_seed_hex": "ff0102",
+      "expected_index": 0,
+      "expected_w1": 1
+    },
+    {
+      "id": "DSLT-1-invalid-start",
+      "sub_id": 250,
+      "case_kind": "error",
+      "op": "search",
+      "args": [
+        3,
+        "D100",
+        -1,
+        1,
+        "D200"
+      ],
+      "table_seed_hex": "ff0102",
+      "expected_index": -1,
+      "expected_w1": 0,
+      "boundary_case": true
+    },
+    {
+      "id": "DSLT-2-found",
+      "sub_id": 251,
+      "case_kind": "valid",
+      "op": "search",
+      "args": [
+        3,
+        "D100",
+        0,
+        1,
+        "D200"
+      ],
+      "table_seed_hex": "ffff01000200",
+      "expected_index": 0,
+      "expected_w1": 1
+    },
+    {
+      "id": "DSLT-2-invalid-start",
+      "sub_id": 251,
+      "case_kind": "error",
+      "op": "search",
+      "args": [
+        3,
+        "D100",
+        -1,
+        1,
+        "D200"
+      ],
+      "table_seed_hex": "ffff01000200",
+      "expected_index": -1,
+      "expected_w1": 0,
+      "boundary_case": true
+    },
+    {
+      "id": "DSLT-4-found",
+      "sub_id": 252,
+      "case_kind": "valid",
+      "op": "search",
+      "args": [
+        3,
+        "D100",
+        0,
+        1,
+        "D200"
+      ],
+      "table_seed_hex": "ffffffff0100000002000000",
+      "expected_index": 0,
+      "expected_w1": 1
+    },
+    {
+      "id": "DSLT-4-invalid-start",
+      "sub_id": 252,
+      "case_kind": "error",
+      "op": "search",
+      "args": [
+        3,
+        "D100",
+        -1,
+        1,
+        "D200"
+      ],
+      "table_seed_hex": "ffffffff0100000002000000",
+      "expected_index": -1,
+      "expected_w1": 0,
+      "boundary_case": true
+    },
+    {
+      "id": "DSGE-1-found",
+      "sub_id": 253,
+      "case_kind": "valid",
+      "op": "search",
+      "args": [
+        3,
+        "D100",
+        0,
+        1,
+        "D200"
+      ],
+      "table_seed_hex": "ff0102",
+      "expected_index": 1,
+      "expected_w1": 1
+    },
+    {
+      "id": "DSGE-1-invalid-start",
+      "sub_id": 253,
+      "case_kind": "error",
+      "op": "search",
+      "args": [
+        3,
+        "D100",
+        -1,
+        1,
+        "D200"
+      ],
+      "table_seed_hex": "ff0102",
+      "expected_index": -1,
+      "expected_w1": 0,
+      "boundary_case": true
+    },
+    {
+      "id": "DSGE-2-found",
+      "sub_id": 254,
+      "case_kind": "valid",
+      "op": "search",
+      "args": [
+        3,
+        "D100",
+        0,
+        1,
+        "D200"
+      ],
+      "table_seed_hex": "ffff01000200",
+      "expected_index": 1,
+      "expected_w1": 1
+    },
+    {
+      "id": "DSGE-2-invalid-start",
+      "sub_id": 254,
+      "case_kind": "error",
+      "op": "search",
+      "args": [
+        3,
+        "D100",
+        -1,
+        1,
+        "D200"
+      ],
+      "table_seed_hex": "ffff01000200",
+      "expected_index": -1,
+      "expected_w1": 0,
+      "boundary_case": true
+    },
+    {
+      "id": "DSGE-4-found",
+      "sub_id": 255,
+      "case_kind": "valid",
+      "op": "search",
+      "args": [
+        3,
+        "D100",
+        0,
+        1,
+        "D200"
+      ],
+      "table_seed_hex": "ffffffff0100000002000000",
+      "expected_index": 1,
+      "expected_w1": 1
+    },
+    {
+      "id": "DSGE-4-invalid-start",
+      "sub_id": 255,
+      "case_kind": "error",
+      "op": "search",
+      "args": [
+        3,
+        "D100",
+        -1,
+        1,
+        "D200"
+      ],
+      "table_seed_hex": "ffffffff0100000002000000",
+      "expected_index": -1,
+      "expected_w1": 0,
+      "boundary_case": true
+    },
+    {
+      "id": "DSLE-1-found",
+      "sub_id": 256,
+      "case_kind": "valid",
+      "op": "search",
+      "args": [
+        3,
+        "D100",
+        0,
+        1,
+        "D200"
+      ],
+      "table_seed_hex": "ff0102",
+      "expected_index": 0,
+      "expected_w1": 1
+    },
+    {
+      "id": "DSLE-1-invalid-start",
+      "sub_id": 256,
+      "case_kind": "error",
+      "op": "search",
+      "args": [
+        3,
+        "D100",
+        -1,
+        1,
+        "D200"
+      ],
+      "table_seed_hex": "ff0102",
+      "expected_index": -1,
+      "expected_w1": 0,
+      "boundary_case": true
+    },
+    {
+      "id": "DSLE-2-found",
+      "sub_id": 257,
+      "case_kind": "valid",
+      "op": "search",
+      "args": [
+        3,
+        "D100",
+        0,
+        1,
+        "D200"
+      ],
+      "table_seed_hex": "ffff01000200",
+      "expected_index": 0,
+      "expected_w1": 1
+    },
+    {
+      "id": "DSLE-2-invalid-start",
+      "sub_id": 257,
+      "case_kind": "error",
+      "op": "search",
+      "args": [
+        3,
+        "D100",
+        -1,
+        1,
+        "D200"
+      ],
+      "table_seed_hex": "ffff01000200",
+      "expected_index": -1,
+      "expected_w1": 0,
+      "boundary_case": true
+    },
+    {
+      "id": "DSLE-4-found",
+      "sub_id": 258,
+      "case_kind": "valid",
+      "op": "search",
+      "args": [
+        3,
+        "D100",
+        0,
+        1,
+        "D200"
+      ],
+      "table_seed_hex": "ffffffff0100000002000000",
+      "expected_index": 0,
+      "expected_w1": 1
+    },
+    {
+      "id": "DSLE-4-invalid-start",
+      "sub_id": 258,
+      "case_kind": "error",
+      "op": "search",
+      "args": [
+        3,
+        "D100",
+        -1,
+        1,
+        "D200"
+      ],
+      "table_seed_hex": "ffffffff0100000002000000",
+      "expected_index": -1,
+      "expected_w1": 0,
+      "boundary_case": true
+    },
+    {
+      "id": "DMAX-1-value",
+      "sub_id": 259,
+      "case_kind": "valid",
+      "op": "extrema",
+      "args": [
+        3,
+        "D100",
+        3,
+        "D200",
+        "D204"
+      ],
+      "table_seed_hex": "fb0701",
+      "expected_value": 7,
+      "expected_index": 1,
+      "expected_w1": 1,
+      "width_bytes": 1
+    },
+    {
+      "id": "DMAX-1-invalid-count",
+      "sub_id": 259,
+      "case_kind": "error",
+      "op": "extrema",
+      "args": [
+        3,
+        "D100",
+        0,
+        "D200",
+        "D204"
+      ],
+      "table_seed_hex": "fb0701",
+      "expected_value": 0,
+      "expected_index": -1,
+      "expected_w1": 0,
+      "width_bytes": 1,
+      "boundary_case": true
+    },
+    {
+      "id": "DMAX-2-value",
+      "sub_id": 260,
+      "case_kind": "valid",
+      "op": "extrema",
+      "args": [
+        3,
+        "D100",
+        3,
+        "D200",
+        "D204"
+      ],
+      "table_seed_hex": "fbff07000100",
+      "expected_value": 7,
+      "expected_index": 1,
+      "expected_w1": 1,
+      "width_bytes": 2
+    },
+    {
+      "id": "DMAX-2-invalid-count",
+      "sub_id": 260,
+      "case_kind": "error",
+      "op": "extrema",
+      "args": [
+        3,
+        "D100",
+        0,
+        "D200",
+        "D204"
+      ],
+      "table_seed_hex": "fbff07000100",
+      "expected_value": 0,
+      "expected_index": -1,
+      "expected_w1": 0,
+      "width_bytes": 2,
+      "boundary_case": true
+    },
+    {
+      "id": "DMAX-4-value",
+      "sub_id": 261,
+      "case_kind": "valid",
+      "op": "extrema",
+      "args": [
+        3,
+        "D100",
+        3,
+        "D200",
+        "D204"
+      ],
+      "table_seed_hex": "fbffffff0700000001000000",
+      "expected_value": 7,
+      "expected_index": 1,
+      "expected_w1": 1,
+      "width_bytes": 4
+    },
+    {
+      "id": "DMAX-4-invalid-count",
+      "sub_id": 261,
+      "case_kind": "error",
+      "op": "extrema",
+      "args": [
+        3,
+        "D100",
+        0,
+        "D200",
+        "D204"
+      ],
+      "table_seed_hex": "fbffffff0700000001000000",
+      "expected_value": 0,
+      "expected_index": -1,
+      "expected_w1": 0,
+      "width_bytes": 4,
+      "boundary_case": true
+    },
+    {
+      "id": "DMIN-1-value",
+      "sub_id": 262,
+      "case_kind": "valid",
+      "op": "extrema",
+      "args": [
+        3,
+        "D100",
+        3,
+        "D200",
+        "D204"
+      ],
+      "table_seed_hex": "fb0701",
+      "expected_value": -5,
+      "expected_index": 0,
+      "expected_w1": 1,
+      "width_bytes": 1
+    },
+    {
+      "id": "DMIN-1-invalid-count",
+      "sub_id": 262,
+      "case_kind": "error",
+      "op": "extrema",
+      "args": [
+        3,
+        "D100",
+        0,
+        "D200",
+        "D204"
+      ],
+      "table_seed_hex": "fb0701",
+      "expected_value": 0,
+      "expected_index": -1,
+      "expected_w1": 0,
+      "width_bytes": 1,
+      "boundary_case": true
+    },
+    {
+      "id": "DMIN-2-value",
+      "sub_id": 263,
+      "case_kind": "valid",
+      "op": "extrema",
+      "args": [
+        3,
+        "D100",
+        3,
+        "D200",
+        "D204"
+      ],
+      "table_seed_hex": "fbff07000100",
+      "expected_value": -5,
+      "expected_index": 0,
+      "expected_w1": 1,
+      "width_bytes": 2
+    },
+    {
+      "id": "DMIN-2-invalid-count",
+      "sub_id": 263,
+      "case_kind": "error",
+      "op": "extrema",
+      "args": [
+        3,
+        "D100",
+        0,
+        "D200",
+        "D204"
+      ],
+      "table_seed_hex": "fbff07000100",
+      "expected_value": 0,
+      "expected_index": -1,
+      "expected_w1": 0,
+      "width_bytes": 2,
+      "boundary_case": true
+    },
+    {
+      "id": "DMIN-4-value",
+      "sub_id": 264,
+      "case_kind": "valid",
+      "op": "extrema",
+      "args": [
+        3,
+        "D100",
+        3,
+        "D200",
+        "D204"
+      ],
+      "table_seed_hex": "fbffffff0700000001000000",
+      "expected_value": -5,
+      "expected_index": 0,
+      "expected_w1": 1,
+      "width_bytes": 4
+    },
+    {
+      "id": "DMIN-4-invalid-count",
+      "sub_id": 264,
+      "case_kind": "error",
+      "op": "extrema",
+      "args": [
+        3,
+        "D100",
+        0,
+        "D200",
+        "D204"
+      ],
+      "table_seed_hex": "fbffffff0700000001000000",
+      "expected_value": 0,
+      "expected_index": -1,
+      "expected_w1": 0,
+      "width_bytes": 4,
+      "boundary_case": true
+    }
+  ]
+}

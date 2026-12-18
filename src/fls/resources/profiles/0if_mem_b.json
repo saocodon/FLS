@@ -1,0 +1,28 @@
+{
+  "source": "FANUC PMC Programming Manual B-64513EN/01, printed pages 54-55, 63-68",
+  "controller_type": "0i-F PMC(MEM-B)",
+  "memory_type": "B",
+  "areas": {
+    "X": {"ranges": [[0, 127], [200, 327], [400, 527], [600, 727]], "writable": true},
+    "Y": {"ranges": [[0, 127], [200, 327], [400, 527], [600, 727]], "writable": true},
+    "X_Y_1000_1127": {"range": [1000, 1127], "default": "reserved", "explicit_0i_f_simulation": "read-write simulated PMC bits; no machine services; not forceable"},
+    "F": {"ranges": [[0, 767], [1000, 1767], [2000, 2767], [3000, 3767], [4000, 4767], [5000, 5767], [6000, 6767], [7000, 7767], [8000, 8767], [9000, 9767]], "writable": true},
+    "G": {"same_as": "F", "writable": true},
+    "M": {"range": [0, 767], "writable": true},
+    "N": {"same_as": "M", "writable": true},
+    "R": {"working_range": [0, 7999], "system_range": [9000, 9499], "writable": true},
+    "Z": {"available": false},
+    "E": {"range": [0, 9999], "writable": true},
+    "A": {"request_range": [0, 249], "status_range": [9000, 9249], "writable": true},
+    "T": {"ranges": [[0, 499], [9000, 9499]], "writable": true},
+    "C": {"ranges": [[0, 399], [5000, 5199]], "writable": true},
+    "K": {"ranges": [[0, 99], [900, 999]], "writable": true},
+    "D": {"range": [0, 9999], "writable": true},
+    "L": {"range": [1, 9999], "writable": false},
+    "P": {"range": [1, 5000], "writable": false},
+    "S": {"range": [1, 2000], "writable": false}
+  },
+  "arithmetic_compare_result": {"area": "R", "range": [9000, 9499], "shared": true, "flags": {"0": "zero", "1": "negative", "5": "overflow"}, "manual_page": 74},
+  "nonvolatile_expansion_40kb": {"applies": false, "runtime_range_effect": "none", "manual_page": 51},
+  "instruction_options": {"source_section": "2.1.9", "policy": "evaluate individual instruction availability from the manual profile/option columns; do not infer from Memory-B capacity", "extended_pmc_ladder_instruction_function_sub_ids": [221, 345], "manual_pages": [66, 67, 68, 69]}
+}

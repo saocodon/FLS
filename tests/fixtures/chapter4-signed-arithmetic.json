@@ -1,0 +1,963 @@
+{
+  "fixture_id": "CH4-SIGNED-319-345-ARITHMETIC",
+  "manual": "FANUC PMC Programming Manual B-64513EN/01",
+  "manual_sections": {
+    "4.10.11": {
+      "printed_pages": [
+        460,
+        461
+      ]
+    },
+    "4.10.12": {
+      "printed_pages": [
+        462,
+        463
+      ]
+    },
+    "4.10.13": {
+      "printed_pages": [
+        464,
+        465
+      ]
+    },
+    "4.10.14": {
+      "printed_pages": [
+        466,
+        467
+      ]
+    },
+    "4.10.15": {
+      "printed_pages": [
+        468,
+        469
+      ]
+    },
+    "4.10.16": {
+      "printed_pages": [
+        470,
+        471
+      ]
+    },
+    "4.10.17": {
+      "printed_pages": [
+        472,
+        473
+      ]
+    },
+    "4.10.18": {
+      "printed_pages": [
+        474,
+        475
+      ]
+    },
+    "4.10.19": {
+      "printed_pages": [
+        476,
+        477
+      ]
+    }
+  },
+  "derivation": "Expected signed results are calculated from the Chapter 4.10.11-4.10.19 operation rules. Width-specific minimum/maximum values are derived from the declared signed byte width. Saturation and W1 behavior follow each cited manual section; MODS minimum divided by -1 yields zero with W1=1, and division by zero yields the sign-selected extreme with W1=0.",
+  "cases": [
+    {
+      "id": "ADDS8-VALID",
+      "sub_id": 319,
+      "operation": "add",
+      "width_bytes": 1,
+      "arguments": [
+        5,
+        2,
+        "R10"
+      ],
+      "expected_result": 7,
+      "expected_w1": 1,
+      "case_kind": "valid"
+    },
+    {
+      "id": "ADDS8-BOUNDARY",
+      "sub_id": 319,
+      "operation": "add",
+      "width_bytes": 1,
+      "arguments": [
+        127,
+        1,
+        "R10"
+      ],
+      "expected_result": 127,
+      "expected_w1": 0,
+      "case_kind": "manual boundary"
+    },
+    {
+      "id": "ADDS16-VALID",
+      "sub_id": 320,
+      "operation": "add",
+      "width_bytes": 2,
+      "arguments": [
+        5,
+        2,
+        "R10"
+      ],
+      "expected_result": 7,
+      "expected_w1": 1,
+      "case_kind": "valid"
+    },
+    {
+      "id": "ADDS16-BOUNDARY",
+      "sub_id": 320,
+      "operation": "add",
+      "width_bytes": 2,
+      "arguments": [
+        32767,
+        1,
+        "R10"
+      ],
+      "expected_result": 32767,
+      "expected_w1": 0,
+      "case_kind": "manual boundary"
+    },
+    {
+      "id": "ADDS32-VALID",
+      "sub_id": 321,
+      "operation": "add",
+      "width_bytes": 4,
+      "arguments": [
+        5,
+        2,
+        "R10"
+      ],
+      "expected_result": 7,
+      "expected_w1": 1,
+      "case_kind": "valid"
+    },
+    {
+      "id": "ADDS32-BOUNDARY",
+      "sub_id": 321,
+      "operation": "add",
+      "width_bytes": 4,
+      "arguments": [
+        2147483647,
+        1,
+        "R10"
+      ],
+      "expected_result": 2147483647,
+      "expected_w1": 0,
+      "case_kind": "manual boundary"
+    },
+    {
+      "id": "SUBS8-VALID",
+      "sub_id": 322,
+      "operation": "subtract",
+      "width_bytes": 1,
+      "arguments": [
+        5,
+        2,
+        "R10"
+      ],
+      "expected_result": 3,
+      "expected_w1": 1,
+      "case_kind": "valid"
+    },
+    {
+      "id": "SUBS8-BOUNDARY",
+      "sub_id": 322,
+      "operation": "subtract",
+      "width_bytes": 1,
+      "arguments": [
+        -128,
+        1,
+        "R10"
+      ],
+      "expected_result": -128,
+      "expected_w1": 0,
+      "case_kind": "manual boundary"
+    },
+    {
+      "id": "SUBS16-VALID",
+      "sub_id": 323,
+      "operation": "subtract",
+      "width_bytes": 2,
+      "arguments": [
+        5,
+        2,
+        "R10"
+      ],
+      "expected_result": 3,
+      "expected_w1": 1,
+      "case_kind": "valid"
+    },
+    {
+      "id": "SUBS16-BOUNDARY",
+      "sub_id": 323,
+      "operation": "subtract",
+      "width_bytes": 2,
+      "arguments": [
+        -32768,
+        1,
+        "R10"
+      ],
+      "expected_result": -32768,
+      "expected_w1": 0,
+      "case_kind": "manual boundary"
+    },
+    {
+      "id": "SUBS32-VALID",
+      "sub_id": 324,
+      "operation": "subtract",
+      "width_bytes": 4,
+      "arguments": [
+        5,
+        2,
+        "R10"
+      ],
+      "expected_result": 3,
+      "expected_w1": 1,
+      "case_kind": "valid"
+    },
+    {
+      "id": "SUBS32-BOUNDARY",
+      "sub_id": 324,
+      "operation": "subtract",
+      "width_bytes": 4,
+      "arguments": [
+        -2147483648,
+        1,
+        "R10"
+      ],
+      "expected_result": -2147483648,
+      "expected_w1": 0,
+      "case_kind": "manual boundary"
+    },
+    {
+      "id": "MULS8-VALID",
+      "sub_id": 325,
+      "operation": "multiply",
+      "width_bytes": 1,
+      "arguments": [
+        5,
+        2,
+        "R10"
+      ],
+      "expected_result": 10,
+      "expected_w1": 1,
+      "case_kind": "valid"
+    },
+    {
+      "id": "MULS8-BOUNDARY",
+      "sub_id": 325,
+      "operation": "multiply",
+      "width_bytes": 1,
+      "arguments": [
+        127,
+        2,
+        "R10"
+      ],
+      "expected_result": 127,
+      "expected_w1": 0,
+      "case_kind": "manual boundary"
+    },
+    {
+      "id": "MULS16-VALID",
+      "sub_id": 326,
+      "operation": "multiply",
+      "width_bytes": 2,
+      "arguments": [
+        5,
+        2,
+        "R10"
+      ],
+      "expected_result": 10,
+      "expected_w1": 1,
+      "case_kind": "valid"
+    },
+    {
+      "id": "MULS16-BOUNDARY",
+      "sub_id": 326,
+      "operation": "multiply",
+      "width_bytes": 2,
+      "arguments": [
+        32767,
+        2,
+        "R10"
+      ],
+      "expected_result": 32767,
+      "expected_w1": 0,
+      "case_kind": "manual boundary"
+    },
+    {
+      "id": "MULS32-VALID",
+      "sub_id": 327,
+      "operation": "multiply",
+      "width_bytes": 4,
+      "arguments": [
+        5,
+        2,
+        "R10"
+      ],
+      "expected_result": 10,
+      "expected_w1": 1,
+      "case_kind": "valid"
+    },
+    {
+      "id": "MULS32-BOUNDARY",
+      "sub_id": 327,
+      "operation": "multiply",
+      "width_bytes": 4,
+      "arguments": [
+        2147483647,
+        2,
+        "R10"
+      ],
+      "expected_result": 2147483647,
+      "expected_w1": 0,
+      "case_kind": "manual boundary"
+    },
+    {
+      "id": "DIVS8-VALID",
+      "sub_id": 328,
+      "operation": "divide",
+      "width_bytes": 1,
+      "arguments": [
+        5,
+        2,
+        "R10"
+      ],
+      "expected_result": 2,
+      "expected_w1": 1,
+      "case_kind": "valid"
+    },
+    {
+      "id": "DIVS8-BOUNDARY",
+      "sub_id": 328,
+      "operation": "divide",
+      "width_bytes": 1,
+      "arguments": [
+        -128,
+        -1,
+        "R10"
+      ],
+      "expected_result": 127,
+      "expected_w1": 0,
+      "case_kind": "manual boundary"
+    },
+    {
+      "id": "DIVS8-ZERO-POSITIVE",
+      "sub_id": 328,
+      "operation": "divide",
+      "width_bytes": 1,
+      "arguments": [
+        5,
+        0,
+        "R10"
+      ],
+      "expected_result": 127,
+      "expected_w1": 0,
+      "case_kind": "zero-divisor boundary"
+    },
+    {
+      "id": "DIVS8-ZERO-NEGATIVE",
+      "sub_id": 328,
+      "operation": "divide",
+      "width_bytes": 1,
+      "arguments": [
+        -5,
+        0,
+        "R10"
+      ],
+      "expected_result": -128,
+      "expected_w1": 0,
+      "case_kind": "zero-divisor boundary"
+    },
+    {
+      "id": "DIVS16-VALID",
+      "sub_id": 329,
+      "operation": "divide",
+      "width_bytes": 2,
+      "arguments": [
+        5,
+        2,
+        "R10"
+      ],
+      "expected_result": 2,
+      "expected_w1": 1,
+      "case_kind": "valid"
+    },
+    {
+      "id": "DIVS16-BOUNDARY",
+      "sub_id": 329,
+      "operation": "divide",
+      "width_bytes": 2,
+      "arguments": [
+        -32768,
+        -1,
+        "R10"
+      ],
+      "expected_result": 32767,
+      "expected_w1": 0,
+      "case_kind": "manual boundary"
+    },
+    {
+      "id": "DIVS16-ZERO-POSITIVE",
+      "sub_id": 329,
+      "operation": "divide",
+      "width_bytes": 2,
+      "arguments": [
+        5,
+        0,
+        "R10"
+      ],
+      "expected_result": 32767,
+      "expected_w1": 0,
+      "case_kind": "zero-divisor boundary"
+    },
+    {
+      "id": "DIVS16-ZERO-NEGATIVE",
+      "sub_id": 329,
+      "operation": "divide",
+      "width_bytes": 2,
+      "arguments": [
+        -5,
+        0,
+        "R10"
+      ],
+      "expected_result": -32768,
+      "expected_w1": 0,
+      "case_kind": "zero-divisor boundary"
+    },
+    {
+      "id": "DIVS32-VALID",
+      "sub_id": 330,
+      "operation": "divide",
+      "width_bytes": 4,
+      "arguments": [
+        5,
+        2,
+        "R10"
+      ],
+      "expected_result": 2,
+      "expected_w1": 1,
+      "case_kind": "valid"
+    },
+    {
+      "id": "DIVS32-BOUNDARY",
+      "sub_id": 330,
+      "operation": "divide",
+      "width_bytes": 4,
+      "arguments": [
+        -2147483648,
+        -1,
+        "R10"
+      ],
+      "expected_result": 2147483647,
+      "expected_w1": 0,
+      "case_kind": "manual boundary"
+    },
+    {
+      "id": "DIVS32-ZERO-POSITIVE",
+      "sub_id": 330,
+      "operation": "divide",
+      "width_bytes": 4,
+      "arguments": [
+        5,
+        0,
+        "R10"
+      ],
+      "expected_result": 2147483647,
+      "expected_w1": 0,
+      "case_kind": "zero-divisor boundary"
+    },
+    {
+      "id": "DIVS32-ZERO-NEGATIVE",
+      "sub_id": 330,
+      "operation": "divide",
+      "width_bytes": 4,
+      "arguments": [
+        -5,
+        0,
+        "R10"
+      ],
+      "expected_result": -2147483648,
+      "expected_w1": 0,
+      "case_kind": "zero-divisor boundary"
+    },
+    {
+      "id": "MODS8-VALID",
+      "sub_id": 331,
+      "operation": "modulo",
+      "width_bytes": 1,
+      "arguments": [
+        5,
+        2,
+        "R10"
+      ],
+      "expected_result": 1,
+      "expected_w1": 1,
+      "case_kind": "valid"
+    },
+    {
+      "id": "MODS8-BOUNDARY",
+      "sub_id": 331,
+      "operation": "modulo",
+      "width_bytes": 1,
+      "arguments": [
+        -128,
+        -1,
+        "R10"
+      ],
+      "expected_result": 0,
+      "expected_w1": 1,
+      "case_kind": "manual boundary"
+    },
+    {
+      "id": "MODS8-ZERO-POSITIVE",
+      "sub_id": 331,
+      "operation": "modulo",
+      "width_bytes": 1,
+      "arguments": [
+        5,
+        0,
+        "R10"
+      ],
+      "expected_result": 127,
+      "expected_w1": 0,
+      "case_kind": "zero-divisor boundary"
+    },
+    {
+      "id": "MODS8-ZERO-NEGATIVE",
+      "sub_id": 331,
+      "operation": "modulo",
+      "width_bytes": 1,
+      "arguments": [
+        -5,
+        0,
+        "R10"
+      ],
+      "expected_result": -128,
+      "expected_w1": 0,
+      "case_kind": "zero-divisor boundary"
+    },
+    {
+      "id": "MODS16-VALID",
+      "sub_id": 332,
+      "operation": "modulo",
+      "width_bytes": 2,
+      "arguments": [
+        5,
+        2,
+        "R10"
+      ],
+      "expected_result": 1,
+      "expected_w1": 1,
+      "case_kind": "valid"
+    },
+    {
+      "id": "MODS16-BOUNDARY",
+      "sub_id": 332,
+      "operation": "modulo",
+      "width_bytes": 2,
+      "arguments": [
+        -32768,
+        -1,
+        "R10"
+      ],
+      "expected_result": 0,
+      "expected_w1": 1,
+      "case_kind": "manual boundary"
+    },
+    {
+      "id": "MODS16-ZERO-POSITIVE",
+      "sub_id": 332,
+      "operation": "modulo",
+      "width_bytes": 2,
+      "arguments": [
+        5,
+        0,
+        "R10"
+      ],
+      "expected_result": 32767,
+      "expected_w1": 0,
+      "case_kind": "zero-divisor boundary"
+    },
+    {
+      "id": "MODS16-ZERO-NEGATIVE",
+      "sub_id": 332,
+      "operation": "modulo",
+      "width_bytes": 2,
+      "arguments": [
+        -5,
+        0,
+        "R10"
+      ],
+      "expected_result": -32768,
+      "expected_w1": 0,
+      "case_kind": "zero-divisor boundary"
+    },
+    {
+      "id": "MODS32-VALID",
+      "sub_id": 333,
+      "operation": "modulo",
+      "width_bytes": 4,
+      "arguments": [
+        5,
+        2,
+        "R10"
+      ],
+      "expected_result": 1,
+      "expected_w1": 1,
+      "case_kind": "valid"
+    },
+    {
+      "id": "MODS32-BOUNDARY",
+      "sub_id": 333,
+      "operation": "modulo",
+      "width_bytes": 4,
+      "arguments": [
+        -2147483648,
+        -1,
+        "R10"
+      ],
+      "expected_result": 0,
+      "expected_w1": 1,
+      "case_kind": "manual boundary"
+    },
+    {
+      "id": "MODS32-ZERO-POSITIVE",
+      "sub_id": 333,
+      "operation": "modulo",
+      "width_bytes": 4,
+      "arguments": [
+        5,
+        0,
+        "R10"
+      ],
+      "expected_result": 2147483647,
+      "expected_w1": 0,
+      "case_kind": "zero-divisor boundary"
+    },
+    {
+      "id": "MODS32-ZERO-NEGATIVE",
+      "sub_id": 333,
+      "operation": "modulo",
+      "width_bytes": 4,
+      "arguments": [
+        -5,
+        0,
+        "R10"
+      ],
+      "expected_result": -2147483648,
+      "expected_w1": 0,
+      "case_kind": "zero-divisor boundary"
+    },
+    {
+      "id": "INCS8-VALID",
+      "sub_id": 334,
+      "operation": "increment",
+      "width_bytes": 1,
+      "arguments": [
+        "R10"
+      ],
+      "expected_result": 6,
+      "expected_w1": 1,
+      "case_kind": "valid",
+      "initial_value": 5
+    },
+    {
+      "id": "INCS8-BOUNDARY",
+      "sub_id": 334,
+      "operation": "increment",
+      "width_bytes": 1,
+      "arguments": [
+        "R10"
+      ],
+      "expected_result": 127,
+      "expected_w1": 0,
+      "case_kind": "saturation boundary",
+      "initial_value": 127
+    },
+    {
+      "id": "INCS16-VALID",
+      "sub_id": 335,
+      "operation": "increment",
+      "width_bytes": 2,
+      "arguments": [
+        "R10"
+      ],
+      "expected_result": 6,
+      "expected_w1": 1,
+      "case_kind": "valid",
+      "initial_value": 5
+    },
+    {
+      "id": "INCS16-BOUNDARY",
+      "sub_id": 335,
+      "operation": "increment",
+      "width_bytes": 2,
+      "arguments": [
+        "R10"
+      ],
+      "expected_result": 32767,
+      "expected_w1": 0,
+      "case_kind": "saturation boundary",
+      "initial_value": 32767
+    },
+    {
+      "id": "INCS32-VALID",
+      "sub_id": 336,
+      "operation": "increment",
+      "width_bytes": 4,
+      "arguments": [
+        "R10"
+      ],
+      "expected_result": 6,
+      "expected_w1": 1,
+      "case_kind": "valid",
+      "initial_value": 5
+    },
+    {
+      "id": "INCS32-BOUNDARY",
+      "sub_id": 336,
+      "operation": "increment",
+      "width_bytes": 4,
+      "arguments": [
+        "R10"
+      ],
+      "expected_result": 2147483647,
+      "expected_w1": 0,
+      "case_kind": "saturation boundary",
+      "initial_value": 2147483647
+    },
+    {
+      "id": "DECS8-VALID",
+      "sub_id": 337,
+      "operation": "decrement",
+      "width_bytes": 1,
+      "arguments": [
+        "R10"
+      ],
+      "expected_result": 4,
+      "expected_w1": 1,
+      "case_kind": "valid",
+      "initial_value": 5
+    },
+    {
+      "id": "DECS8-BOUNDARY",
+      "sub_id": 337,
+      "operation": "decrement",
+      "width_bytes": 1,
+      "arguments": [
+        "R10"
+      ],
+      "expected_result": -128,
+      "expected_w1": 0,
+      "case_kind": "saturation boundary",
+      "initial_value": -128
+    },
+    {
+      "id": "DECS16-VALID",
+      "sub_id": 338,
+      "operation": "decrement",
+      "width_bytes": 2,
+      "arguments": [
+        "R10"
+      ],
+      "expected_result": 4,
+      "expected_w1": 1,
+      "case_kind": "valid",
+      "initial_value": 5
+    },
+    {
+      "id": "DECS16-BOUNDARY",
+      "sub_id": 338,
+      "operation": "decrement",
+      "width_bytes": 2,
+      "arguments": [
+        "R10"
+      ],
+      "expected_result": -32768,
+      "expected_w1": 0,
+      "case_kind": "saturation boundary",
+      "initial_value": -32768
+    },
+    {
+      "id": "DECS32-VALID",
+      "sub_id": 339,
+      "operation": "decrement",
+      "width_bytes": 4,
+      "arguments": [
+        "R10"
+      ],
+      "expected_result": 4,
+      "expected_w1": 1,
+      "case_kind": "valid",
+      "initial_value": 5
+    },
+    {
+      "id": "DECS32-BOUNDARY",
+      "sub_id": 339,
+      "operation": "decrement",
+      "width_bytes": 4,
+      "arguments": [
+        "R10"
+      ],
+      "expected_result": -2147483648,
+      "expected_w1": 0,
+      "case_kind": "saturation boundary",
+      "initial_value": -2147483648
+    },
+    {
+      "id": "ABSS8-VALID",
+      "sub_id": 340,
+      "operation": "absolute",
+      "width_bytes": 1,
+      "arguments": [
+        -5,
+        "R10"
+      ],
+      "expected_result": 5,
+      "expected_w1": 1,
+      "case_kind": "valid"
+    },
+    {
+      "id": "ABSS8-MIN-OVERFLOW",
+      "sub_id": 340,
+      "operation": "absolute",
+      "width_bytes": 1,
+      "arguments": [
+        -128,
+        "R10"
+      ],
+      "expected_result": 127,
+      "expected_w1": 0,
+      "case_kind": "minimum-value overflow"
+    },
+    {
+      "id": "ABSS16-VALID",
+      "sub_id": 341,
+      "operation": "absolute",
+      "width_bytes": 2,
+      "arguments": [
+        -5,
+        "R10"
+      ],
+      "expected_result": 5,
+      "expected_w1": 1,
+      "case_kind": "valid"
+    },
+    {
+      "id": "ABSS16-MIN-OVERFLOW",
+      "sub_id": 341,
+      "operation": "absolute",
+      "width_bytes": 2,
+      "arguments": [
+        -32768,
+        "R10"
+      ],
+      "expected_result": 32767,
+      "expected_w1": 0,
+      "case_kind": "minimum-value overflow"
+    },
+    {
+      "id": "ABSS32-VALID",
+      "sub_id": 342,
+      "operation": "absolute",
+      "width_bytes": 4,
+      "arguments": [
+        -5,
+        "R10"
+      ],
+      "expected_result": 5,
+      "expected_w1": 1,
+      "case_kind": "valid"
+    },
+    {
+      "id": "ABSS32-MIN-OVERFLOW",
+      "sub_id": 342,
+      "operation": "absolute",
+      "width_bytes": 4,
+      "arguments": [
+        -2147483648,
+        "R10"
+      ],
+      "expected_result": 2147483647,
+      "expected_w1": 0,
+      "case_kind": "minimum-value overflow"
+    },
+    {
+      "id": "NEGS8-VALID",
+      "sub_id": 343,
+      "operation": "negate",
+      "width_bytes": 1,
+      "arguments": [
+        5,
+        "R10"
+      ],
+      "expected_result": -5,
+      "expected_w1": 1,
+      "case_kind": "valid"
+    },
+    {
+      "id": "NEGS8-MIN-OVERFLOW",
+      "sub_id": 343,
+      "operation": "negate",
+      "width_bytes": 1,
+      "arguments": [
+        -128,
+        "R10"
+      ],
+      "expected_result": 127,
+      "expected_w1": 0,
+      "case_kind": "minimum-value overflow"
+    },
+    {
+      "id": "NEGS16-VALID",
+      "sub_id": 344,
+      "operation": "negate",
+      "width_bytes": 2,
+      "arguments": [
+        5,
+        "R10"
+      ],
+      "expected_result": -5,
+      "expected_w1": 1,
+      "case_kind": "valid"
+    },
+    {
+      "id": "NEGS16-MIN-OVERFLOW",
+      "sub_id": 344,
+      "operation": "negate",
+      "width_bytes": 2,
+      "arguments": [
+        -32768,
+        "R10"
+      ],
+      "expected_result": 32767,
+      "expected_w1": 0,
+      "case_kind": "minimum-value overflow"
+    },
+    {
+      "id": "NEGS32-VALID",
+      "sub_id": 345,
+      "operation": "negate",
+      "width_bytes": 4,
+      "arguments": [
+        5,
+        "R10"
+      ],
+      "expected_result": -5,
+      "expected_w1": 1,
+      "case_kind": "valid"
+    },
+    {
+      "id": "NEGS32-MIN-OVERFLOW",
+      "sub_id": 345,
+      "operation": "negate",
+      "width_bytes": 4,
+      "arguments": [
+        -2147483648,
+        "R10"
+      ],
+      "expected_result": 2147483647,
+      "expected_w1": 0,
+      "case_kind": "minimum-value overflow"
+    }
+  ]
+}

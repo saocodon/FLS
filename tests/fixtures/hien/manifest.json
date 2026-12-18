@@ -1,0 +1,29 @@
+{
+  "fixture": "HIEN.txt",
+  "sha256": "377A4A1C087B13471EE0B638ECAA1008CE01494D478A1E6AD3B54756BA1DE8BA",
+  "bytes": 265425,
+  "lines": 7465,
+  "profile": "0i-F PMC(MEM-B)",
+  "sections": ["0", "1", "2-C2", "3", "4", "5"],
+  "networks": 696,
+  "first_network": "N00001",
+  "last_network": "N00696",
+  "symbol_entries": 2199,
+  "symbol_comments": 559,
+  "net_comments": 44,
+  "sub_lines": 121,
+  "sub_ids": [1, 2, 5, 6, 8, 14, 15, 16, 23, 24, 25, 27, 31, 32, 36, 37, 40, 41, 51, 58, 64, 65, 71, 72],
+  "direct_tmr_lines": 51,
+  "direct_dec_lines": 55,
+  "representative_forms": {
+    "TMR": ["TMR 7", "no continuation row"],
+    "DEC": ["DEC R0", "511"],
+    "SUB 8 MOVE": ["1111", "1111", "C2", "D420"],
+    "SUB 27 CODB": ["1", "21", "R9", "G12"],
+    "SUB 41 DISPB": ["100"],
+    "SUB 51 WINDR": ["R700"],
+    "SUB 65 CALL": ["P1", "P2", "P3"],
+    "SUB 71 SP": ["P1", "P2", "P3"]
+  },
+  "trailing_control_z": true
+}

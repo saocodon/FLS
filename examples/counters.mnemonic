@@ -1,0 +1,12 @@
+; Fixed counter: X0.0 reset, X0.1 direction, X0.2 enable, X0.3 count pulse.
+N00001: SUB 1
+RD X0.0
+RD.STK X0.1
+RD.STK X0.2
+RD.STK X0.3
+SUB 56
+1
+2
+WRT Y0.0
+N00002: SUB 2
+N00003: SUB 64

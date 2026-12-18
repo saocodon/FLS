@@ -1,0 +1,293 @@
+{
+  "fixture_id": "CH4-DECODE-CONVERT-14-25-27-31",
+  "manual": "FANUC B-64513EN/01",
+  "sections": [
+    "4.9.2",
+    "4.9.3",
+    "4.9.5",
+    "4.9.6"
+  ],
+  "pages": [
+    427,
+    433,
+    435,
+    429
+  ],
+  "cases": [
+    {
+      "id": "DCNV-decimal-to-BCD",
+      "sub_id": 14,
+      "case_kind": "valid",
+      "source": "SUB 1\nRD X0.0\nRD.STK X0.1\nRD.STK X0.2\nRD.STK X0.3\nSUB 14\nR0\nR10\nWRT Y0.0\nPOP\nPOP\nPOP\nSUB 2\nSUB 64",
+      "seed": [
+        [
+          "R",
+          0,
+          42,
+          1
+        ]
+      ],
+      "inputs": [
+        "X0.3"
+      ],
+      "expected": [
+        [
+          "R",
+          10,
+          1,
+          "42"
+        ]
+      ]
+    },
+    {
+      "id": "DECB-signed-extended",
+      "sub_id": 25,
+      "case_kind": "boundary",
+      "source": "SUB 1\nRD X0.0\nSUB 25\n0022\nR0\n62\nR10\nSUB 2\nSUB 64",
+      "seed": [
+        [
+          "R",
+          0,
+          77,
+          2
+        ]
+      ],
+      "inputs": [
+        "X0.0"
+      ],
+      "expected": [
+        [
+          "R",
+          10,
+          2,
+          "0080"
+        ]
+      ]
+    },
+    {
+      "id": "CODB-variable-length",
+      "sub_id": 27,
+      "case_kind": "valid",
+      "source": "SUB 1\nRD X0.0\nRD.STK X0.1\nSUB 27\n1\n2\nR0\nR10\n-201\n7\nWRT Y0.0\nPOP\nSUB 2\nSUB 64",
+      "seed": [
+        [
+          "R",
+          0,
+          0,
+          1
+        ]
+      ],
+      "inputs": [
+        "X0.1"
+      ],
+      "expected": [
+        [
+          "R",
+          10,
+          1,
+          "37"
+        ]
+      ]
+    },
+    {
+      "id": "DCNVB-signed-binary-to-BCD",
+      "sub_id": 31,
+      "case_kind": "valid",
+      "source": "SUB 1\nRD X0.0\nRD.STK X0.1\nRD.STK X0.2\nRD.STK X0.3\nSUB 31\n1\nR0\nR10\nWRT Y0.0\nPOP\nPOP\nPOP\nSUB 2\nSUB 64",
+      "seed": [
+        [
+          "R",
+          0,
+          42,
+          1,
+          true
+        ]
+      ],
+      "inputs": [
+        "X0.3"
+      ],
+      "expected": [
+        [
+          "R",
+          10,
+          1,
+          "42"
+        ]
+      ]
+    },
+    {
+      "id": "DCNV-maximum-byte-value",
+      "sub_id": 14,
+      "case_kind": "boundary",
+      "source": "SUB 1\nRD X0.0\nRD.STK X0.1\nRD.STK X0.2\nRD.STK X0.3\nSUB 14\nR0\nR10\nWRT Y0.0\nPOP\nPOP\nPOP\nSUB 2\nSUB 64",
+      "seed": [
+        [
+          "R",
+          0,
+          99,
+          1
+        ]
+      ],
+      "inputs": [
+        "X0.3"
+      ],
+      "expected": [
+        [
+          "R",
+          10,
+          1,
+          "99"
+        ],
+        [
+          "Y",
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "id": "DCNV-invalid-BCD-source",
+      "sub_id": 14,
+      "case_kind": "error",
+      "source": "SUB 1\nRD X0.0\nRD.STK X0.1\nRD.STK X0.2\nRD.STK X0.3\nSUB 14\nR0\nR10\nWRT Y0.0\nPOP\nPOP\nPOP\nSUB 2\nSUB 64",
+      "seed": [
+        [
+          "R",
+          0,
+          250,
+          1
+        ],
+        [
+          "R",
+          10,
+          42,
+          1
+        ]
+      ],
+      "inputs": [
+        "X0.3"
+      ],
+      "expected": [
+        [
+          "R",
+          10,
+          1,
+          "2A"
+        ],
+        [
+          "Y",
+          0,
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "id": "CODB-index-equals-count",
+      "sub_id": 27,
+      "case_kind": "error",
+      "source": "SUB 1\nRD X0.0\nRD.STK X0.1\nSUB 27\n1\n2\nR0\nR10\n-201\n7\nWRT Y0.0\nPOP\nSUB 2\nSUB 64",
+      "seed": [
+        [
+          "R",
+          0,
+          2,
+          1
+        ],
+        [
+          "R",
+          10,
+          165,
+          1
+        ]
+      ],
+      "inputs": [
+        "X0.1"
+      ],
+      "expected": [
+        [
+          "R",
+          10,
+          1,
+          "A5"
+        ],
+        [
+          "Y",
+          0,
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "id": "DCNVB-maximum-byte-magnitude",
+      "sub_id": 31,
+      "case_kind": "boundary",
+      "source": "SUB 1\nRD X0.0\nRD.STK X0.1\nRD.STK X0.2\nRD.STK X0.3\nSUB 31\n1\nR0\nR10\nWRT Y0.0\nPOP\nPOP\nPOP\nSUB 2\nSUB 64",
+      "seed": [
+        [
+          "R",
+          0,
+          99,
+          1
+        ]
+      ],
+      "inputs": [
+        "X0.3"
+      ],
+      "expected": [
+        [
+          "R",
+          10,
+          1,
+          "99"
+        ],
+        [
+          "Y",
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "id": "DCNVB-invalid-BCD-source-preserves-destination",
+      "sub_id": 31,
+      "case_kind": "error",
+      "source": "SUB 1\nRD X0.0\nRD.STK X0.1\nRD.STK X0.2\nRD.STK X0.3\nSUB 31\n1\nR0\nR10\nWRT Y0.0\nPOP\nPOP\nPOP\nSUB 2\nSUB 64",
+      "seed": [
+        [
+          "R",
+          0,
+          250,
+          1
+        ],
+        [
+          "R",
+          10,
+          85,
+          1
+        ]
+      ],
+      "inputs": [
+        "X0.1",
+        "X0.3"
+      ],
+      "expected": [
+        [
+          "R",
+          10,
+          1,
+          "55"
+        ],
+        [
+          "Y",
+          0,
+          0,
+          1
+        ]
+      ]
+    }
+  ]
+}

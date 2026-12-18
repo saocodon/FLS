@@ -1,0 +1,51 @@
+{
+  "fixture_id": "CH4-BIT-SEARCH-COUNT-SET-RESET-293-312",
+  "manual": "FANUC B-64513EN/01",
+  "sections": ["4.8.21", "4.8.22", "4.8.23", "4.8.24", "4.8.25", "4.8.26", "4.8.27", "4.8.28", "4.8.29", "4.8.30"],
+  "pages": [397, 399, 402, 404, 407, 409, 412, 414, 416, 418],
+  "cases": [
+    {"id":"BSETB-bit0","sub_id":293,"case_kind":"valid","op":"set","width_bytes":1,"arguments":["R10",0],"seed_hex":"00","expected_hex":"01","expected_w1":1},
+    {"id":"BSETB-bit7","sub_id":293,"case_kind":"boundary","op":"set","width_bytes":1,"arguments":["R10",7],"seed_hex":"00","expected_hex":"80","expected_w1":1},
+    {"id":"BSETB-invalid","sub_id":293,"case_kind":"error","op":"set","width_bytes":1,"arguments":["R10",8],"seed_hex":"55","expected_hex":"55","expected_w1":0},
+    {"id":"BSETW-bit15","sub_id":294,"case_kind":"boundary","op":"set","width_bytes":2,"arguments":["R10",15],"seed_hex":"0000","expected_hex":"8000","expected_w1":1},
+    {"id":"BSETW-invalid","sub_id":294,"case_kind":"error","op":"set","width_bytes":2,"arguments":["R10",16],"seed_hex":"1234","expected_hex":"3412","expected_w1":0},
+    {"id":"BSETD-bit31","sub_id":295,"case_kind":"boundary","op":"set","width_bytes":4,"arguments":["R10",31],"seed_hex":"00000000","expected_hex":"80000000","expected_w1":1},
+    {"id":"BSETD-invalid","sub_id":295,"case_kind":"error","op":"set","width_bytes":4,"arguments":["R10",32],"seed_hex":"12345678","expected_hex":"78563412","expected_w1":0},
+    {"id":"BSETN-bit23","sub_id":296,"case_kind":"boundary","op":"set","length_bytes":3,"arguments":[3,"R10",23],"seed_hex":"000000","expected_hex":"800000","expected_w1":1},
+    {"id":"BSETN-invalid","sub_id":296,"case_kind":"error","op":"set","length_bytes":3,"arguments":[3,"R10",24],"seed_hex":"123456","expected_hex":"563412","expected_w1":0},
+
+    {"id":"BRSTB-bit0","sub_id":297,"case_kind":"valid","op":"reset","width_bytes":1,"arguments":["R10",0],"seed_hex":"ff","expected_hex":"fe","expected_w1":1},
+    {"id":"BRSTB-bit7","sub_id":297,"case_kind":"boundary","op":"reset","width_bytes":1,"arguments":["R10",7],"seed_hex":"ff","expected_hex":"7f","expected_w1":1},
+    {"id":"BRSTB-invalid","sub_id":297,"case_kind":"error","op":"reset","width_bytes":1,"arguments":["R10",-1],"seed_hex":"ff","expected_hex":"ff","expected_w1":0},
+    {"id":"BRSTW-bit15","sub_id":298,"case_kind":"boundary","op":"reset","width_bytes":2,"arguments":["R10",15],"seed_hex":"ffff","expected_hex":"7fff","expected_w1":1},
+    {"id":"BRSTW-invalid","sub_id":298,"case_kind":"error","op":"reset","width_bytes":2,"arguments":["R10",16],"seed_hex":"ffff","expected_hex":"ffff","expected_w1":0},
+    {"id":"BRSTD-bit31","sub_id":299,"case_kind":"boundary","op":"reset","width_bytes":4,"arguments":["R10",31],"seed_hex":"ffffffff","expected_hex":"7fffffff","expected_w1":1},
+    {"id":"BRSTD-invalid","sub_id":299,"case_kind":"error","op":"reset","width_bytes":4,"arguments":["R10",32],"seed_hex":"ffffffff","expected_hex":"ffffffff","expected_w1":0},
+    {"id":"BRSTN-bit16","sub_id":300,"case_kind":"boundary","op":"reset","length_bytes":3,"arguments":[3,"R10",16],"seed_hex":"ffffff","expected_hex":"feffff","expected_w1":1},
+    {"id":"BRSTN-invalid","sub_id":300,"case_kind":"error","op":"reset","length_bytes":3,"arguments":[3,"R10",24],"seed_hex":"123456","expected_hex":"563412","expected_w1":0},
+
+    {"id":"BTSTB-one","sub_id":301,"case_kind":"valid","op":"test","width_bytes":1,"arguments":["R10",7],"seed_hex":"80","expected_hex":"80","expected_w1":1},
+    {"id":"BTSTB-zero","sub_id":301,"case_kind":"boundary","op":"test","width_bytes":1,"arguments":["R10",0],"seed_hex":"80","expected_hex":"80","expected_w1":0},
+    {"id":"BTSTB-invalid","sub_id":301,"case_kind":"error","op":"test","width_bytes":1,"arguments":["R10",8],"seed_hex":"ff","expected_hex":"ff","expected_w1":0},
+    {"id":"BTSTW-one","sub_id":302,"case_kind":"boundary","op":"test","width_bytes":2,"arguments":["R10",15],"seed_hex":"0080","expected_hex":"8000","expected_w1":1},
+    {"id":"BTSTW-invalid","sub_id":302,"case_kind":"error","op":"test","width_bytes":2,"arguments":["R10",16],"seed_hex":"ffff","expected_hex":"ffff","expected_w1":0},
+    {"id":"BTSTD-one","sub_id":303,"case_kind":"boundary","op":"test","width_bytes":4,"arguments":["R10",31],"seed_hex":"00000080","expected_hex":"80000000","expected_w1":1},
+    {"id":"BTSTD-invalid","sub_id":303,"case_kind":"error","op":"test","width_bytes":4,"arguments":["R10",32],"seed_hex":"ffffffff","expected_hex":"ffffffff","expected_w1":0},
+    {"id":"BTSTN-one","sub_id":304,"case_kind":"boundary","op":"test","length_bytes":3,"arguments":[3,"R10",23],"seed_hex":"000080","expected_hex":"800000","expected_w1":1},
+    {"id":"BTSTN-invalid","sub_id":304,"case_kind":"error","op":"test","length_bytes":3,"arguments":[3,"R10",24],"seed_hex":"ffffff","expected_hex":"ffffff","expected_w1":0},
+
+    {"id":"BPOSB-first-low-bit","sub_id":305,"case_kind":"valid","op":"search","width_bytes":1,"arguments":["R0","R10"],"seed_hex":"90","expected_value":4,"expected_w1":1},
+    {"id":"BPOSB-none","sub_id":305,"case_kind":"boundary","op":"search","width_bytes":1,"arguments":["R0","R10"],"seed_hex":"00","expected_value":-1,"expected_w1":0},
+    {"id":"BPOSW-high-bit","sub_id":306,"case_kind":"boundary","op":"search","width_bytes":2,"arguments":["R0","R10"],"seed_hex":"0080","expected_value":15,"expected_w1":1},
+    {"id":"BPOSD-high-bit","sub_id":307,"case_kind":"boundary","op":"search","width_bytes":4,"arguments":["R0","R10"],"seed_hex":"00000080","expected_value":31,"expected_w1":1},
+    {"id":"BPOSN-first-across-bytes","sub_id":308,"case_kind":"boundary","op":"search","length_bytes":3,"arguments":[3,"R0","R10"],"seed_hex":"000001","expected_value":16,"expected_w1":1},
+    {"id":"BPOSN-none","sub_id":308,"case_kind":"boundary","op":"search","length_bytes":3,"arguments":[3,"R0","R10"],"seed_hex":"000000","expected_value":-1,"expected_w1":0},
+
+    {"id":"BCNTB-count-five","sub_id":309,"case_kind":"valid","op":"count","width_bytes":1,"arguments":["R0","R10"],"seed_hex":"b5","expected_value":5,"expected_w1":1},
+    {"id":"BCNTB-zero","sub_id":309,"case_kind":"boundary","op":"count","width_bytes":1,"arguments":["R0","R10"],"seed_hex":"00","expected_value":0,"expected_w1":1},
+    {"id":"BCNTW-count-nine","sub_id":310,"case_kind":"boundary","op":"count","width_bytes":2,"arguments":["R0","R10"],"seed_hex":"a5f0","expected_value":8,"expected_w1":1},
+    {"id":"BCNTD-count-one","sub_id":311,"case_kind":"boundary","op":"count","width_bytes":4,"arguments":["R0","R10"],"seed_hex":"00000080","expected_value":1,"expected_w1":1},
+    {"id":"BCNTN-count-seven","sub_id":312,"case_kind":"boundary","op":"count","length_bytes":3,"arguments":[3,"R0","R10"],"seed_hex":"b50001","expected_value":6,"expected_w1":1},
+    {"id":"BCNTN-zero","sub_id":312,"case_kind":"boundary","op":"count","length_bytes":3,"arguments":[3,"R0","R10"],"seed_hex":"000000","expected_value":0,"expected_w1":1}
+  ]
+}

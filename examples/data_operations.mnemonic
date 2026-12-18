@@ -1,0 +1,66 @@
+; Copy one byte from R0 to R10 when X0.0 is active; display completion at Y0.0.
+SUB 1
+RD X0.0
+SUB 43
+R0
+R10
+WRT Y0.0
+
+; Table: copy table item 1 (three bytes at D100) to D200; valid range sets Y1.1.
+RD X0.1
+SUB 233
+3
+D100
+1
+D200
+WRT Y1.1
+
+; Signed comparison: -1 is less than 1, so EQB result Y1.2 is OFF.
+RD X0.2
+SUB 200
+-1
+1
+WRT Y1.2
+
+; Bit operation: invert one byte at R10 into R11; valid operation sets Y1.3.
+RD X0.3
+SUB 62
+1
+R10
+R11
+WRT Y1.3
+
+; Conversion: convert signed binary value at R0 to packed BCD at R20.
+RD X0.4
+SUB 313
+R0
+R20
+WRT Y1.4
+
+; Arithmetic: add signed constants 1 and 2 into R30.
+RD X0.5
+SUB 319
+1
+2
+R30
+WRT Y1.5
+
+; Rotation: with five input pins, rotate the shortest reverse distance into R52.
+RD X0.6
+RD.STK X0.7
+RD.STK X1.0
+RD.STK X1.1
+RD.STK X1.2
+SUB 26
+1
+R40
+R44
+R48
+R52
+WRT Y1.6
+POP
+POP
+POP
+POP
+SUB 2
+SUB 64

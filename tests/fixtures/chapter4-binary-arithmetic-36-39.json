@@ -1,0 +1,100 @@
+{
+  "fixture_id": "CH4-BINARY-ARITHMETIC-36-39",
+  "manual": "FANUC B-64513EN/01",
+  "sections": [
+    "4.10.1",
+    "4.10.2",
+    "4.10.3",
+    "4.10.4"
+  ],
+  "pages": [
+    441,
+    443,
+    445,
+    447
+  ],
+  "cases": [
+    {
+      "id": "ADDB-overflow-byte",
+      "sub_id": 36,
+      "case_kind": "error",
+      "op": "add",
+      "args": [
+        1,
+        "R0",
+        1,
+        "R10"
+      ],
+      "left": 127,
+      "initial_output": 77,
+      "expected_output": 128,
+      "expected_w1": 1
+    },
+    {
+      "id": "SUBB-underflow-byte",
+      "sub_id": 37,
+      "case_kind": "error",
+      "op": "subtract",
+      "args": [
+        1,
+        "R0",
+        1,
+        "R10"
+      ],
+      "left": 128,
+      "initial_output": 77,
+      "expected_output": 127,
+      "expected_w1": 1
+    },
+    {
+      "id": "MULB-overflow-byte",
+      "sub_id": 38,
+      "case_kind": "error",
+      "op": "multiply",
+      "args": [
+        1,
+        "R0",
+        20,
+        "R10"
+      ],
+      "left": 20,
+      "initial_output": 77,
+      "expected_output": 144,
+      "expected_w1": 1
+    },
+    {
+      "id": "DIVB-quotient-remainder",
+      "sub_id": 39,
+      "case_kind": "valid",
+      "op": "divide",
+      "args": [
+        1,
+        "R0",
+        4,
+        "R10"
+      ],
+      "left": 23,
+      "initial_output": 77,
+      "expected_output": 5,
+      "expected_remainder": 3,
+      "expected_w1": 0
+    },
+    {
+      "id": "DIVB-zero-divisor",
+      "sub_id": 39,
+      "case_kind": "error",
+      "op": "divide",
+      "args": [
+        1,
+        "R0",
+        0,
+        "R10"
+      ],
+      "left": 23,
+      "initial_output": 77,
+      "expected_output": 77,
+      "expected_remainder": 0,
+      "expected_w1": 1
+    }
+  ]
+}

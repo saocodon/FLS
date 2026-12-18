@@ -1,0 +1,789 @@
+{
+  "fixture_id": "CH4-BIT-SHIFT-ROTATE-277-292",
+  "manual": "FANUC PMC Programming Manual B-64513EN/01",
+  "manual_sections": {
+    "4.8.13": [
+      373,
+      374
+    ],
+    "4.8.14": [
+      376,
+      377
+    ],
+    "4.8.15": [
+      379,
+      380
+    ],
+    "4.8.16": [
+      382,
+      383
+    ],
+    "4.8.17": [
+      385,
+      386
+    ],
+    "4.8.18": [
+      388,
+      389
+    ],
+    "4.8.19": [
+      391,
+      392
+    ],
+    "4.8.20": [
+      394,
+      395
+    ]
+  },
+  "derivation": "Fixed-width and arbitrary-length shifts insert zeroes and report the last shifted-out bit to W1. Rotations preserve bit count and report the manual-specified bit of the final value. Zero/negative counts leave source unchanged and set W1=0. Arbitrary-length shifts above the data-size bit count yield zero/W1=0; arbitrary-length rotations reduce the count modulo the data-size bit count.",
+  "cases": [
+    {
+      "id": "SHLB-ONE-BIT",
+      "sub_id": 277,
+      "operation": "shift-left",
+      "width_bytes": 1,
+      "source_data": -127,
+      "count": 1,
+      "expected_result": 2,
+      "expected_w1": 1,
+      "case_kind": "valid"
+    },
+    {
+      "id": "SHLB-ZERO-COUNT",
+      "sub_id": 277,
+      "operation": "shift-left",
+      "width_bytes": 1,
+      "source_data": -127,
+      "count": 0,
+      "expected_result": 129,
+      "expected_w1": 0,
+      "case_kind": "boundary"
+    },
+    {
+      "id": "SHLB-NEGATIVE-COUNT",
+      "sub_id": 277,
+      "operation": "shift-left",
+      "width_bytes": 1,
+      "source_data": -127,
+      "count": -1,
+      "expected_result": 129,
+      "expected_w1": 0,
+      "case_kind": "boundary"
+    },
+    {
+      "id": "SHLB-FULL-WIDTH",
+      "sub_id": 277,
+      "operation": "shift-left",
+      "width_bytes": 1,
+      "source_data": -127,
+      "count": 8,
+      "expected_result": 0,
+      "expected_w1": 1,
+      "case_kind": "boundary"
+    },
+    {
+      "id": "SHLW-ONE-BIT",
+      "sub_id": 278,
+      "operation": "shift-left",
+      "width_bytes": 2,
+      "source_data": -32767,
+      "count": 1,
+      "expected_result": 2,
+      "expected_w1": 1,
+      "case_kind": "valid"
+    },
+    {
+      "id": "SHLW-ZERO-COUNT",
+      "sub_id": 278,
+      "operation": "shift-left",
+      "width_bytes": 2,
+      "source_data": -32767,
+      "count": 0,
+      "expected_result": 32769,
+      "expected_w1": 0,
+      "case_kind": "boundary"
+    },
+    {
+      "id": "SHLW-NEGATIVE-COUNT",
+      "sub_id": 278,
+      "operation": "shift-left",
+      "width_bytes": 2,
+      "source_data": -32767,
+      "count": -1,
+      "expected_result": 32769,
+      "expected_w1": 0,
+      "case_kind": "boundary"
+    },
+    {
+      "id": "SHLW-FULL-WIDTH",
+      "sub_id": 278,
+      "operation": "shift-left",
+      "width_bytes": 2,
+      "source_data": -32767,
+      "count": 16,
+      "expected_result": 0,
+      "expected_w1": 1,
+      "case_kind": "boundary"
+    },
+    {
+      "id": "SHLD-ONE-BIT",
+      "sub_id": 279,
+      "operation": "shift-left",
+      "width_bytes": 4,
+      "source_data": -2147483647,
+      "count": 1,
+      "expected_result": 2,
+      "expected_w1": 1,
+      "case_kind": "valid"
+    },
+    {
+      "id": "SHLD-ZERO-COUNT",
+      "sub_id": 279,
+      "operation": "shift-left",
+      "width_bytes": 4,
+      "source_data": -2147483647,
+      "count": 0,
+      "expected_result": 2147483649,
+      "expected_w1": 0,
+      "case_kind": "boundary"
+    },
+    {
+      "id": "SHLD-NEGATIVE-COUNT",
+      "sub_id": 279,
+      "operation": "shift-left",
+      "width_bytes": 4,
+      "source_data": -2147483647,
+      "count": -1,
+      "expected_result": 2147483649,
+      "expected_w1": 0,
+      "case_kind": "boundary"
+    },
+    {
+      "id": "SHLD-FULL-WIDTH",
+      "sub_id": 279,
+      "operation": "shift-left",
+      "width_bytes": 4,
+      "source_data": -2147483647,
+      "count": 32,
+      "expected_result": 0,
+      "expected_w1": 1,
+      "case_kind": "boundary"
+    },
+    {
+      "id": "SHRB-ONE-BIT",
+      "sub_id": 281,
+      "operation": "shift-right",
+      "width_bytes": 1,
+      "source_data": -127,
+      "count": 1,
+      "expected_result": 64,
+      "expected_w1": 1,
+      "case_kind": "valid"
+    },
+    {
+      "id": "SHRB-ZERO-COUNT",
+      "sub_id": 281,
+      "operation": "shift-right",
+      "width_bytes": 1,
+      "source_data": -127,
+      "count": 0,
+      "expected_result": 129,
+      "expected_w1": 0,
+      "case_kind": "boundary"
+    },
+    {
+      "id": "SHRB-NEGATIVE-COUNT",
+      "sub_id": 281,
+      "operation": "shift-right",
+      "width_bytes": 1,
+      "source_data": -127,
+      "count": -1,
+      "expected_result": 129,
+      "expected_w1": 0,
+      "case_kind": "boundary"
+    },
+    {
+      "id": "SHRB-FULL-WIDTH",
+      "sub_id": 281,
+      "operation": "shift-right",
+      "width_bytes": 1,
+      "source_data": -127,
+      "count": 8,
+      "expected_result": 0,
+      "expected_w1": 1,
+      "case_kind": "boundary"
+    },
+    {
+      "id": "SHRW-ONE-BIT",
+      "sub_id": 282,
+      "operation": "shift-right",
+      "width_bytes": 2,
+      "source_data": -32767,
+      "count": 1,
+      "expected_result": 16384,
+      "expected_w1": 1,
+      "case_kind": "valid"
+    },
+    {
+      "id": "SHRW-ZERO-COUNT",
+      "sub_id": 282,
+      "operation": "shift-right",
+      "width_bytes": 2,
+      "source_data": -32767,
+      "count": 0,
+      "expected_result": 32769,
+      "expected_w1": 0,
+      "case_kind": "boundary"
+    },
+    {
+      "id": "SHRW-NEGATIVE-COUNT",
+      "sub_id": 282,
+      "operation": "shift-right",
+      "width_bytes": 2,
+      "source_data": -32767,
+      "count": -1,
+      "expected_result": 32769,
+      "expected_w1": 0,
+      "case_kind": "boundary"
+    },
+    {
+      "id": "SHRW-FULL-WIDTH",
+      "sub_id": 282,
+      "operation": "shift-right",
+      "width_bytes": 2,
+      "source_data": -32767,
+      "count": 16,
+      "expected_result": 0,
+      "expected_w1": 1,
+      "case_kind": "boundary"
+    },
+    {
+      "id": "SHRD-ONE-BIT",
+      "sub_id": 283,
+      "operation": "shift-right",
+      "width_bytes": 4,
+      "source_data": -2147483647,
+      "count": 1,
+      "expected_result": 1073741824,
+      "expected_w1": 1,
+      "case_kind": "valid"
+    },
+    {
+      "id": "SHRD-ZERO-COUNT",
+      "sub_id": 283,
+      "operation": "shift-right",
+      "width_bytes": 4,
+      "source_data": -2147483647,
+      "count": 0,
+      "expected_result": 2147483649,
+      "expected_w1": 0,
+      "case_kind": "boundary"
+    },
+    {
+      "id": "SHRD-NEGATIVE-COUNT",
+      "sub_id": 283,
+      "operation": "shift-right",
+      "width_bytes": 4,
+      "source_data": -2147483647,
+      "count": -1,
+      "expected_result": 2147483649,
+      "expected_w1": 0,
+      "case_kind": "boundary"
+    },
+    {
+      "id": "SHRD-FULL-WIDTH",
+      "sub_id": 283,
+      "operation": "shift-right",
+      "width_bytes": 4,
+      "source_data": -2147483647,
+      "count": 32,
+      "expected_result": 0,
+      "expected_w1": 1,
+      "case_kind": "boundary"
+    },
+    {
+      "id": "ROLB-ONE-BIT",
+      "sub_id": 285,
+      "operation": "rotate-left",
+      "width_bytes": 1,
+      "source_data": -127,
+      "count": 1,
+      "expected_result": 3,
+      "expected_w1": 1,
+      "case_kind": "valid"
+    },
+    {
+      "id": "ROLB-ZERO-COUNT",
+      "sub_id": 285,
+      "operation": "rotate-left",
+      "width_bytes": 1,
+      "source_data": -127,
+      "count": 0,
+      "expected_result": 129,
+      "expected_w1": 0,
+      "case_kind": "boundary"
+    },
+    {
+      "id": "ROLB-NEGATIVE-COUNT",
+      "sub_id": 285,
+      "operation": "rotate-left",
+      "width_bytes": 1,
+      "source_data": -127,
+      "count": -1,
+      "expected_result": 129,
+      "expected_w1": 0,
+      "case_kind": "boundary"
+    },
+    {
+      "id": "ROLB-FULL-WIDTH",
+      "sub_id": 285,
+      "operation": "rotate-left",
+      "width_bytes": 1,
+      "source_data": -127,
+      "count": 8,
+      "expected_result": 129,
+      "expected_w1": 1,
+      "case_kind": "boundary"
+    },
+    {
+      "id": "ROLW-ONE-BIT",
+      "sub_id": 286,
+      "operation": "rotate-left",
+      "width_bytes": 2,
+      "source_data": -32767,
+      "count": 1,
+      "expected_result": 3,
+      "expected_w1": 1,
+      "case_kind": "valid"
+    },
+    {
+      "id": "ROLW-ZERO-COUNT",
+      "sub_id": 286,
+      "operation": "rotate-left",
+      "width_bytes": 2,
+      "source_data": -32767,
+      "count": 0,
+      "expected_result": 32769,
+      "expected_w1": 0,
+      "case_kind": "boundary"
+    },
+    {
+      "id": "ROLW-NEGATIVE-COUNT",
+      "sub_id": 286,
+      "operation": "rotate-left",
+      "width_bytes": 2,
+      "source_data": -32767,
+      "count": -1,
+      "expected_result": 32769,
+      "expected_w1": 0,
+      "case_kind": "boundary"
+    },
+    {
+      "id": "ROLW-FULL-WIDTH",
+      "sub_id": 286,
+      "operation": "rotate-left",
+      "width_bytes": 2,
+      "source_data": -32767,
+      "count": 16,
+      "expected_result": 32769,
+      "expected_w1": 1,
+      "case_kind": "boundary"
+    },
+    {
+      "id": "ROLD-ONE-BIT",
+      "sub_id": 287,
+      "operation": "rotate-left",
+      "width_bytes": 4,
+      "source_data": -2147483647,
+      "count": 1,
+      "expected_result": 3,
+      "expected_w1": 1,
+      "case_kind": "valid"
+    },
+    {
+      "id": "ROLD-ZERO-COUNT",
+      "sub_id": 287,
+      "operation": "rotate-left",
+      "width_bytes": 4,
+      "source_data": -2147483647,
+      "count": 0,
+      "expected_result": 2147483649,
+      "expected_w1": 0,
+      "case_kind": "boundary"
+    },
+    {
+      "id": "ROLD-NEGATIVE-COUNT",
+      "sub_id": 287,
+      "operation": "rotate-left",
+      "width_bytes": 4,
+      "source_data": -2147483647,
+      "count": -1,
+      "expected_result": 2147483649,
+      "expected_w1": 0,
+      "case_kind": "boundary"
+    },
+    {
+      "id": "ROLD-FULL-WIDTH",
+      "sub_id": 287,
+      "operation": "rotate-left",
+      "width_bytes": 4,
+      "source_data": -2147483647,
+      "count": 32,
+      "expected_result": 2147483649,
+      "expected_w1": 1,
+      "case_kind": "boundary"
+    },
+    {
+      "id": "RORB-ONE-BIT",
+      "sub_id": 289,
+      "operation": "rotate-right",
+      "width_bytes": 1,
+      "source_data": -127,
+      "count": 1,
+      "expected_result": 192,
+      "expected_w1": 1,
+      "case_kind": "valid"
+    },
+    {
+      "id": "RORB-ZERO-COUNT",
+      "sub_id": 289,
+      "operation": "rotate-right",
+      "width_bytes": 1,
+      "source_data": -127,
+      "count": 0,
+      "expected_result": 129,
+      "expected_w1": 0,
+      "case_kind": "boundary"
+    },
+    {
+      "id": "RORB-NEGATIVE-COUNT",
+      "sub_id": 289,
+      "operation": "rotate-right",
+      "width_bytes": 1,
+      "source_data": -127,
+      "count": -1,
+      "expected_result": 129,
+      "expected_w1": 0,
+      "case_kind": "boundary"
+    },
+    {
+      "id": "RORB-FULL-WIDTH",
+      "sub_id": 289,
+      "operation": "rotate-right",
+      "width_bytes": 1,
+      "source_data": -127,
+      "count": 8,
+      "expected_result": 129,
+      "expected_w1": 1,
+      "case_kind": "boundary"
+    },
+    {
+      "id": "RORW-ONE-BIT",
+      "sub_id": 290,
+      "operation": "rotate-right",
+      "width_bytes": 2,
+      "source_data": -32767,
+      "count": 1,
+      "expected_result": 49152,
+      "expected_w1": 1,
+      "case_kind": "valid"
+    },
+    {
+      "id": "RORW-ZERO-COUNT",
+      "sub_id": 290,
+      "operation": "rotate-right",
+      "width_bytes": 2,
+      "source_data": -32767,
+      "count": 0,
+      "expected_result": 32769,
+      "expected_w1": 0,
+      "case_kind": "boundary"
+    },
+    {
+      "id": "RORW-NEGATIVE-COUNT",
+      "sub_id": 290,
+      "operation": "rotate-right",
+      "width_bytes": 2,
+      "source_data": -32767,
+      "count": -1,
+      "expected_result": 32769,
+      "expected_w1": 0,
+      "case_kind": "boundary"
+    },
+    {
+      "id": "RORW-FULL-WIDTH",
+      "sub_id": 290,
+      "operation": "rotate-right",
+      "width_bytes": 2,
+      "source_data": -32767,
+      "count": 16,
+      "expected_result": 32769,
+      "expected_w1": 1,
+      "case_kind": "boundary"
+    },
+    {
+      "id": "RORD-ONE-BIT",
+      "sub_id": 291,
+      "operation": "rotate-right",
+      "width_bytes": 4,
+      "source_data": -2147483647,
+      "count": 1,
+      "expected_result": 3221225472,
+      "expected_w1": 1,
+      "case_kind": "valid"
+    },
+    {
+      "id": "RORD-ZERO-COUNT",
+      "sub_id": 291,
+      "operation": "rotate-right",
+      "width_bytes": 4,
+      "source_data": -2147483647,
+      "count": 0,
+      "expected_result": 2147483649,
+      "expected_w1": 0,
+      "case_kind": "boundary"
+    },
+    {
+      "id": "RORD-NEGATIVE-COUNT",
+      "sub_id": 291,
+      "operation": "rotate-right",
+      "width_bytes": 4,
+      "source_data": -2147483647,
+      "count": -1,
+      "expected_result": 2147483649,
+      "expected_w1": 0,
+      "case_kind": "boundary"
+    },
+    {
+      "id": "RORD-FULL-WIDTH",
+      "sub_id": 291,
+      "operation": "rotate-right",
+      "width_bytes": 4,
+      "source_data": -2147483647,
+      "count": 32,
+      "expected_result": 2147483649,
+      "expected_w1": 1,
+      "case_kind": "boundary"
+    },
+    {
+      "id": "SHIFT-LEFTN-ONE-BIT",
+      "sub_id": 280,
+      "operation": "shift-left",
+      "length_bytes": 2,
+      "source_hex": "0180",
+      "count": 1,
+      "expected_result": 2,
+      "expected_w1": 1,
+      "case_kind": "valid"
+    },
+    {
+      "id": "SHIFT-LEFTN-ZERO-COUNT",
+      "sub_id": 280,
+      "operation": "shift-left",
+      "length_bytes": 2,
+      "source_hex": "0180",
+      "count": 0,
+      "expected_result": 32769,
+      "expected_w1": 0,
+      "case_kind": "boundary"
+    },
+    {
+      "id": "SHIFT-LEFTN-NEGATIVE-COUNT",
+      "sub_id": 280,
+      "operation": "shift-left",
+      "length_bytes": 2,
+      "source_hex": "0180",
+      "count": -1,
+      "expected_result": 32769,
+      "expected_w1": 0,
+      "case_kind": "boundary"
+    },
+    {
+      "id": "SHIFT-LEFTN-FULL-WIDTH",
+      "sub_id": 280,
+      "operation": "shift-left",
+      "length_bytes": 2,
+      "source_hex": "0180",
+      "count": 16,
+      "expected_result": 0,
+      "expected_w1": 1,
+      "case_kind": "boundary"
+    },
+    {
+      "id": "SHIFT-LEFTN-OVER-WIDTH",
+      "sub_id": 280,
+      "operation": "shift-left",
+      "length_bytes": 2,
+      "source_hex": "0180",
+      "count": 17,
+      "expected_result": 0,
+      "expected_w1": 0,
+      "case_kind": "boundary"
+    },
+    {
+      "id": "SHIFT-RIGHTN-ONE-BIT",
+      "sub_id": 284,
+      "operation": "shift-right",
+      "length_bytes": 2,
+      "source_hex": "0180",
+      "count": 1,
+      "expected_result": 16384,
+      "expected_w1": 1,
+      "case_kind": "valid"
+    },
+    {
+      "id": "SHIFT-RIGHTN-ZERO-COUNT",
+      "sub_id": 284,
+      "operation": "shift-right",
+      "length_bytes": 2,
+      "source_hex": "0180",
+      "count": 0,
+      "expected_result": 32769,
+      "expected_w1": 0,
+      "case_kind": "boundary"
+    },
+    {
+      "id": "SHIFT-RIGHTN-NEGATIVE-COUNT",
+      "sub_id": 284,
+      "operation": "shift-right",
+      "length_bytes": 2,
+      "source_hex": "0180",
+      "count": -1,
+      "expected_result": 32769,
+      "expected_w1": 0,
+      "case_kind": "boundary"
+    },
+    {
+      "id": "SHIFT-RIGHTN-FULL-WIDTH",
+      "sub_id": 284,
+      "operation": "shift-right",
+      "length_bytes": 2,
+      "source_hex": "0180",
+      "count": 16,
+      "expected_result": 0,
+      "expected_w1": 1,
+      "case_kind": "boundary"
+    },
+    {
+      "id": "SHIFT-RIGHTN-OVER-WIDTH",
+      "sub_id": 284,
+      "operation": "shift-right",
+      "length_bytes": 2,
+      "source_hex": "0180",
+      "count": 17,
+      "expected_result": 0,
+      "expected_w1": 0,
+      "case_kind": "boundary"
+    },
+    {
+      "id": "ROTATE-LEFTN-ONE-BIT",
+      "sub_id": 288,
+      "operation": "rotate-left",
+      "length_bytes": 2,
+      "source_hex": "0180",
+      "count": 1,
+      "expected_result": 3,
+      "expected_w1": 1,
+      "case_kind": "valid"
+    },
+    {
+      "id": "ROTATE-LEFTN-ZERO-COUNT",
+      "sub_id": 288,
+      "operation": "rotate-left",
+      "length_bytes": 2,
+      "source_hex": "0180",
+      "count": 0,
+      "expected_result": 32769,
+      "expected_w1": 0,
+      "case_kind": "boundary"
+    },
+    {
+      "id": "ROTATE-LEFTN-NEGATIVE-COUNT",
+      "sub_id": 288,
+      "operation": "rotate-left",
+      "length_bytes": 2,
+      "source_hex": "0180",
+      "count": -1,
+      "expected_result": 32769,
+      "expected_w1": 0,
+      "case_kind": "boundary"
+    },
+    {
+      "id": "ROTATE-LEFTN-FULL-WIDTH",
+      "sub_id": 288,
+      "operation": "rotate-left",
+      "length_bytes": 2,
+      "source_hex": "0180",
+      "count": 16,
+      "expected_result": 32769,
+      "expected_w1": 1,
+      "case_kind": "boundary"
+    },
+    {
+      "id": "ROTATE-LEFTN-OVER-WIDTH",
+      "sub_id": 288,
+      "operation": "rotate-left",
+      "length_bytes": 2,
+      "source_hex": "0180",
+      "count": 17,
+      "expected_result": 3,
+      "expected_w1": 1,
+      "case_kind": "boundary"
+    },
+    {
+      "id": "ROTATE-RIGHTN-ONE-BIT",
+      "sub_id": 292,
+      "operation": "rotate-right",
+      "length_bytes": 2,
+      "source_hex": "0180",
+      "count": 1,
+      "expected_result": 49152,
+      "expected_w1": 1,
+      "case_kind": "valid"
+    },
+    {
+      "id": "ROTATE-RIGHTN-ZERO-COUNT",
+      "sub_id": 292,
+      "operation": "rotate-right",
+      "length_bytes": 2,
+      "source_hex": "0180",
+      "count": 0,
+      "expected_result": 32769,
+      "expected_w1": 0,
+      "case_kind": "boundary"
+    },
+    {
+      "id": "ROTATE-RIGHTN-NEGATIVE-COUNT",
+      "sub_id": 292,
+      "operation": "rotate-right",
+      "length_bytes": 2,
+      "source_hex": "0180",
+      "count": -1,
+      "expected_result": 32769,
+      "expected_w1": 0,
+      "case_kind": "boundary"
+    },
+    {
+      "id": "ROTATE-RIGHTN-FULL-WIDTH",
+      "sub_id": 292,
+      "operation": "rotate-right",
+      "length_bytes": 2,
+      "source_hex": "0180",
+      "count": 16,
+      "expected_result": 32769,
+      "expected_w1": 1,
+      "case_kind": "boundary"
+    },
+    {
+      "id": "ROTATE-RIGHTN-OVER-WIDTH",
+      "sub_id": 292,
+      "operation": "rotate-right",
+      "length_bytes": 2,
+      "source_hex": "0180",
+      "count": 17,
+      "expected_result": 49152,
+      "expected_w1": 1,
+      "case_kind": "boundary"
+    }
+  ]
+}

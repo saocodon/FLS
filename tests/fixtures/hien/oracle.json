@@ -1,0 +1,65 @@
+{
+  "manual": "FANUC PMC Programming Manual B-64513EN/01",
+  "rule": {
+    "section": "4.3.1",
+    "printed_pages": [242, 243],
+    "statement": "A TMR starts when ACT=1. Its W1 timer relay turns on when the preset time is reached. The timer memory is initialized by the simulator to zero when the fixture does not seed it.",
+    "simulator_period_ms": 8,
+    "timer_memory_seed": "T and timer precision areas are zero-initialized; no timer preset is seeded by HIEN.txt."
+  },
+  "independently_derived_timer_start_ms": {
+    "14": {"value": 0, "network": "N00443", "act_derivation": "G70.5 is an unseeded zero input image bit; RD.NOT evaluates true."},
+    "15": {"value": 0, "network": "N00316", "act_derivation": "K10.0, K4.1, X5.0, and the initial timer relay R301.1 are zero; the no-sensor branch is true."},
+    "17": {"value": 0, "network": "N00324", "act_derivation": "K10.1, K4.1, X5.2, and the initial timer relay R301.3 are zero; the no-sensor branch is true."},
+    "20": {"value": 0, "network": "N00308", "act_derivation": "X3.6 and K3.2 are zero; both normally-closed conditions are true."},
+    "40": {"value": 0, "network": "N00618", "act_derivation": "X6.5 and Y6.0 are zero; the sensor-off branch or NOT Y6.0 branch is true."},
+    "50": {"value": 0, "network": "N00694", "act_derivation": "X6.7 and Y6.1 are zero; the sensor-off branch or NOT Y6.1 branch is true."},
+    "61": {"value": 0, "network": "N00368", "act_derivation": "R103.5 remains zero: N00364 has zero request, zero previous state, and zero alarm input; RD.NOT evaluates true."},
+    "64": {"value": 0, "network": "N00356", "act_derivation": "Y14.0 is zero with all X/F/M inputs zero and no spindle-start request; RD.NOT evaluates true."}
+  },
+  "counter_oracle": {
+    "manual_section": "4.4.1",
+    "printed_pages": [256, 257],
+    "counter_memory_seed": "C preset and current-value bytes are zero; HIEN.txt contains no counter-memory seed.",
+    "calculation": "CTR counts on an ACT rising edge. With zero preset and CNO selecting zero, the first active scan reaches the preset and sets W1. HIEN networks N00463-N00468 feed each counter result into a following counter and each result is also used as reset feedback on the next scan. Reset clears W1. Counters 3-8 therefore set together on scan 1, clear on scan 2, and remain clear because counters 3 and 6 keep ACT high without another rising edge while the other ACT paths depend on the now-clear predecessor outputs. Counters 1 and 2 have ACT=0 in N00007 and N00033.",
+    "states_after_scans": {
+      "1": {"1": [false, false], "2": [false, false], "3": [true, true], "4": [true, true], "5": [true, true], "6": [true, true], "7": [true, true], "8": [true, true]},
+      "2": {"1": [false, false], "2": [false, false], "3": [true, false], "4": [false, false], "5": [false, false], "6": [true, false], "7": [false, false], "8": [false, false]},
+      "1000": {"1": [false, false], "2": [false, false], "3": [true, false], "4": [false, false], "5": [false, false], "6": [true, false], "7": [false, false], "8": [false, false]}
+    },
+    "current_values_after_scans": {
+      "1": {"1": 0, "2": 0, "3": 0, "4": 0, "5": 0, "6": 0, "7": 0, "8": 0},
+      "2": {"1": 0, "2": 0, "3": 0, "4": 0, "5": 0, "6": 0, "7": 0, "8": 0},
+      "1000": {"1": 0, "2": 0, "3": 0, "4": 0, "5": 0, "6": 0, "7": 0, "8": 0}
+    },
+    "current_value_address_formula": "Counter n current value is the two-byte C register at byte (n-1)*4+2; all presets and current values are zero-seeded."
+  },
+  "display_oracle": {
+    "manual_section": "4.11.1",
+    "printed_pages": [479, 480],
+    "rule": "With DISPB ACT=1, each set A request bit selects the message with the same address. All simultaneously requested messages fit because the fixture display capacity is exactly eight.",
+    "messages": {
+      "A0.0": {"code": 1000, "network": "N00512", "derivation": "G8.4 is zero in the all-zero input image; RD.NOT sets the request."},
+      "A0.4": {"code": 1004, "network": "N00524", "derivation": "X4.1 is zero; RD.NOT sets the request."},
+      "A0.5": {"code": 1005, "network": "N00525", "derivation": "X4.3 is zero; RD.NOT sets the request."},
+      "A2.1": {"code": 1021, "network": "N00309", "derivation": "N00308 activates TMR 20 from zero X3.6/K3.2 and zero preset; its timer relay R301.5 sets this latched alarm request."},
+      "A2.4": {"code": 1024, "network": "N00534", "derivation": "X9.6, K4.5, and F1.1 are zero; the normally-closed input branch sets the request."},
+      "A2.5": {"code": 1025, "network": "N00535", "derivation": "X9.7, K4.6, and F1.1 are zero; the normally-closed input branch sets the request."},
+      "A3.7": {"code": 1037, "network": "N00540", "derivation": "R517.2 remains zero in N00128 because reference-return inputs and bypass parameter K0.2 are zero; RD.NOT sets the request."},
+      "A6.3": {"code": 2003, "network": "N00528", "derivation": "X3.1 and K0.1 are zero; the first normally-closed input branch sets the request."}
+    }
+  },
+  "windr28_oracle": {
+    "manual_section": "5.5.3",
+    "source_networks": ["N00141", "N00142", "N00143"],
+    "calculation": "N00142 writes function 28 to R700 and N00143 writes M=-1 to R708 immediately before N00141 invokes WINDR. Under §5.5.3 M=-1 requests all configured axes. The independent fixture contains two signed 32-bit coordinates, 100 and 200, so the successful response is eight data bytes followed by those coordinates at R710 and R714.",
+    "function_code": 28,
+    "axis_request": -1,
+    "completion": 0,
+    "data_length_bytes": 8,
+    "coordinates_i32": [100, 200],
+    "coordinate_registers": {"R710/4:signed": 100, "R714/4:signed": 200}
+  },
+  "not_yet_independently_derived": ["unused_memory_cells_outside_acceptance_milestones"],
+  "status": "acceptance milestones independently derived; unused memory cells are not individually oracled"
+}

@@ -1,0 +1,161 @@
+{
+  "fixture_id": "CH4-STOPWATCH-NOP-54-70-221-222",
+  "manual": "FANUC B-64513EN/01",
+  "sections": [
+    "4.3.4",
+    "4.3.5",
+    "4.12.16"
+  ],
+  "pages": [
+    248,
+    252,
+    254,
+    517
+  ],
+  "cases": [
+    {
+      "id": "TMRC-fixed-resolution",
+      "sub_ids": [
+        54
+      ],
+      "case_kind": "boundary",
+      "source": "SUB 1\nRD X0.0\nSUB 54\n0\nD0\nR0\nWRT Y0.0\nSUB 2\nSUB 64",
+      "inputs_by_cycle": [
+        [
+          0
+        ],
+        [
+          0
+        ],
+        []
+      ],
+      "expected_y": [
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "id": "TMRST-accumulate-pause-reset",
+      "sub_ids": [
+        221
+      ],
+      "case_kind": "valid",
+      "source": "N1: SUB 1\nN2: RD X0.0\nRD.STK X0.1\nSUB 221\n16\nD0\nR0\nWRT Y0.0\nN3: SUB 2\nN4: SUB 64",
+      "inputs_by_cycle": [
+        [
+          1
+        ],
+        [
+          1
+        ],
+        [],
+        [],
+        [
+          0,
+          1
+        ]
+      ],
+      "expected_d0": [
+        0,
+        8,
+        16,
+        16,
+        0
+      ],
+      "expected_y": [
+        0,
+        0,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "id": "TMRSS-virtual-seconds",
+      "sub_ids": [
+        222
+      ],
+      "case_kind": "boundary",
+      "source": "N1: SUB 1\nN2: RD X0.0\nRD.STK X0.1\nSUB 222\n1\nD0\nR0\nWRT Y0.0\nN3: SUB 2\nN4: SUB 64",
+      "inputs_by_cycle": [
+        [
+          1
+        ]
+      ],
+      "repeat": 126,
+      "expected_d0": 1,
+      "expected_y": 1
+    },
+    {
+      "id": "TMRST-TMRSS-require-W1",
+      "sub_ids": [
+        221,
+        222
+      ],
+      "case_kind": "error",
+      "source": "SUB 1\nRD X0.0\nRD.STK X0.1\nSUB 221\n1\nD0\nR0\nSUB 2\nSUB 64",
+      "diagnostic": "TIMER_OUTPUT_REQUIRED"
+    },
+    {
+      "id": "TMRC-invalid-accuracy",
+      "sub_ids": [
+        54
+      ],
+      "case_kind": "error",
+      "source": "SUB 1\nRD X0.0\nSUB 54\n8\nD0\nR0\nWRT Y0.0\nSUB 2\nSUB 64",
+      "compile_invalid": true
+    },
+    {
+      "id": "NOP-active-no-memory-write",
+      "sub_ids": [
+        70
+      ],
+      "case_kind": "boundary",
+      "source": "SUB 1\nRD X0.0\nSUB 70\nWRT Y0.0\nSUB 2\nSUB 64",
+      "seed": [
+        [
+          "R",
+          20,
+          90,
+          1
+        ]
+      ],
+      "inputs_by_cycle": [
+        [
+          0
+        ]
+      ],
+      "expected_y": [
+        1
+      ],
+      "expected_memory": [
+        [
+          "R",
+          20,
+          1,
+          90
+        ]
+      ]
+    },
+    {
+      "id": "TMRST-zero-threshold",
+      "sub_ids": [
+        221
+      ],
+      "case_kind": "boundary",
+      "source": "N1: SUB 1\nN2: RD X0.0\nRD.STK X0.1\nSUB 221\n0\nD0\nR0\nWRT Y0.0\nN3: SUB 2\nN4: SUB 64",
+      "inputs_by_cycle": [
+        [
+          1
+        ]
+      ],
+      "expected_d0": [
+        0
+      ],
+      "expected_y": [
+        1
+      ]
+    }
+  ]
+}

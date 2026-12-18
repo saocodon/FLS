@@ -1,0 +1,457 @@
+{
+  "fixture_id": "CH4-FIXED-BITWISE-265-276",
+  "manual": "FANUC PMC Programming Manual B-64513EN/01",
+  "derivation": "Each result is the width-limited signed binary XOR, AND, OR, or complement of the fixture operands. Signed minimum operands exercise the width boundary. The manual states that W1 follows ACT and is 1 for each executed operation.",
+  "cases": [
+    {
+      "id": "EORB-1",
+      "sub_id": 265,
+      "operation": "EOR",
+      "width_bytes": 1,
+      "arguments": [
+        85,
+        15
+      ],
+      "expected_result": 90,
+      "expected_w1": 1,
+      "case_kind": "valid",
+      "note": "valid positive values",
+      "manual_section": "4.8.9",
+      "printed_pages": [
+        362,
+        363
+      ]
+    },
+    {
+      "id": "EORB-2",
+      "sub_id": 265,
+      "operation": "EOR",
+      "width_bytes": 1,
+      "arguments": [
+        -128,
+        1
+      ],
+      "expected_result": -127,
+      "expected_w1": 1,
+      "case_kind": "boundary",
+      "note": "signed minimum boundary",
+      "manual_section": "4.8.9",
+      "printed_pages": [
+        362,
+        363
+      ]
+    },
+    {
+      "id": "EORW-1",
+      "sub_id": 266,
+      "operation": "EOR",
+      "width_bytes": 2,
+      "arguments": [
+        85,
+        15
+      ],
+      "expected_result": 90,
+      "expected_w1": 1,
+      "case_kind": "valid",
+      "note": "valid positive values",
+      "manual_section": "4.8.9",
+      "printed_pages": [
+        362,
+        363
+      ]
+    },
+    {
+      "id": "EORW-2",
+      "sub_id": 266,
+      "operation": "EOR",
+      "width_bytes": 2,
+      "arguments": [
+        -32768,
+        1
+      ],
+      "expected_result": -32767,
+      "expected_w1": 1,
+      "case_kind": "boundary",
+      "note": "signed minimum boundary",
+      "manual_section": "4.8.9",
+      "printed_pages": [
+        362,
+        363
+      ]
+    },
+    {
+      "id": "EORD-1",
+      "sub_id": 267,
+      "operation": "EOR",
+      "width_bytes": 4,
+      "arguments": [
+        85,
+        15
+      ],
+      "expected_result": 90,
+      "expected_w1": 1,
+      "case_kind": "valid",
+      "note": "valid positive values",
+      "manual_section": "4.8.9",
+      "printed_pages": [
+        362,
+        363
+      ]
+    },
+    {
+      "id": "EORD-2",
+      "sub_id": 267,
+      "operation": "EOR",
+      "width_bytes": 4,
+      "arguments": [
+        -2147483648,
+        1
+      ],
+      "expected_result": -2147483647,
+      "expected_w1": 1,
+      "case_kind": "boundary",
+      "note": "signed minimum boundary",
+      "manual_section": "4.8.9",
+      "printed_pages": [
+        362,
+        363
+      ]
+    },
+    {
+      "id": "ANDB-1",
+      "sub_id": 268,
+      "operation": "AND",
+      "width_bytes": 1,
+      "arguments": [
+        85,
+        15
+      ],
+      "expected_result": 5,
+      "expected_w1": 1,
+      "case_kind": "valid",
+      "note": "valid positive values",
+      "manual_section": "4.8.10",
+      "printed_pages": [
+        364,
+        365
+      ]
+    },
+    {
+      "id": "ANDB-2",
+      "sub_id": 268,
+      "operation": "AND",
+      "width_bytes": 1,
+      "arguments": [
+        -128,
+        1
+      ],
+      "expected_result": 0,
+      "expected_w1": 1,
+      "case_kind": "boundary",
+      "note": "signed minimum boundary",
+      "manual_section": "4.8.10",
+      "printed_pages": [
+        364,
+        365
+      ]
+    },
+    {
+      "id": "ANDW-1",
+      "sub_id": 269,
+      "operation": "AND",
+      "width_bytes": 2,
+      "arguments": [
+        85,
+        15
+      ],
+      "expected_result": 5,
+      "expected_w1": 1,
+      "case_kind": "valid",
+      "note": "valid positive values",
+      "manual_section": "4.8.10",
+      "printed_pages": [
+        364,
+        365
+      ]
+    },
+    {
+      "id": "ANDW-2",
+      "sub_id": 269,
+      "operation": "AND",
+      "width_bytes": 2,
+      "arguments": [
+        -32768,
+        1
+      ],
+      "expected_result": 0,
+      "expected_w1": 1,
+      "case_kind": "boundary",
+      "note": "signed minimum boundary",
+      "manual_section": "4.8.10",
+      "printed_pages": [
+        364,
+        365
+      ]
+    },
+    {
+      "id": "ANDD-1",
+      "sub_id": 270,
+      "operation": "AND",
+      "width_bytes": 4,
+      "arguments": [
+        85,
+        15
+      ],
+      "expected_result": 5,
+      "expected_w1": 1,
+      "case_kind": "valid",
+      "note": "valid positive values",
+      "manual_section": "4.8.10",
+      "printed_pages": [
+        364,
+        365
+      ]
+    },
+    {
+      "id": "ANDD-2",
+      "sub_id": 270,
+      "operation": "AND",
+      "width_bytes": 4,
+      "arguments": [
+        -2147483648,
+        1
+      ],
+      "expected_result": 0,
+      "expected_w1": 1,
+      "case_kind": "boundary",
+      "note": "signed minimum boundary",
+      "manual_section": "4.8.10",
+      "printed_pages": [
+        364,
+        365
+      ]
+    },
+    {
+      "id": "ORB-1",
+      "sub_id": 271,
+      "operation": "OR",
+      "width_bytes": 1,
+      "arguments": [
+        85,
+        15
+      ],
+      "expected_result": 95,
+      "expected_w1": 1,
+      "case_kind": "valid",
+      "note": "valid positive values",
+      "manual_section": "4.8.11",
+      "printed_pages": [
+        366,
+        367
+      ]
+    },
+    {
+      "id": "ORB-2",
+      "sub_id": 271,
+      "operation": "OR",
+      "width_bytes": 1,
+      "arguments": [
+        -128,
+        1
+      ],
+      "expected_result": -127,
+      "expected_w1": 1,
+      "case_kind": "boundary",
+      "note": "signed minimum boundary",
+      "manual_section": "4.8.11",
+      "printed_pages": [
+        366,
+        367
+      ]
+    },
+    {
+      "id": "ORW-1",
+      "sub_id": 272,
+      "operation": "OR",
+      "width_bytes": 2,
+      "arguments": [
+        85,
+        15
+      ],
+      "expected_result": 95,
+      "expected_w1": 1,
+      "case_kind": "valid",
+      "note": "valid positive values",
+      "manual_section": "4.8.11",
+      "printed_pages": [
+        366,
+        367
+      ]
+    },
+    {
+      "id": "ORW-2",
+      "sub_id": 272,
+      "operation": "OR",
+      "width_bytes": 2,
+      "arguments": [
+        -32768,
+        1
+      ],
+      "expected_result": -32767,
+      "expected_w1": 1,
+      "case_kind": "boundary",
+      "note": "signed minimum boundary",
+      "manual_section": "4.8.11",
+      "printed_pages": [
+        366,
+        367
+      ]
+    },
+    {
+      "id": "ORD-1",
+      "sub_id": 273,
+      "operation": "OR",
+      "width_bytes": 4,
+      "arguments": [
+        85,
+        15
+      ],
+      "expected_result": 95,
+      "expected_w1": 1,
+      "case_kind": "valid",
+      "note": "valid positive values",
+      "manual_section": "4.8.11",
+      "printed_pages": [
+        366,
+        367
+      ]
+    },
+    {
+      "id": "ORD-2",
+      "sub_id": 273,
+      "operation": "OR",
+      "width_bytes": 4,
+      "arguments": [
+        -2147483648,
+        1
+      ],
+      "expected_result": -2147483647,
+      "expected_w1": 1,
+      "case_kind": "boundary",
+      "note": "signed minimum boundary",
+      "manual_section": "4.8.11",
+      "printed_pages": [
+        366,
+        367
+      ]
+    },
+    {
+      "id": "NOTB-1",
+      "sub_id": 274,
+      "operation": "NOT",
+      "width_bytes": 1,
+      "arguments": [
+        -29
+      ],
+      "expected_result": 28,
+      "expected_w1": 1,
+      "case_kind": "valid",
+      "note": "valid signed example",
+      "manual_section": "4.8.12",
+      "printed_pages": [
+        368,
+        369
+      ]
+    },
+    {
+      "id": "NOTB-2",
+      "sub_id": 274,
+      "operation": "NOT",
+      "width_bytes": 1,
+      "arguments": [
+        -128
+      ],
+      "expected_result": 127,
+      "expected_w1": 1,
+      "case_kind": "boundary",
+      "note": "signed width boundary",
+      "manual_section": "4.8.12",
+      "printed_pages": [
+        368,
+        369
+      ]
+    },
+    {
+      "id": "NOTW-1",
+      "sub_id": 275,
+      "operation": "NOT",
+      "width_bytes": 2,
+      "arguments": [
+        -29
+      ],
+      "expected_result": 28,
+      "expected_w1": 1,
+      "case_kind": "valid",
+      "note": "valid signed example",
+      "manual_section": "4.8.12",
+      "printed_pages": [
+        368,
+        369
+      ]
+    },
+    {
+      "id": "NOTW-2",
+      "sub_id": 275,
+      "operation": "NOT",
+      "width_bytes": 2,
+      "arguments": [
+        -32768
+      ],
+      "expected_result": 32767,
+      "expected_w1": 1,
+      "case_kind": "boundary",
+      "note": "signed width boundary",
+      "manual_section": "4.8.12",
+      "printed_pages": [
+        368,
+        369
+      ]
+    },
+    {
+      "id": "NOTD-1",
+      "sub_id": 276,
+      "operation": "NOT",
+      "width_bytes": 4,
+      "arguments": [
+        -29
+      ],
+      "expected_result": 28,
+      "expected_w1": 1,
+      "case_kind": "valid",
+      "note": "valid signed example",
+      "manual_section": "4.8.12",
+      "printed_pages": [
+        368,
+        369
+      ]
+    },
+    {
+      "id": "NOTD-2",
+      "sub_id": 276,
+      "operation": "NOT",
+      "width_bytes": 4,
+      "arguments": [
+        -2147483648
+      ],
+      "expected_result": 2147483647,
+      "expected_w1": 1,
+      "case_kind": "boundary",
+      "note": "signed width boundary",
+      "manual_section": "4.8.12",
+      "printed_pages": [
+        368,
+        369
+      ]
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+; Ví dụ tối thiểu: Y0.0 theo dõi X0.0
+SUB 1
+RD X0.0
+WRT Y0.0
+SUB 2
+SUB 64

@@ -1,0 +1,267 @@
+{
+  "fixture_id": "CH4-CONSTANT-BITWISE-59-62",
+  "manual": "FANUC B-64513EN/01",
+  "sections": [
+    "4.8.3",
+    "4.8.4",
+    "4.8.5",
+    "4.8.6"
+  ],
+  "pages": [
+    350,
+    352,
+    354,
+    356
+  ],
+  "cases": [
+    {
+      "id": "XOR-1-pattern",
+      "sub_id": 59,
+      "case_kind": "valid",
+      "operation": "xor",
+      "width_bytes": 1,
+      "args": [
+        1,
+        "R0",
+        15,
+        "R10"
+      ],
+      "source_value": 85,
+      "constant": 15,
+      "expected_result": 90
+    },
+    {
+      "id": "XOR-2-pattern",
+      "sub_id": 59,
+      "case_kind": "valid",
+      "operation": "xor",
+      "width_bytes": 2,
+      "args": [
+        2,
+        "R0",
+        15,
+        "R10"
+      ],
+      "source_value": 85,
+      "constant": 15,
+      "expected_result": 90
+    },
+    {
+      "id": "XOR-4-pattern",
+      "sub_id": 59,
+      "case_kind": "valid",
+      "operation": "xor",
+      "width_bytes": 4,
+      "args": [
+        4,
+        "R0",
+        15,
+        "R10"
+      ],
+      "source_value": 85,
+      "constant": 15,
+      "expected_result": 90
+    },
+    {
+      "id": "AND-1-pattern",
+      "sub_id": 60,
+      "case_kind": "valid",
+      "operation": "and",
+      "width_bytes": 1,
+      "args": [
+        1,
+        "R0",
+        15,
+        "R10"
+      ],
+      "source_value": 85,
+      "constant": 15,
+      "expected_result": 5
+    },
+    {
+      "id": "AND-2-pattern",
+      "sub_id": 60,
+      "case_kind": "valid",
+      "operation": "and",
+      "width_bytes": 2,
+      "args": [
+        2,
+        "R0",
+        15,
+        "R10"
+      ],
+      "source_value": 85,
+      "constant": 15,
+      "expected_result": 5
+    },
+    {
+      "id": "AND-4-pattern",
+      "sub_id": 60,
+      "case_kind": "valid",
+      "operation": "and",
+      "width_bytes": 4,
+      "args": [
+        4,
+        "R0",
+        15,
+        "R10"
+      ],
+      "source_value": 85,
+      "constant": 15,
+      "expected_result": 5
+    },
+    {
+      "id": "OR-1-pattern",
+      "sub_id": 61,
+      "case_kind": "valid",
+      "operation": "or",
+      "width_bytes": 1,
+      "args": [
+        1,
+        "R0",
+        15,
+        "R10"
+      ],
+      "source_value": 85,
+      "constant": 15,
+      "expected_result": 95
+    },
+    {
+      "id": "OR-2-pattern",
+      "sub_id": 61,
+      "case_kind": "valid",
+      "operation": "or",
+      "width_bytes": 2,
+      "args": [
+        2,
+        "R0",
+        15,
+        "R10"
+      ],
+      "source_value": 85,
+      "constant": 15,
+      "expected_result": 95
+    },
+    {
+      "id": "OR-4-pattern",
+      "sub_id": 61,
+      "case_kind": "valid",
+      "operation": "or",
+      "width_bytes": 4,
+      "args": [
+        4,
+        "R0",
+        15,
+        "R10"
+      ],
+      "source_value": 85,
+      "constant": 15,
+      "expected_result": 95
+    },
+    {
+      "id": "NOT-1-pattern",
+      "sub_id": 62,
+      "case_kind": "valid",
+      "operation": "not",
+      "width_bytes": 1,
+      "args": [
+        1,
+        "R0",
+        "R10"
+      ],
+      "source_value": 85,
+      "expected_result": 170
+    },
+    {
+      "id": "NOT-2-pattern",
+      "sub_id": 62,
+      "case_kind": "valid",
+      "operation": "not",
+      "width_bytes": 2,
+      "args": [
+        2,
+        "R0",
+        "R10"
+      ],
+      "source_value": 85,
+      "expected_result": 65450
+    },
+    {
+      "id": "NOT-4-pattern",
+      "sub_id": 62,
+      "case_kind": "valid",
+      "operation": "not",
+      "width_bytes": 4,
+      "args": [
+        4,
+        "R0",
+        "R10"
+      ],
+      "source_value": 85,
+      "expected_result": 4294967210
+    },
+    {
+      "id": "XOR-maximum-32-bit-boundary",
+      "sub_id": 59,
+      "case_kind": "boundary",
+      "operation": "xor",
+      "width_bytes": 4,
+      "args": [
+        4,
+        "R0",
+        0,
+        "R10"
+      ],
+      "source_value": 4294967295,
+      "constant": 0,
+      "expected_result": 4294967295
+    },
+    {
+      "id": "AND-maximum-32-bit-boundary",
+      "sub_id": 60,
+      "case_kind": "boundary",
+      "operation": "and",
+      "width_bytes": 4,
+      "args": [
+        4,
+        "R0",
+        0,
+        "R10"
+      ],
+      "source_value": 4294967295,
+      "constant": 0,
+      "expected_result": 0
+    },
+    {
+      "id": "OR-maximum-32-bit-boundary",
+      "sub_id": 61,
+      "case_kind": "boundary",
+      "operation": "or",
+      "width_bytes": 4,
+      "args": [
+        4,
+        "R0",
+        0,
+        "R10"
+      ],
+      "source_value": 4294967295,
+      "constant": 0,
+      "expected_result": 4294967295
+    },
+    {
+      "id": "NOT-maximum-32-bit-boundary",
+      "sub_id": 62,
+      "case_kind": "boundary",
+      "operation": "not",
+      "width_bytes": 4,
+      "args": [
+        4,
+        "R0",
+        "R10"
+      ],
+      "source_value": 4294967295,
+      "constant": 0,
+      "expected_result": 0
+    }
+  ]
+}

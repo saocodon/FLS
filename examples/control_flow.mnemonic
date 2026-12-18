@@ -1,0 +1,12 @@
+; Call P1 conditionally; the subprogram sets Y0.1 and returns to the caller.
+N00001: SUB 1
+N00002: RD X0.0
+SUB 65
+P1
+N00003: SUB 2
+N00004: SUB 71
+P1
+N00005: RD X0.1
+WRT Y0.1
+N00006: SUB 72
+N00007: SUB 64

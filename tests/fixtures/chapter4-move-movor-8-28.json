@@ -1,0 +1,12 @@
+{
+  "fixture_id": "CH4-MOVE-MOVOR-8-28",
+  "manual": "FANUC B-64513EN/01",
+  "sections": ["4.5.5", "4.5.6"],
+  "pages": [273, 275],
+  "cases": [
+    {"id": "MOVE-high-nibble", "sub_id": 8, "case_kind": "valid", "args": ["1111", "0000", "R100", "R200"], "source_hex": "a5", "expected_hex": "a0"},
+    {"id": "MOVE-low-nibble", "sub_id": 8, "case_kind": "boundary", "args": ["0000", "1111", "R100", "R200"], "source_hex": "a5", "expected_hex": "05"},
+    {"id": "MOVOR-mask", "sub_id": 28, "case_kind": "valid", "args": ["R100", "R101", "R200"], "source_hex": "a5", "mask_hex": "0f", "expected_hex": "af"},
+    {"id": "MOVOR-zero-mask", "sub_id": 28, "case_kind": "boundary", "args": ["R100", "R101", "R200"], "source_hex": "a5", "mask_hex": "00", "expected_hex": "a5"}
+  ]
+}

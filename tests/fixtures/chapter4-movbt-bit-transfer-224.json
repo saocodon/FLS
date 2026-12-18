@@ -1,0 +1,77 @@
+{
+  "fixture_id": "CH4-MOVBT-BIT-TRANSFER-224",
+  "manual": "FANUC B-64513EN/01",
+  "sections": [
+    "4.5.9"
+  ],
+  "pages": [
+    286,
+    287
+  ],
+  "cases": [
+    {
+      "id": "MOVBT-cross-byte-boundary",
+      "sub_id": 224,
+      "case_kind": "valid",
+      "args": [
+        3,
+        "R100",
+        6,
+        "R500",
+        6
+      ],
+      "source_hex": "c001",
+      "destination_before_hex": "3bfe",
+      "expected_destination_hex": "fbff",
+      "length_bytes": 2,
+      "expected_w1": 1
+    },
+    {
+      "id": "MOVBT-zero-clears-only-selected-range",
+      "sub_id": 224,
+      "case_kind": "boundary",
+      "args": [
+        3,
+        "R100",
+        2,
+        "R500",
+        2
+      ],
+      "source_hex": "00",
+      "destination_before_hex": "ff",
+      "expected_destination_hex": "e3",
+      "length_bytes": 1,
+      "expected_w1": 1
+    },
+    {
+      "id": "MOVBT-single-high-bit",
+      "sub_id": 224,
+      "case_kind": "valid",
+      "args": [
+        1,
+        "R100",
+        0,
+        "R500",
+        7
+      ],
+      "source_hex": "01",
+      "destination_before_hex": "00",
+      "expected_destination_hex": "80",
+      "length_bytes": 1,
+      "expected_w1": 1
+    },
+    {
+      "id": "MOVBT-zero-length-rejected",
+      "sub_id": 224,
+      "case_kind": "error",
+      "args": [
+        0,
+        "R100",
+        0,
+        "R500",
+        0
+      ],
+      "compile_valid": false
+    }
+  ]
+}

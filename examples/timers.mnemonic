@@ -1,0 +1,7 @@
+; Variable on-delay timer: X0.0 energizes Y0.0 after the TMR setting elapses.
+SUB 1
+RD X0.0
+TMR 1
+WRT Y0.0
+SUB 2
+SUB 64

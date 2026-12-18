@@ -1,0 +1,103 @@
+{
+  "fixture_id": "CH4-PARITY-SHIFT-REGISTER-11-33",
+  "manual": "FANUC B-64513EN/01",
+  "sections": [
+    "4.8.7",
+    "4.8.8"
+  ],
+  "pages": [
+    358,
+    360
+  ],
+  "cases": [
+    {
+      "id": "PARI-even-check-odd-data",
+      "sub_id": 11,
+      "case_kind": "valid",
+      "op": "pari",
+      "oe": 0,
+      "reset": 0,
+      "data_value": 7,
+      "act_sequence": [
+        1
+      ],
+      "expected_w1_sequence": [
+        1
+      ]
+    },
+    {
+      "id": "PARI-odd-check-odd-data",
+      "sub_id": 11,
+      "case_kind": "valid",
+      "op": "pari",
+      "oe": 1,
+      "reset": 0,
+      "data_value": 7,
+      "act_sequence": [
+        1
+      ],
+      "expected_w1_sequence": [
+        0
+      ]
+    },
+    {
+      "id": "PARI-reset-and-inactive-retain",
+      "sub_id": 11,
+      "case_kind": "boundary",
+      "op": "pari",
+      "oe": 0,
+      "data_value": 7,
+      "act_sequence": [
+        1,
+        0,
+        0
+      ],
+      "reset_sequence": [
+        0,
+        0,
+        1
+      ],
+      "expected_w1_sequence": [
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "id": "SFT-left-shift-out",
+      "sub_id": 33,
+      "case_kind": "boundary",
+      "op": "sft",
+      "dir": 0,
+      "cont": 0,
+      "reset": 0,
+      "initial_value": 32769,
+      "expected_value": 2,
+      "expected_w1": 1
+    },
+    {
+      "id": "SFT-right-fill-one",
+      "sub_id": 33,
+      "case_kind": "valid",
+      "op": "sft",
+      "dir": 1,
+      "cont": 1,
+      "reset": 0,
+      "initial_value": 1,
+      "expected_value": 32768,
+      "expected_w1": 1
+    },
+    {
+      "id": "SFT-reset",
+      "sub_id": 33,
+      "case_kind": "boundary",
+      "op": "sft",
+      "dir": 0,
+      "cont": 1,
+      "reset": 1,
+      "initial_value": 4660,
+      "expected_value": 4660,
+      "expected_w1": 0
+    }
+  ]
+}

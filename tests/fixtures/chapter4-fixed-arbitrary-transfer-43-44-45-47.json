@@ -1,0 +1,90 @@
+{
+  "fixture_id": "CH4-FIXED-ARBITRARY-TRANSFER-43-44-45-47",
+  "manual": "FANUC B-64513EN/01",
+  "sections": [
+    "4.5.1",
+    "4.5.2",
+    "4.5.3",
+    "4.5.4"
+  ],
+  "pages": [
+    269,
+    270,
+    271,
+    272
+  ],
+  "cases": [
+    {
+      "id": "MOVB-zero-byte",
+      "sub_id": 43,
+      "case_kind": "boundary",
+      "length_bytes": 1,
+      "source_hex": "00",
+      "destination_before_hex": "ff",
+      "expected_destination_hex": "00"
+    },
+    {
+      "id": "MOVW-two-bytes",
+      "sub_id": 44,
+      "case_kind": "valid",
+      "length_bytes": 2,
+      "source_hex": "1234",
+      "destination_before_hex": "ffff",
+      "expected_destination_hex": "1234"
+    },
+    {
+      "id": "MOVD-four-bytes",
+      "sub_id": 47,
+      "case_kind": "valid",
+      "length_bytes": 4,
+      "source_hex": "12345678",
+      "destination_before_hex": "ffffffff",
+      "expected_destination_hex": "12345678"
+    },
+    {
+      "id": "MOVN-one-byte",
+      "sub_id": 45,
+      "case_kind": "boundary",
+      "length_bytes": 1,
+      "source_hex": "80",
+      "destination_before_hex": "ff",
+      "expected_destination_hex": "80"
+    },
+    {
+      "id": "MOVN-odd-three-bytes",
+      "sub_id": 45,
+      "case_kind": "valid",
+      "length_bytes": 3,
+      "source_hex": "123456",
+      "destination_before_hex": "ffffff",
+      "expected_destination_hex": "123456"
+    },
+    {
+      "id": "MOVN-five-bytes",
+      "sub_id": 45,
+      "case_kind": "boundary",
+      "length_bytes": 5,
+      "source_hex": "a1b2c3d4e5",
+      "destination_before_hex": "ffffffffff",
+      "expected_destination_hex": "a1b2c3d4e5"
+    },
+    {
+      "id": "MOVW-maximum-unsigned-word",
+      "sub_id": 44,
+      "case_kind": "boundary",
+      "length_bytes": 2,
+      "source_hex": "ffff",
+      "destination_before_hex": "0000",
+      "expected_destination_hex": "ffff"
+    },
+    {
+      "id": "MOVD-maximum-unsigned-doubleword",
+      "sub_id": 47,
+      "case_kind": "boundary",
+      "length_bytes": 4,
+      "source_hex": "ffffffff",
+      "destination_before_hex": "00000000",
+      "expected_destination_hex": "ffffffff"
+    }
+  ]
+}

@@ -1,0 +1,513 @@
+{
+  "timestamp_utc": "2026-11-09T10:44:14.026955+00:00",
+  "environment": {
+    "os": "Windows-10-10.0.19045-SP0",
+    "python": "3.13.5",
+    "pyside": "6.12.0",
+    "logical_cpus": 8,
+    "ladder_font": "Consolas",
+    "ladder_font_available": true,
+    "font_point_size": 16,
+    "font_resolved_family": "Consolas",
+    "qt_platform": "offscreen",
+    "window": [
+      1366,
+      768
+    ]
+  },
+  "limitations": [
+    "Offscreen timings exclude compositor/monitor presentation, physical wheel input and IPC.",
+    "Other processes were not stopped; small samples are diagnostic, not acceptance.",
+    "set_frame excludes event-paint time; combined update+scroll drives the Qt event loop without a spawned worker."
+  ],
+  "cases": [
+    {
+      "rungs": 100,
+      "shape": "simple",
+      "instructions": 203,
+      "scene_items": 102,
+      "compile": {
+        "n": 5,
+        "median_ms": 1.775,
+        "p95_ms": 2.418,
+        "max_ms": 2.418
+      },
+      "initial_scene_build": {
+        "n": 1,
+        "median_ms": 9.114,
+        "p95_ms": 9.114,
+        "max_ms": 9.114
+      },
+      "scan": {
+        "n": 5,
+        "median_ms": 0.702,
+        "p95_ms": 0.733,
+        "max_ms": 0.733
+      },
+      "input_sampling_only": {
+        "n": 5,
+        "median_ms": 0.033,
+        "p95_ms": 0.039,
+        "max_ms": 0.039
+      },
+      "sampled_input_bytes": 8960,
+      "set_frame_only": {
+        "n": 5,
+        "median_ms": 0.368,
+        "p95_ms": 0.71,
+        "max_ms": 0.71
+      },
+      "paused_scroll_and_event_paint": {
+        "n": 30,
+        "median_ms": 2.742,
+        "p95_ms": 3.425,
+        "max_ms": 4.5
+      },
+      "paused_scroll_paint_events": 30,
+      "update_then_scroll_and_event_paint": {
+        "n": 5,
+        "median_ms": 3.391,
+        "p95_ms": 3.514,
+        "max_ms": 3.514
+      }
+    },
+    {
+      "rungs": 300,
+      "shape": "simple",
+      "instructions": 603,
+      "scene_items": 302,
+      "compile": {
+        "n": 5,
+        "median_ms": 5.515,
+        "p95_ms": 5.646,
+        "max_ms": 5.646
+      },
+      "initial_scene_build": {
+        "n": 1,
+        "median_ms": 7.851,
+        "p95_ms": 7.851,
+        "max_ms": 7.851
+      },
+      "scan": {
+        "n": 5,
+        "median_ms": 2.55,
+        "p95_ms": 3.193,
+        "max_ms": 3.193
+      },
+      "input_sampling_only": {
+        "n": 5,
+        "median_ms": 0.037,
+        "p95_ms": 0.05,
+        "max_ms": 0.05
+      },
+      "sampled_input_bytes": 8960,
+      "set_frame_only": {
+        "n": 5,
+        "median_ms": 1.004,
+        "p95_ms": 1.13,
+        "max_ms": 1.13
+      },
+      "paused_scroll_and_event_paint": {
+        "n": 30,
+        "median_ms": 2.665,
+        "p95_ms": 3.442,
+        "max_ms": 3.551
+      },
+      "paused_scroll_paint_events": 30,
+      "update_then_scroll_and_event_paint": {
+        "n": 5,
+        "median_ms": 4.682,
+        "p95_ms": 5.274,
+        "max_ms": 5.274
+      },
+      "scan_profile_3_calls": [
+        {
+          "function": "session.py:70:run",
+          "calls": 3,
+          "own_ms": 0.828,
+          "cumulative_ms": 21.283
+        },
+        {
+          "function": "session.py:110:_execute",
+          "calls": 1809,
+          "own_ms": 3.169,
+          "cumulative_ms": 19.896
+        },
+        {
+          "function": "session.py:164:_write_raw",
+          "calls": 900,
+          "own_ms": 0.656,
+          "cumulative_ms": 11.82
+        },
+        {
+          "function": "memory.py:55:write",
+          "calls": 1800,
+          "own_ms": 1.638,
+          "cumulative_ms": 10.982
+        },
+        {
+          "function": "memory.py:71:write_bit",
+          "calls": 900,
+          "own_ms": 1.414,
+          "cumulative_ms": 10.348
+        },
+        {
+          "function": "memory.py:25:_offset",
+          "calls": 1800,
+          "own_ms": 1.512,
+          "cumulative_ms": 4.415
+        },
+        {
+          "function": "session.py:62:read_bit",
+          "calls": 900,
+          "own_ms": 1.159,
+          "cumulative_ms": 3.627
+        },
+        {
+          "function": "memory.py:33:read",
+          "calls": 900,
+          "own_ms": 0.855,
+          "cumulative_ms": 3.442
+        },
+        {
+          "function": "memory.py:13:contains",
+          "calls": 1800,
+          "own_ms": 1.504,
+          "cumulative_ms": 2.519
+        },
+        {
+          "function": "force.py:39:get",
+          "calls": 900,
+          "own_ms": 0.401,
+          "cumulative_ms": 1.358
+        },
+        {
+          "function": "inputs.py:29:get",
+          "calls": 900,
+          "own_ms": 0.746,
+          "cumulative_ms": 1.11
+        },
+        {
+          "function": "addresses.py:16:__post_init__",
+          "calls": 900,
+          "own_ms": 0.752,
+          "cumulative_ms": 1.052
+        }
+      ],
+      "update_profile_3_calls": [
+        {
+          "function": "ladder_scene.py:274:set_frame",
+          "calls": 3,
+          "own_ms": 0.578,
+          "cumulative_ms": 9.675
+        },
+        {
+          "function": "ladder_scene.py:114:set_observation",
+          "calls": 900,
+          "own_ms": 4.072,
+          "cumulative_ms": 9.097
+        },
+        {
+          "function": "ladder_scene.py:106:_bit",
+          "calls": 1800,
+          "own_ms": 1.87,
+          "cumulative_ms": 2.696
+        }
+      ]
+    },
+    {
+      "rungs": 1000,
+      "shape": "simple",
+      "instructions": 2003,
+      "scene_items": 1002,
+      "compile": {
+        "n": 5,
+        "median_ms": 19.329,
+        "p95_ms": 23.819,
+        "max_ms": 23.819
+      },
+      "initial_scene_build": {
+        "n": 1,
+        "median_ms": 25.341,
+        "p95_ms": 25.341,
+        "max_ms": 25.341
+      },
+      "scan": {
+        "n": 5,
+        "median_ms": 8.817,
+        "p95_ms": 9.607,
+        "max_ms": 9.607
+      },
+      "input_sampling_only": {
+        "n": 5,
+        "median_ms": 0.067,
+        "p95_ms": 0.087,
+        "max_ms": 0.087
+      },
+      "sampled_input_bytes": 8960,
+      "set_frame_only": {
+        "n": 5,
+        "median_ms": 3.249,
+        "p95_ms": 3.575,
+        "max_ms": 3.575
+      },
+      "paused_scroll_and_event_paint": {
+        "n": 30,
+        "median_ms": 2.809,
+        "p95_ms": 3.189,
+        "max_ms": 4.145
+      },
+      "paused_scroll_paint_events": 30,
+      "update_then_scroll_and_event_paint": {
+        "n": 5,
+        "median_ms": 8.746,
+        "p95_ms": 9.29,
+        "max_ms": 9.29
+      }
+    },
+    {
+      "rungs": 100,
+      "shape": "branch",
+      "instructions": 503,
+      "scene_items": 102,
+      "compile": {
+        "n": 5,
+        "median_ms": 3.969,
+        "p95_ms": 4.302,
+        "max_ms": 4.302
+      },
+      "initial_scene_build": {
+        "n": 1,
+        "median_ms": 6.039,
+        "p95_ms": 6.039,
+        "max_ms": 6.039
+      },
+      "scan": {
+        "n": 5,
+        "median_ms": 1.099,
+        "p95_ms": 1.635,
+        "max_ms": 1.635
+      },
+      "input_sampling_only": {
+        "n": 5,
+        "median_ms": 0.033,
+        "p95_ms": 0.041,
+        "max_ms": 0.041
+      },
+      "sampled_input_bytes": 8960,
+      "set_frame_only": {
+        "n": 5,
+        "median_ms": 0.645,
+        "p95_ms": 0.781,
+        "max_ms": 0.781
+      },
+      "paused_scroll_and_event_paint": {
+        "n": 30,
+        "median_ms": 3.343,
+        "p95_ms": 3.752,
+        "max_ms": 3.83
+      },
+      "paused_scroll_paint_events": 30,
+      "update_then_scroll_and_event_paint": {
+        "n": 5,
+        "median_ms": 3.879,
+        "p95_ms": 4.233,
+        "max_ms": 4.233
+      }
+    },
+    {
+      "rungs": 300,
+      "shape": "branch",
+      "instructions": 1503,
+      "scene_items": 302,
+      "compile": {
+        "n": 5,
+        "median_ms": 13.133,
+        "p95_ms": 20.163,
+        "max_ms": 20.163
+      },
+      "initial_scene_build": {
+        "n": 1,
+        "median_ms": 28.606,
+        "p95_ms": 28.606,
+        "max_ms": 28.606
+      },
+      "scan": {
+        "n": 5,
+        "median_ms": 3.585,
+        "p95_ms": 3.821,
+        "max_ms": 3.821
+      },
+      "input_sampling_only": {
+        "n": 5,
+        "median_ms": 0.039,
+        "p95_ms": 0.056,
+        "max_ms": 0.056
+      },
+      "sampled_input_bytes": 8960,
+      "set_frame_only": {
+        "n": 5,
+        "median_ms": 1.906,
+        "p95_ms": 2.169,
+        "max_ms": 2.169
+      },
+      "paused_scroll_and_event_paint": {
+        "n": 30,
+        "median_ms": 3.643,
+        "p95_ms": 4.527,
+        "max_ms": 4.839
+      },
+      "paused_scroll_paint_events": 30,
+      "update_then_scroll_and_event_paint": {
+        "n": 5,
+        "median_ms": 5.981,
+        "p95_ms": 6.29,
+        "max_ms": 6.29
+      },
+      "scan_profile_3_calls": [
+        {
+          "function": "session.py:70:run",
+          "calls": 3,
+          "own_ms": 1.967,
+          "cumulative_ms": 35.765
+        },
+        {
+          "function": "session.py:110:_execute",
+          "calls": 4509,
+          "own_ms": 7.822,
+          "cumulative_ms": 33.297
+        },
+        {
+          "function": "session.py:164:_write_raw",
+          "calls": 900,
+          "own_ms": 0.702,
+          "cumulative_ms": 12.295
+        },
+        {
+          "function": "memory.py:55:write",
+          "calls": 1800,
+          "own_ms": 1.724,
+          "cumulative_ms": 11.41
+        },
+        {
+          "function": "memory.py:71:write_bit",
+          "calls": 900,
+          "own_ms": 1.467,
+          "cumulative_ms": 10.74
+        },
+        {
+          "function": "session.py:62:read_bit",
+          "calls": 2700,
+          "own_ms": 2.997,
+          "cumulative_ms": 9.781
+        },
+        {
+          "function": "memory.py:25:_offset",
+          "calls": 1800,
+          "own_ms": 1.579,
+          "cumulative_ms": 4.582
+        },
+        {
+          "function": "force.py:39:get",
+          "calls": 2700,
+          "own_ms": 1.053,
+          "cumulative_ms": 3.821
+        },
+        {
+          "function": "memory.py:33:read",
+          "calls": 900,
+          "own_ms": 0.921,
+          "cumulative_ms": 3.636
+        },
+        {
+          "function": "inputs.py:29:get",
+          "calls": 2700,
+          "own_ms": 1.956,
+          "cumulative_ms": 2.963
+        },
+        {
+          "function": "memory.py:13:contains",
+          "calls": 1800,
+          "own_ms": 1.542,
+          "cumulative_ms": 2.601
+        },
+        {
+          "function": "addresses.py:16:__post_init__",
+          "calls": 900,
+          "own_ms": 0.764,
+          "cumulative_ms": 1.006
+        }
+      ],
+      "update_profile_3_calls": [
+        {
+          "function": "ladder_scene.py:274:set_frame",
+          "calls": 3,
+          "own_ms": 0.848,
+          "cumulative_ms": 19.469
+        },
+        {
+          "function": "ladder_scene.py:114:set_observation",
+          "calls": 900,
+          "own_ms": 7.303,
+          "cumulative_ms": 18.621
+        },
+        {
+          "function": "ladder_scene.py:106:_bit",
+          "calls": 5400,
+          "own_ms": 5.231,
+          "cumulative_ms": 7.524
+        }
+      ]
+    },
+    {
+      "rungs": 1000,
+      "shape": "branch",
+      "instructions": 5003,
+      "scene_items": 1002,
+      "compile": {
+        "n": 5,
+        "median_ms": 49.475,
+        "p95_ms": 63.802,
+        "max_ms": 63.802
+      },
+      "initial_scene_build": {
+        "n": 1,
+        "median_ms": 64.924,
+        "p95_ms": 64.924,
+        "max_ms": 64.924
+      },
+      "scan": {
+        "n": 5,
+        "median_ms": 11.218,
+        "p95_ms": 15.362,
+        "max_ms": 15.362
+      },
+      "input_sampling_only": {
+        "n": 5,
+        "median_ms": 0.035,
+        "p95_ms": 0.057,
+        "max_ms": 0.057
+      },
+      "sampled_input_bytes": 8960,
+      "set_frame_only": {
+        "n": 5,
+        "median_ms": 6.442,
+        "p95_ms": 7.374,
+        "max_ms": 7.374
+      },
+      "paused_scroll_and_event_paint": {
+        "n": 30,
+        "median_ms": 3.665,
+        "p95_ms": 4.069,
+        "max_ms": 4.132
+      },
+      "paused_scroll_paint_events": 30,
+      "update_then_scroll_and_event_paint": {
+        "n": 5,
+        "median_ms": 12.068,
+        "p95_ms": 12.385,
+        "max_ms": 12.385
+      }
+    }
+  ]
+}

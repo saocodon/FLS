@@ -1,0 +1,54 @@
+{
+  "fixture_id": "CH4-EDGE-PULSE-57-58",
+  "manual": "FANUC B-64513EN/01",
+  "sections": [
+    "4.8.1",
+    "4.8.2"
+  ],
+  "pages": [
+    348,
+    349
+  ],
+  "cases": [
+    {
+      "id": "DIFU-rise-hold-fall-rise",
+      "sub_id": 57,
+      "case_kind": "boundary",
+      "edge_number": 1,
+      "input_sequence": [
+        false,
+        true,
+        true,
+        false,
+        true
+      ],
+      "expected_w1_sequence": [
+        false,
+        true,
+        false,
+        false,
+        true
+      ]
+    },
+    {
+      "id": "DIFD-fall-hold-rise-fall",
+      "sub_id": 58,
+      "case_kind": "boundary",
+      "edge_number": 1,
+      "input_sequence": [
+        true,
+        false,
+        false,
+        true,
+        false
+      ],
+      "expected_w1_sequence": [
+        false,
+        true,
+        false,
+        false,
+        true
+      ]
+    }
+  ]
+}

@@ -1,0 +1,829 @@
+{
+  "fixture_id": "CH4-SIGNED-COMPARE-200-220",
+  "manual": "FANUC PMC Programming Manual B-64513EN/01",
+  "manual_sections": {
+    "4.7.1": [
+      325,
+      326
+    ],
+    "4.7.2": [
+      327,
+      328
+    ],
+    "4.7.3": [
+      329,
+      330
+    ],
+    "4.7.4": [
+      331,
+      332
+    ],
+    "4.7.5": [
+      333,
+      334
+    ],
+    "4.7.6": [
+      335,
+      336
+    ],
+    "4.7.7": [
+      337,
+      338
+    ]
+  },
+  "derivation": "Signed relations compare mathematical signed operands at the selected width. Range comparisons are inclusive at both endpoints and accept limits in reversed order, per the cited sections.",
+  "cases": [
+    {
+      "id": "EQB-1",
+      "sub_id": 200,
+      "operation": "EQ",
+      "width_bytes": 1,
+      "arguments": [
+        4,
+        4
+      ],
+      "expected": true,
+      "case_kind": "boundary",
+      "note": "equal boundary"
+    },
+    {
+      "id": "EQB-2",
+      "sub_id": 200,
+      "operation": "EQ",
+      "width_bytes": 1,
+      "arguments": [
+        4,
+        5
+      ],
+      "expected": false,
+      "case_kind": "false",
+      "note": "adjacent unequal"
+    },
+    {
+      "id": "EQW-1",
+      "sub_id": 201,
+      "operation": "EQ",
+      "width_bytes": 2,
+      "arguments": [
+        4,
+        4
+      ],
+      "expected": true,
+      "case_kind": "boundary",
+      "note": "equal boundary"
+    },
+    {
+      "id": "EQW-2",
+      "sub_id": 201,
+      "operation": "EQ",
+      "width_bytes": 2,
+      "arguments": [
+        4,
+        5
+      ],
+      "expected": false,
+      "case_kind": "false",
+      "note": "adjacent unequal"
+    },
+    {
+      "id": "EQD-1",
+      "sub_id": 202,
+      "operation": "EQ",
+      "width_bytes": 4,
+      "arguments": [
+        4,
+        4
+      ],
+      "expected": true,
+      "case_kind": "boundary",
+      "note": "equal boundary"
+    },
+    {
+      "id": "EQD-2",
+      "sub_id": 202,
+      "operation": "EQ",
+      "width_bytes": 4,
+      "arguments": [
+        4,
+        5
+      ],
+      "expected": false,
+      "case_kind": "false",
+      "note": "adjacent unequal"
+    },
+    {
+      "id": "NEB-1",
+      "sub_id": 203,
+      "operation": "NE",
+      "width_bytes": 1,
+      "arguments": [
+        4,
+        5
+      ],
+      "expected": true,
+      "case_kind": "valid",
+      "note": "unequal"
+    },
+    {
+      "id": "NEB-2",
+      "sub_id": 203,
+      "operation": "NE",
+      "width_bytes": 1,
+      "arguments": [
+        4,
+        4
+      ],
+      "expected": false,
+      "case_kind": "boundary",
+      "note": "equal boundary"
+    },
+    {
+      "id": "NEW-1",
+      "sub_id": 204,
+      "operation": "NE",
+      "width_bytes": 2,
+      "arguments": [
+        4,
+        5
+      ],
+      "expected": true,
+      "case_kind": "valid",
+      "note": "unequal"
+    },
+    {
+      "id": "NEW-2",
+      "sub_id": 204,
+      "operation": "NE",
+      "width_bytes": 2,
+      "arguments": [
+        4,
+        4
+      ],
+      "expected": false,
+      "case_kind": "boundary",
+      "note": "equal boundary"
+    },
+    {
+      "id": "NED-1",
+      "sub_id": 205,
+      "operation": "NE",
+      "width_bytes": 4,
+      "arguments": [
+        4,
+        5
+      ],
+      "expected": true,
+      "case_kind": "valid",
+      "note": "unequal"
+    },
+    {
+      "id": "NED-2",
+      "sub_id": 205,
+      "operation": "NE",
+      "width_bytes": 4,
+      "arguments": [
+        4,
+        4
+      ],
+      "expected": false,
+      "case_kind": "boundary",
+      "note": "equal boundary"
+    },
+    {
+      "id": "GTB-1",
+      "sub_id": 206,
+      "operation": "GT",
+      "width_bytes": 1,
+      "arguments": [
+        5,
+        4
+      ],
+      "expected": true,
+      "case_kind": "valid",
+      "note": "greater"
+    },
+    {
+      "id": "GTB-2",
+      "sub_id": 206,
+      "operation": "GT",
+      "width_bytes": 1,
+      "arguments": [
+        4,
+        4
+      ],
+      "expected": false,
+      "case_kind": "boundary",
+      "note": "equal boundary"
+    },
+    {
+      "id": "GTB-3",
+      "sub_id": 206,
+      "operation": "GT",
+      "width_bytes": 1,
+      "arguments": [
+        3,
+        4
+      ],
+      "expected": false,
+      "case_kind": "false",
+      "note": "less"
+    },
+    {
+      "id": "GTW-1",
+      "sub_id": 207,
+      "operation": "GT",
+      "width_bytes": 2,
+      "arguments": [
+        5,
+        4
+      ],
+      "expected": true,
+      "case_kind": "valid",
+      "note": "greater"
+    },
+    {
+      "id": "GTW-2",
+      "sub_id": 207,
+      "operation": "GT",
+      "width_bytes": 2,
+      "arguments": [
+        4,
+        4
+      ],
+      "expected": false,
+      "case_kind": "boundary",
+      "note": "equal boundary"
+    },
+    {
+      "id": "GTW-3",
+      "sub_id": 207,
+      "operation": "GT",
+      "width_bytes": 2,
+      "arguments": [
+        3,
+        4
+      ],
+      "expected": false,
+      "case_kind": "false",
+      "note": "less"
+    },
+    {
+      "id": "GTD-1",
+      "sub_id": 208,
+      "operation": "GT",
+      "width_bytes": 4,
+      "arguments": [
+        5,
+        4
+      ],
+      "expected": true,
+      "case_kind": "valid",
+      "note": "greater"
+    },
+    {
+      "id": "GTD-2",
+      "sub_id": 208,
+      "operation": "GT",
+      "width_bytes": 4,
+      "arguments": [
+        4,
+        4
+      ],
+      "expected": false,
+      "case_kind": "boundary",
+      "note": "equal boundary"
+    },
+    {
+      "id": "GTD-3",
+      "sub_id": 208,
+      "operation": "GT",
+      "width_bytes": 4,
+      "arguments": [
+        3,
+        4
+      ],
+      "expected": false,
+      "case_kind": "false",
+      "note": "less"
+    },
+    {
+      "id": "LTB-1",
+      "sub_id": 209,
+      "operation": "LT",
+      "width_bytes": 1,
+      "arguments": [
+        3,
+        4
+      ],
+      "expected": true,
+      "case_kind": "valid",
+      "note": "less"
+    },
+    {
+      "id": "LTB-2",
+      "sub_id": 209,
+      "operation": "LT",
+      "width_bytes": 1,
+      "arguments": [
+        4,
+        4
+      ],
+      "expected": false,
+      "case_kind": "boundary",
+      "note": "equal boundary"
+    },
+    {
+      "id": "LTB-3",
+      "sub_id": 209,
+      "operation": "LT",
+      "width_bytes": 1,
+      "arguments": [
+        5,
+        4
+      ],
+      "expected": false,
+      "case_kind": "false",
+      "note": "greater"
+    },
+    {
+      "id": "LTW-1",
+      "sub_id": 210,
+      "operation": "LT",
+      "width_bytes": 2,
+      "arguments": [
+        3,
+        4
+      ],
+      "expected": true,
+      "case_kind": "valid",
+      "note": "less"
+    },
+    {
+      "id": "LTW-2",
+      "sub_id": 210,
+      "operation": "LT",
+      "width_bytes": 2,
+      "arguments": [
+        4,
+        4
+      ],
+      "expected": false,
+      "case_kind": "boundary",
+      "note": "equal boundary"
+    },
+    {
+      "id": "LTW-3",
+      "sub_id": 210,
+      "operation": "LT",
+      "width_bytes": 2,
+      "arguments": [
+        5,
+        4
+      ],
+      "expected": false,
+      "case_kind": "false",
+      "note": "greater"
+    },
+    {
+      "id": "LTD-1",
+      "sub_id": 211,
+      "operation": "LT",
+      "width_bytes": 4,
+      "arguments": [
+        3,
+        4
+      ],
+      "expected": true,
+      "case_kind": "valid",
+      "note": "less"
+    },
+    {
+      "id": "LTD-2",
+      "sub_id": 211,
+      "operation": "LT",
+      "width_bytes": 4,
+      "arguments": [
+        4,
+        4
+      ],
+      "expected": false,
+      "case_kind": "boundary",
+      "note": "equal boundary"
+    },
+    {
+      "id": "LTD-3",
+      "sub_id": 211,
+      "operation": "LT",
+      "width_bytes": 4,
+      "arguments": [
+        5,
+        4
+      ],
+      "expected": false,
+      "case_kind": "false",
+      "note": "greater"
+    },
+    {
+      "id": "GEB-1",
+      "sub_id": 212,
+      "operation": "GE",
+      "width_bytes": 1,
+      "arguments": [
+        4,
+        4
+      ],
+      "expected": true,
+      "case_kind": "boundary",
+      "note": "equal boundary"
+    },
+    {
+      "id": "GEB-2",
+      "sub_id": 212,
+      "operation": "GE",
+      "width_bytes": 1,
+      "arguments": [
+        5,
+        4
+      ],
+      "expected": true,
+      "case_kind": "valid",
+      "note": "greater"
+    },
+    {
+      "id": "GEB-3",
+      "sub_id": 212,
+      "operation": "GE",
+      "width_bytes": 1,
+      "arguments": [
+        3,
+        4
+      ],
+      "expected": false,
+      "case_kind": "false",
+      "note": "less"
+    },
+    {
+      "id": "GEW-1",
+      "sub_id": 213,
+      "operation": "GE",
+      "width_bytes": 2,
+      "arguments": [
+        4,
+        4
+      ],
+      "expected": true,
+      "case_kind": "boundary",
+      "note": "equal boundary"
+    },
+    {
+      "id": "GEW-2",
+      "sub_id": 213,
+      "operation": "GE",
+      "width_bytes": 2,
+      "arguments": [
+        5,
+        4
+      ],
+      "expected": true,
+      "case_kind": "valid",
+      "note": "greater"
+    },
+    {
+      "id": "GEW-3",
+      "sub_id": 213,
+      "operation": "GE",
+      "width_bytes": 2,
+      "arguments": [
+        3,
+        4
+      ],
+      "expected": false,
+      "case_kind": "false",
+      "note": "less"
+    },
+    {
+      "id": "GED-1",
+      "sub_id": 214,
+      "operation": "GE",
+      "width_bytes": 4,
+      "arguments": [
+        4,
+        4
+      ],
+      "expected": true,
+      "case_kind": "boundary",
+      "note": "equal boundary"
+    },
+    {
+      "id": "GED-2",
+      "sub_id": 214,
+      "operation": "GE",
+      "width_bytes": 4,
+      "arguments": [
+        5,
+        4
+      ],
+      "expected": true,
+      "case_kind": "valid",
+      "note": "greater"
+    },
+    {
+      "id": "GED-3",
+      "sub_id": 214,
+      "operation": "GE",
+      "width_bytes": 4,
+      "arguments": [
+        3,
+        4
+      ],
+      "expected": false,
+      "case_kind": "false",
+      "note": "less"
+    },
+    {
+      "id": "LEB-1",
+      "sub_id": 215,
+      "operation": "LE",
+      "width_bytes": 1,
+      "arguments": [
+        4,
+        4
+      ],
+      "expected": true,
+      "case_kind": "boundary",
+      "note": "equal boundary"
+    },
+    {
+      "id": "LEB-2",
+      "sub_id": 215,
+      "operation": "LE",
+      "width_bytes": 1,
+      "arguments": [
+        3,
+        4
+      ],
+      "expected": true,
+      "case_kind": "valid",
+      "note": "less"
+    },
+    {
+      "id": "LEB-3",
+      "sub_id": 215,
+      "operation": "LE",
+      "width_bytes": 1,
+      "arguments": [
+        5,
+        4
+      ],
+      "expected": false,
+      "case_kind": "false",
+      "note": "greater"
+    },
+    {
+      "id": "LEW-1",
+      "sub_id": 216,
+      "operation": "LE",
+      "width_bytes": 2,
+      "arguments": [
+        4,
+        4
+      ],
+      "expected": true,
+      "case_kind": "boundary",
+      "note": "equal boundary"
+    },
+    {
+      "id": "LEW-2",
+      "sub_id": 216,
+      "operation": "LE",
+      "width_bytes": 2,
+      "arguments": [
+        3,
+        4
+      ],
+      "expected": true,
+      "case_kind": "valid",
+      "note": "less"
+    },
+    {
+      "id": "LEW-3",
+      "sub_id": 216,
+      "operation": "LE",
+      "width_bytes": 2,
+      "arguments": [
+        5,
+        4
+      ],
+      "expected": false,
+      "case_kind": "false",
+      "note": "greater"
+    },
+    {
+      "id": "LED-1",
+      "sub_id": 217,
+      "operation": "LE",
+      "width_bytes": 4,
+      "arguments": [
+        4,
+        4
+      ],
+      "expected": true,
+      "case_kind": "boundary",
+      "note": "equal boundary"
+    },
+    {
+      "id": "LED-2",
+      "sub_id": 217,
+      "operation": "LE",
+      "width_bytes": 4,
+      "arguments": [
+        3,
+        4
+      ],
+      "expected": true,
+      "case_kind": "valid",
+      "note": "less"
+    },
+    {
+      "id": "LED-3",
+      "sub_id": 217,
+      "operation": "LE",
+      "width_bytes": 4,
+      "arguments": [
+        5,
+        4
+      ],
+      "expected": false,
+      "case_kind": "false",
+      "note": "greater"
+    },
+    {
+      "id": "RNGB-1",
+      "sub_id": 218,
+      "operation": "RNG",
+      "width_bytes": 1,
+      "arguments": [
+        3,
+        -2,
+        -2
+      ],
+      "expected": true,
+      "case_kind": "boundary",
+      "note": "reversed bounds; lower endpoint"
+    },
+    {
+      "id": "RNGB-2",
+      "sub_id": 218,
+      "operation": "RNG",
+      "width_bytes": 1,
+      "arguments": [
+        3,
+        -2,
+        3
+      ],
+      "expected": true,
+      "case_kind": "boundary",
+      "note": "reversed bounds; upper endpoint"
+    },
+    {
+      "id": "RNGB-3",
+      "sub_id": 218,
+      "operation": "RNG",
+      "width_bytes": 1,
+      "arguments": [
+        3,
+        -2,
+        0
+      ],
+      "expected": true,
+      "case_kind": "valid",
+      "note": "reversed bounds; interior"
+    },
+    {
+      "id": "RNGB-4",
+      "sub_id": 218,
+      "operation": "RNG",
+      "width_bytes": 1,
+      "arguments": [
+        3,
+        -2,
+        4
+      ],
+      "expected": false,
+      "case_kind": "boundary",
+      "note": "reversed bounds; outside upper endpoint"
+    },
+    {
+      "id": "RNGW-1",
+      "sub_id": 219,
+      "operation": "RNG",
+      "width_bytes": 2,
+      "arguments": [
+        3,
+        -2,
+        -2
+      ],
+      "expected": true,
+      "case_kind": "boundary",
+      "note": "reversed bounds; lower endpoint"
+    },
+    {
+      "id": "RNGW-2",
+      "sub_id": 219,
+      "operation": "RNG",
+      "width_bytes": 2,
+      "arguments": [
+        3,
+        -2,
+        3
+      ],
+      "expected": true,
+      "case_kind": "boundary",
+      "note": "reversed bounds; upper endpoint"
+    },
+    {
+      "id": "RNGW-3",
+      "sub_id": 219,
+      "operation": "RNG",
+      "width_bytes": 2,
+      "arguments": [
+        3,
+        -2,
+        0
+      ],
+      "expected": true,
+      "case_kind": "valid",
+      "note": "reversed bounds; interior"
+    },
+    {
+      "id": "RNGW-4",
+      "sub_id": 219,
+      "operation": "RNG",
+      "width_bytes": 2,
+      "arguments": [
+        3,
+        -2,
+        4
+      ],
+      "expected": false,
+      "case_kind": "boundary",
+      "note": "reversed bounds; outside upper endpoint"
+    },
+    {
+      "id": "RNGD-1",
+      "sub_id": 220,
+      "operation": "RNG",
+      "width_bytes": 4,
+      "arguments": [
+        3,
+        -2,
+        -2
+      ],
+      "expected": true,
+      "case_kind": "boundary",
+      "note": "reversed bounds; lower endpoint"
+    },
+    {
+      "id": "RNGD-2",
+      "sub_id": 220,
+      "operation": "RNG",
+      "width_bytes": 4,
+      "arguments": [
+        3,
+        -2,
+        3
+      ],
+      "expected": true,
+      "case_kind": "boundary",
+      "note": "reversed bounds; upper endpoint"
+    },
+    {
+      "id": "RNGD-3",
+      "sub_id": 220,
+      "operation": "RNG",
+      "width_bytes": 4,
+      "arguments": [
+        3,
+        -2,
+        0
+      ],
+      "expected": true,
+      "case_kind": "valid",
+      "note": "reversed bounds; interior"
+    },
+    {
+      "id": "RNGD-4",
+      "sub_id": 220,
+      "operation": "RNG",
+      "width_bytes": 4,
+      "arguments": [
+        3,
+        -2,
+        4
+      ],
+      "expected": false,
+      "case_kind": "boundary",
+      "note": "reversed bounds; outside upper endpoint"
+    }
+  ]
+}

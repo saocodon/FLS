@@ -1,0 +1,209 @@
+{
+  "fixture_id": "CH4-ROTATION-6-26",
+  "manual": "FANUC B-64513EN/01",
+  "sections": [
+    "4.13.1",
+    "4.13.2"
+  ],
+  "pages": [
+    541,
+    544
+  ],
+  "cases": [
+    {
+      "id": "ROT-shortest-reverse",
+      "sub_ids": [
+        6
+      ],
+      "case_kind": "valid",
+      "source": "SUB 1\nRD X0.0\nRD.STK X0.1\nRD.STK X0.2\nRD.STK X0.3\nRD.STK X0.4\nRD.STK X0.5\nSUB 6\n12\nR0\nR1\nR2\nWRT Y0.0\nPOP\nPOP\nPOP\nPOP\nPOP\nSUB 2\nSUB 64",
+      "seed": [
+        [
+          "R",
+          0,
+          2,
+          1
+        ],
+        [
+          "R",
+          1,
+          17,
+          1
+        ]
+      ],
+      "inputs": [
+        0,
+        2,
+        4,
+        5
+      ],
+      "expected": [
+        [
+          "R",
+          2,
+          1,
+          3
+        ],
+        [
+          "Y",
+          0,
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "id": "ROT-equal-distance-error",
+      "sub_ids": [
+        6
+      ],
+      "case_kind": "error",
+      "source": "SUB 1\nRD X0.0\nRD.STK X0.1\nRD.STK X0.2\nRD.STK X0.3\nRD.STK X0.4\nRD.STK X0.5\nSUB 6\n8\nR0\nR1\nR2\nWRT Y0.0\nPOP\nPOP\nPOP\nPOP\nPOP\nSUB 2\nSUB 64",
+      "seed": [
+        [
+          "R",
+          0,
+          1,
+          1
+        ],
+        [
+          "R",
+          1,
+          5,
+          1
+        ]
+      ],
+      "inputs": [
+        0,
+        2,
+        5
+      ],
+      "runtime_error": "bằng nhau"
+    },
+    {
+      "id": "ROTB-short-reverse",
+      "sub_ids": [
+        26
+      ],
+      "case_kind": "boundary",
+      "source": "SUB 1\nRD X0.0\nRD.STK X0.1\nRD.STK X0.2\nRD.STK X0.3\nRD.STK X0.4\nSUB 26\n1\nR0\nR1\nR2\nR10\nWRT Y0.0\nPOP\nPOP\nPOP\nPOP\nSUB 2\nSUB 64",
+      "seed": [
+        [
+          "R",
+          0,
+          8,
+          1
+        ],
+        [
+          "R",
+          1,
+          1,
+          1
+        ],
+        [
+          "R",
+          2,
+          7,
+          1
+        ]
+      ],
+      "inputs": [
+        1,
+        3,
+        4
+      ],
+      "expected": [
+        [
+          "R",
+          10,
+          1,
+          2
+        ],
+        [
+          "Y",
+          0,
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "id": "ROTB-all-widths",
+      "sub_ids": [
+        26
+      ],
+      "case_kind": "valid",
+      "source": "SUB 1\nRD X0.0\nRD.STK X0.1\nRD.STK X0.2\nRD.STK X0.3\nRD.STK X0.4\nSUB 26\n4\nR0\nR4\nR8\nR12\nWRT Y0.0\nPOP\nPOP\nPOP\nPOP\nSUB 2\nSUB 64",
+      "seed": [
+        [
+          "R",
+          0,
+          12,
+          4
+        ],
+        [
+          "R",
+          4,
+          3,
+          4
+        ],
+        [
+          "R",
+          8,
+          11,
+          4
+        ]
+      ],
+      "inputs": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "expected": [
+        [
+          "R",
+          12,
+          4,
+          3
+        ],
+        [
+          "Y",
+          0,
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "id": "ROT-position-at-count-boundary",
+      "sub_ids": [
+        6
+      ],
+      "case_kind": "boundary",
+      "source": "SUB 1\nRD X0.0\nRD.STK X0.1\nRD.STK X0.2\nRD.STK X0.3\nRD.STK X0.4\nRD.STK X0.5\nSUB 6\n12\nR0\nR1\nR2\nWRT Y0.0\nPOP\nPOP\nPOP\nPOP\nPOP\nSUB 2\nSUB 64",
+      "seed": [
+        [
+          "R",
+          0,
+          2,
+          1
+        ],
+        [
+          "R",
+          1,
+          19,
+          1
+        ]
+      ],
+      "inputs": [
+        0,
+        2,
+        4,
+        5
+      ],
+      "runtime_error": "rotor"
+    }
+  ]
+}

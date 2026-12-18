@@ -1,0 +1,2200 @@
+; Large logic demo: 300 rung-equivalent outputs, parallel branches and stack ops.
+; SUB 1 marks the empty first level; SUB 2 ends level 2; SUB 64 ends the program.
+SUB 1
+; Fixed on-delay: input X0.0 starts timer 1; W1 is written to Y20.0.
+RD X0.0
+SUB 24
+1
+800
+WRT Y20.0
+; Fixed off-delay: input X0.1 holds W1 on at Y20.1, then delays turn-off.
+RD X0.1
+SUB 77
+2
+600
+WRT Y20.1
+; Network 001 — grouped OR branch and interlock
+RD X0.0
+OR X11.2
+AND.NOT X3.0
+WRT Y0.0
+; Network 002 — grouped OR branch and interlock
+RD X1.1
+OR X10.0
+AND.NOT X10.4
+RD.STK X23.5
+OR.STK
+WRT Y1.0
+; Network 003 — grouped OR branch and interlock
+RD.NOT X2.2
+AND X17.0
+RD.STK X19.3
+OR.STK
+OR.NOT X2.6
+WRT Y2.0
+; Network 004 — grouped OR branch and interlock
+RD X3.3
+AND.NOT X24.1
+RD.STK X14.5
+AND X29.2
+OR.STK
+AND X22.7
+WRT Y3.0
+; Network 005 — grouped OR branch and interlock
+RD X4.4
+OR X31.1
+AND.NOT X13.7
+RD.STK X6.6
+OR.STK
+WRT Y4.0
+; Network 006 — grouped OR branch and interlock
+RD.NOT X5.5
+AND X0.1
+RD.STK X22.6
+OR.STK
+OR.NOT X23.7
+WRT Y5.0
+; Network 007 — grouped OR branch and interlock
+RD X6.6
+AND.NOT X7.2
+RD.STK X17.0
+AND X12.3
+OR.STK
+AND X25.2
+WRT Y6.0
+; Network 008 — grouped OR branch and interlock
+RD X7.7
+OR X14.2
+AND.NOT X16.2
+RD.STK X27.7
+OR.STK
+WRT Y7.0
+; Network 009 — grouped OR branch and interlock
+RD.NOT X8.0
+AND X21.2
+RD.STK X25.1
+OR.STK
+OR.NOT X6.0
+WRT Y8.0
+; Network 010 — grouped OR branch and interlock
+RD X9.1
+AND.NOT X28.3
+RD.STK X20.3
+AND X33.4
+OR.STK
+AND X28.5
+WRT Y9.0
+; Network 011 — grouped OR branch and interlock
+RD X10.2
+OR X35.3
+AND.NOT X19.5
+RD.STK X10.0
+OR.STK
+WRT Y10.0
+; Network 012 — grouped OR branch and interlock
+RD.NOT X11.3
+AND X4.3
+RD.STK X28.4
+OR.STK
+OR.NOT X27.1
+WRT Y11.0
+; Network 013 — grouped OR branch and interlock
+RD X12.4
+AND.NOT X11.4
+RD.STK X23.6
+AND X16.5
+OR.STK
+AND X31.0
+WRT Y12.0
+; Network 014 — grouped OR branch and interlock
+RD X13.5
+OR X18.4
+AND.NOT X22.0
+RD.STK X31.1
+OR.STK
+WRT Y13.0
+; Network 015 — grouped OR branch and interlock
+RD.NOT X14.6
+AND X25.4
+RD.STK X31.7
+OR.STK
+OR.NOT X10.2
+WRT Y14.0
+; Network 016 — grouped OR branch and interlock
+RD X15.7
+AND.NOT X32.5
+RD.STK X26.1
+AND X37.6
+OR.STK
+AND X34.3
+WRT Y15.0
+; Network 017 — grouped OR branch and interlock
+RD X16.0
+OR X1.5
+AND.NOT X25.3
+RD.STK X14.2
+OR.STK
+WRT Y16.0
+; Network 018 — grouped OR branch and interlock
+RD.NOT X17.1
+AND X8.5
+RD.STK X34.2
+OR.STK
+OR.NOT X31.3
+WRT Y17.0
+; Network 019 — grouped OR branch and interlock
+RD X18.2
+AND.NOT X15.6
+RD.STK X29.4
+AND X20.7
+OR.STK
+AND X37.6
+WRT Y18.0
+; Network 020 — grouped OR branch and interlock
+RD X19.3
+OR X22.6
+AND.NOT X28.6
+RD.STK X35.3
+OR.STK
+WRT Y19.0
+; Network 021 — grouped OR branch and interlock
+RD.NOT X20.4
+AND X29.6
+RD.STK X37.5
+OR.STK
+OR.NOT X14.4
+WRT Y0.1
+; Network 022 — grouped OR branch and interlock
+RD X21.5
+AND.NOT X36.7
+RD.STK X32.7
+AND X3.0
+OR.STK
+AND X2.1
+WRT Y1.1
+; Network 023 — grouped OR branch and interlock
+RD X22.6
+OR X5.7
+AND.NOT X31.1
+RD.STK X18.4
+OR.STK
+WRT Y2.1
+; Network 024 — grouped OR branch and interlock
+RD.NOT X23.7
+AND X12.7
+RD.STK X2.0
+OR.STK
+OR.NOT X35.5
+WRT Y3.1
+; Network 025 — grouped OR branch and interlock
+RD X24.0
+AND.NOT X19.0
+RD.STK X35.2
+AND X24.1
+OR.STK
+AND X5.4
+WRT Y4.1
+; Network 026 — grouped OR branch and interlock
+RD X25.1
+OR X26.0
+AND.NOT X34.4
+RD.STK X1.5
+OR.STK
+WRT Y5.1
+; Network 027 — grouped OR branch and interlock
+RD.NOT X26.2
+AND X33.0
+RD.STK X5.3
+OR.STK
+OR.NOT X18.6
+WRT Y6.1
+; Network 028 — grouped OR branch and interlock
+RD X27.3
+AND.NOT X2.1
+RD.STK X0.5
+AND X7.2
+OR.STK
+AND X8.7
+WRT Y7.1
+; Network 029 — grouped OR branch and interlock
+RD X28.4
+OR X9.1
+AND.NOT X37.7
+RD.STK X22.6
+OR.STK
+WRT Y8.1
+; Network 030 — grouped OR branch and interlock
+RD.NOT X29.5
+AND X16.1
+RD.STK X8.6
+OR.STK
+OR.NOT X1.7
+WRT Y9.1
+; Network 031 — grouped OR branch and interlock
+RD X30.6
+AND.NOT X23.2
+RD.STK X3.0
+AND X28.3
+OR.STK
+AND X11.2
+WRT Y10.1
+; Network 032 — grouped OR branch and interlock
+RD X31.7
+OR X30.2
+AND.NOT X2.2
+RD.STK X5.7
+OR.STK
+WRT Y11.1
+; Network 033 — grouped OR branch and interlock
+RD.NOT X32.0
+AND X37.2
+RD.STK X11.1
+OR.STK
+OR.NOT X22.0
+WRT Y12.1
+; Network 034 — grouped OR branch and interlock
+RD X33.1
+AND.NOT X6.3
+RD.STK X6.3
+AND X11.4
+OR.STK
+AND X14.5
+WRT Y13.1
+; Network 035 — grouped OR branch and interlock
+RD X34.2
+OR X13.3
+AND.NOT X5.5
+RD.STK X26.0
+OR.STK
+WRT Y14.1
+; Network 036 — grouped OR branch and interlock
+RD.NOT X35.3
+AND X20.3
+RD.STK X14.4
+OR.STK
+OR.NOT X5.1
+WRT Y15.1
+; Network 037 — grouped OR branch and interlock
+RD X36.4
+AND.NOT X27.4
+RD.STK X9.6
+AND X32.5
+OR.STK
+AND X17.0
+WRT Y16.1
+; Network 038 — grouped OR branch and interlock
+RD X37.5
+OR X34.4
+AND.NOT X8.0
+RD.STK X9.1
+OR.STK
+WRT Y17.1
+; Network 039 — grouped OR branch and interlock
+RD.NOT X0.6
+AND X3.4
+RD.STK X17.7
+OR.STK
+OR.NOT X26.2
+WRT Y18.1
+; Network 040 — grouped OR branch and interlock
+RD X1.7
+AND.NOT X10.5
+RD.STK X12.1
+AND X15.6
+OR.STK
+AND X20.3
+WRT Y19.1
+; Network 041 — grouped OR branch and interlock
+RD X2.0
+OR X17.5
+AND.NOT X11.3
+RD.STK X30.2
+OR.STK
+WRT Y0.2
+; Network 042 — grouped OR branch and interlock
+RD.NOT X3.1
+AND X24.5
+RD.STK X20.2
+OR.STK
+OR.NOT X9.3
+WRT Y1.2
+; Network 043 — grouped OR branch and interlock
+RD X4.2
+AND.NOT X31.6
+RD.STK X15.4
+AND X36.7
+OR.STK
+AND X23.6
+WRT Y2.2
+; Network 044 — grouped OR branch and interlock
+RD X5.3
+OR X0.6
+AND.NOT X14.6
+RD.STK X13.3
+OR.STK
+WRT Y3.2
+; Network 045 — grouped OR branch and interlock
+RD.NOT X6.4
+AND X7.6
+RD.STK X23.5
+OR.STK
+OR.NOT X30.4
+WRT Y4.2
+; Network 046 — grouped OR branch and interlock
+RD X7.5
+AND.NOT X14.7
+RD.STK X18.7
+AND X19.0
+OR.STK
+AND X26.1
+WRT Y5.2
+; Network 047 — grouped OR branch and interlock
+RD X8.6
+OR X21.7
+AND.NOT X17.1
+RD.STK X34.4
+OR.STK
+WRT Y6.2
+; Network 048 — grouped OR branch and interlock
+RD.NOT X9.7
+AND X28.7
+RD.STK X26.0
+OR.STK
+OR.NOT X13.5
+WRT Y7.2
+; Network 049 — grouped OR branch and interlock
+RD X10.0
+AND.NOT X35.0
+RD.STK X21.2
+AND X2.1
+OR.STK
+AND X29.4
+WRT Y8.2
+; Network 050 — grouped OR branch and interlock
+RD X11.1
+OR X4.0
+AND.NOT X20.4
+RD.STK X17.5
+OR.STK
+WRT Y9.2
+; Network 051 — grouped OR branch and interlock
+RD.NOT X12.2
+AND X11.0
+RD.STK X29.3
+OR.STK
+OR.NOT X34.6
+WRT Y10.2
+; Network 052 — grouped OR branch and interlock
+RD X13.3
+AND.NOT X18.1
+RD.STK X24.5
+AND X23.2
+OR.STK
+AND X32.7
+WRT Y11.2
+; Network 053 — grouped OR branch and interlock
+RD X14.4
+OR X25.1
+AND.NOT X23.7
+RD.STK X0.6
+OR.STK
+WRT Y12.2
+; Network 054 — grouped OR branch and interlock
+RD.NOT X15.5
+AND X32.1
+RD.STK X32.6
+OR.STK
+OR.NOT X17.7
+WRT Y13.2
+; Network 055 — grouped OR branch and interlock
+RD X16.6
+AND.NOT X1.2
+RD.STK X27.0
+AND X6.3
+OR.STK
+AND X35.2
+WRT Y14.2
+; Network 056 — grouped OR branch and interlock
+RD X17.7
+OR X8.2
+AND.NOT X26.2
+RD.STK X21.7
+OR.STK
+WRT Y15.2
+; Network 057 — grouped OR branch and interlock
+RD.NOT X18.0
+AND X15.2
+RD.STK X35.1
+OR.STK
+OR.NOT X0.0
+WRT Y16.2
+; Network 058 — grouped OR branch and interlock
+RD X19.1
+AND.NOT X22.3
+RD.STK X30.3
+AND X27.4
+OR.STK
+AND X0.5
+WRT Y17.2
+; Network 059 — grouped OR branch and interlock
+RD X20.2
+OR X29.3
+AND.NOT X29.5
+RD.STK X4.0
+OR.STK
+WRT Y18.2
+; Network 060 — grouped OR branch and interlock
+RD.NOT X21.3
+AND X36.3
+RD.STK X0.4
+OR.STK
+OR.NOT X21.1
+WRT Y19.2
+; Network 061 — grouped OR branch and interlock
+RD X22.4
+AND.NOT X5.4
+RD.STK X33.6
+AND X10.5
+OR.STK
+AND X3.0
+WRT Y0.3
+; Network 062 — grouped OR branch and interlock
+RD X23.5
+OR X12.4
+AND.NOT X32.0
+RD.STK X25.1
+OR.STK
+WRT Y1.3
+; Network 063 — grouped OR branch and interlock
+RD.NOT X24.6
+AND X19.4
+RD.STK X3.7
+OR.STK
+OR.NOT X4.2
+WRT Y2.3
+; Network 064 — grouped OR branch and interlock
+RD X25.7
+AND.NOT X26.5
+RD.STK X36.1
+AND X31.6
+OR.STK
+AND X6.3
+WRT Y3.3
+; Network 065 — grouped OR branch and interlock
+RD X26.0
+OR X33.5
+AND.NOT X35.3
+RD.STK X8.2
+OR.STK
+WRT Y4.3
+; Network 066 — grouped OR branch and interlock
+RD.NOT X27.1
+AND X2.5
+RD.STK X6.2
+OR.STK
+OR.NOT X25.3
+WRT Y5.3
+; Network 067 — grouped OR branch and interlock
+RD X28.2
+AND.NOT X9.6
+RD.STK X1.4
+AND X14.7
+OR.STK
+AND X9.6
+WRT Y6.3
+; Network 068 — grouped OR branch and interlock
+RD X29.3
+OR X16.6
+AND.NOT X0.6
+RD.STK X29.3
+OR.STK
+WRT Y7.3
+; Network 069 — grouped OR branch and interlock
+RD.NOT X30.4
+AND X23.6
+RD.STK X9.5
+OR.STK
+OR.NOT X8.4
+WRT Y8.3
+; Network 070 — grouped OR branch and interlock
+RD X31.5
+AND.NOT X30.7
+RD.STK X4.7
+AND X35.0
+OR.STK
+AND X12.1
+WRT Y9.3
+; Network 071 — grouped OR branch and interlock
+RD X32.6
+OR X37.7
+AND.NOT X3.1
+RD.STK X12.4
+OR.STK
+WRT Y10.3
+; Network 072 — grouped OR branch and interlock
+RD.NOT X33.7
+AND X6.7
+RD.STK X12.0
+OR.STK
+OR.NOT X29.5
+WRT Y11.3
+; Network 073 — grouped OR branch and interlock
+RD X34.0
+AND.NOT X13.0
+RD.STK X7.2
+AND X18.1
+OR.STK
+AND X15.4
+WRT Y12.3
+; Network 074 — grouped OR branch and interlock
+RD X35.1
+OR X20.0
+AND.NOT X6.4
+RD.STK X33.5
+OR.STK
+WRT Y13.3
+; Network 075 — grouped OR branch and interlock
+RD.NOT X36.2
+AND X27.0
+RD.STK X15.3
+OR.STK
+OR.NOT X12.6
+WRT Y14.3
+; Network 076 — grouped OR branch and interlock
+RD X37.3
+AND.NOT X34.1
+RD.STK X10.5
+AND X1.2
+OR.STK
+AND X18.7
+WRT Y15.3
+; Network 077 — grouped OR branch and interlock
+RD X0.4
+OR X3.1
+AND.NOT X9.7
+RD.STK X16.6
+OR.STK
+WRT Y16.3
+; Network 078 — grouped OR branch and interlock
+RD.NOT X1.5
+AND X10.1
+RD.STK X18.6
+OR.STK
+OR.NOT X33.7
+WRT Y17.3
+; Network 079 — grouped OR branch and interlock
+RD X2.6
+AND.NOT X17.2
+RD.STK X13.0
+AND X22.3
+OR.STK
+AND X21.2
+WRT Y18.3
+; Network 080 — grouped OR branch and interlock
+RD X3.7
+OR X24.2
+AND.NOT X12.2
+RD.STK X37.7
+OR.STK
+WRT Y19.3
+; Network 081 — grouped OR branch and interlock
+RD.NOT X4.0
+AND X31.2
+RD.STK X21.1
+OR.STK
+OR.NOT X16.0
+WRT Y0.4
+; Network 082 — grouped OR branch and interlock
+RD X5.1
+AND.NOT X0.3
+RD.STK X16.3
+AND X5.4
+OR.STK
+AND X24.5
+WRT Y1.4
+; Network 083 — grouped OR branch and interlock
+RD X6.2
+OR X7.3
+AND.NOT X15.5
+RD.STK X20.0
+OR.STK
+WRT Y2.4
+; Network 084 — grouped OR branch and interlock
+RD.NOT X7.3
+AND X14.3
+RD.STK X24.4
+OR.STK
+OR.NOT X37.1
+WRT Y3.4
+; Network 085 — grouped OR branch and interlock
+RD X8.4
+AND.NOT X21.4
+RD.STK X19.6
+AND X26.5
+OR.STK
+AND X27.0
+WRT Y4.4
+; Network 086 — grouped OR branch and interlock
+RD X9.5
+OR X28.4
+AND.NOT X18.0
+RD.STK X3.1
+OR.STK
+WRT Y5.4
+; Network 087 — grouped OR branch and interlock
+RD.NOT X10.6
+AND X35.4
+RD.STK X27.7
+OR.STK
+OR.NOT X20.2
+WRT Y6.4
+; Network 088 — grouped OR branch and interlock
+RD X11.7
+AND.NOT X4.5
+RD.STK X22.1
+AND X9.6
+OR.STK
+AND X30.3
+WRT Y7.4
+; Network 089 — grouped OR branch and interlock
+RD X12.0
+OR X11.5
+AND.NOT X21.3
+RD.STK X24.2
+OR.STK
+WRT Y8.4
+; Network 090 — grouped OR branch and interlock
+RD.NOT X13.1
+AND X18.5
+RD.STK X30.2
+OR.STK
+OR.NOT X3.3
+WRT Y9.4
+; Network 091 — grouped OR branch and interlock
+RD X14.2
+AND.NOT X25.6
+RD.STK X25.4
+AND X30.7
+OR.STK
+AND X33.6
+WRT Y10.4
+; Network 092 — grouped OR branch and interlock
+RD X15.3
+OR X32.6
+AND.NOT X24.6
+RD.STK X7.3
+OR.STK
+WRT Y11.4
+; Network 093 — grouped OR branch and interlock
+RD.NOT X16.4
+AND X1.6
+RD.STK X33.5
+OR.STK
+OR.NOT X24.4
+WRT Y12.4
+; Network 094 — grouped OR branch and interlock
+RD X17.5
+AND.NOT X8.7
+RD.STK X28.7
+AND X13.0
+OR.STK
+AND X36.1
+WRT Y13.4
+; Network 095 — grouped OR branch and interlock
+RD X18.6
+OR X15.7
+AND.NOT X27.1
+RD.STK X28.4
+OR.STK
+WRT Y14.4
+; Network 096 — grouped OR branch and interlock
+RD.NOT X19.7
+AND X22.7
+RD.STK X36.0
+OR.STK
+OR.NOT X7.5
+WRT Y15.4
+; Network 097 — grouped OR branch and interlock
+RD X20.0
+AND.NOT X29.0
+RD.STK X31.2
+AND X34.1
+OR.STK
+AND X1.4
+WRT Y16.4
+; Network 098 — grouped OR branch and interlock
+RD X21.1
+OR X36.0
+AND.NOT X30.4
+RD.STK X11.5
+OR.STK
+WRT Y17.4
+; Network 099 — grouped OR branch and interlock
+RD.NOT X22.2
+AND X5.0
+RD.STK X1.3
+OR.STK
+OR.NOT X28.6
+WRT Y18.4
+; Network 100 — grouped OR branch and interlock
+RD X23.3
+AND.NOT X12.1
+RD.STK X34.5
+AND X17.2
+OR.STK
+AND X4.7
+WRT Y19.4
+; Network 101 — grouped OR branch and interlock
+RD X24.4
+OR X19.1
+AND.NOT X33.7
+RD.STK X32.6
+OR.STK
+WRT Y0.5
+; Network 102 — grouped OR branch and interlock
+RD.NOT X25.5
+AND X26.1
+RD.STK X4.6
+OR.STK
+OR.NOT X11.7
+WRT Y1.5
+; Network 103 — grouped OR branch and interlock
+RD X26.6
+AND.NOT X33.2
+RD.STK X37.0
+AND X0.3
+OR.STK
+AND X7.2
+WRT Y2.5
+; Network 104 — grouped OR branch and interlock
+RD X27.7
+OR X2.2
+AND.NOT X36.2
+RD.STK X15.7
+OR.STK
+WRT Y3.5
+; Network 105 — grouped OR branch and interlock
+RD.NOT X28.0
+AND X9.2
+RD.STK X7.1
+OR.STK
+OR.NOT X32.0
+WRT Y4.5
+; Network 106 — grouped OR branch and interlock
+RD X29.1
+AND.NOT X16.3
+RD.STK X2.3
+AND X21.4
+OR.STK
+AND X10.5
+WRT Y5.5
+; Network 107 — grouped OR branch and interlock
+RD X30.2
+OR X23.3
+AND.NOT X1.5
+RD.STK X36.0
+OR.STK
+WRT Y6.5
+; Network 108 — grouped OR branch and interlock
+RD.NOT X31.3
+AND X30.3
+RD.STK X10.4
+OR.STK
+OR.NOT X15.1
+WRT Y7.5
+; Network 109 — grouped OR branch and interlock
+RD X32.4
+AND.NOT X37.4
+RD.STK X5.6
+AND X4.5
+OR.STK
+AND X13.0
+WRT Y8.5
+; Network 110 — grouped OR branch and interlock
+RD X33.5
+OR X6.4
+AND.NOT X4.0
+RD.STK X19.1
+OR.STK
+WRT Y9.5
+; Network 111 — grouped OR branch and interlock
+RD.NOT X34.6
+AND X13.4
+RD.STK X13.7
+OR.STK
+OR.NOT X36.2
+WRT Y10.5
+; Network 112 — grouped OR branch and interlock
+RD X35.7
+AND.NOT X20.5
+RD.STK X8.1
+AND X25.6
+OR.STK
+AND X16.3
+WRT Y11.5
+; Network 113 — grouped OR branch and interlock
+RD X36.0
+OR X27.5
+AND.NOT X7.3
+RD.STK X2.2
+OR.STK
+WRT Y12.5
+; Network 114 — grouped OR branch and interlock
+RD.NOT X37.1
+AND X34.5
+RD.STK X16.2
+OR.STK
+OR.NOT X19.3
+WRT Y13.5
+; Network 115 — grouped OR branch and interlock
+RD X0.2
+AND.NOT X3.6
+RD.STK X11.4
+AND X8.7
+OR.STK
+AND X19.6
+WRT Y14.5
+; Network 116 — grouped OR branch and interlock
+RD X1.3
+OR X10.6
+AND.NOT X10.6
+RD.STK X23.3
+OR.STK
+WRT Y15.5
+; Network 117 — grouped OR branch and interlock
+RD.NOT X2.4
+AND X17.6
+RD.STK X19.5
+OR.STK
+OR.NOT X2.4
+WRT Y16.5
+; Network 118 — grouped OR branch and interlock
+RD X3.5
+AND.NOT X24.7
+RD.STK X14.7
+AND X29.0
+OR.STK
+AND X22.1
+WRT Y17.5
+; Network 119 — grouped OR branch and interlock
+RD X4.6
+OR X31.7
+AND.NOT X13.1
+RD.STK X6.4
+OR.STK
+WRT Y18.5
+; Network 120 — grouped OR branch and interlock
+RD.NOT X5.7
+AND X0.7
+RD.STK X22.0
+OR.STK
+OR.NOT X23.5
+WRT Y19.5
+; Network 121 — grouped OR branch and interlock
+RD X6.0
+AND.NOT X7.0
+RD.STK X17.2
+AND X12.1
+OR.STK
+AND X25.4
+WRT Y0.6
+; Network 122 — grouped OR branch and interlock
+RD X7.1
+OR X14.0
+AND.NOT X16.4
+RD.STK X27.5
+OR.STK
+WRT Y1.6
+; Network 123 — grouped OR branch and interlock
+RD.NOT X8.2
+AND X21.0
+RD.STK X25.3
+OR.STK
+OR.NOT X6.6
+WRT Y2.6
+; Network 124 — grouped OR branch and interlock
+RD X9.3
+AND.NOT X28.1
+RD.STK X20.5
+AND X33.2
+OR.STK
+AND X28.7
+WRT Y3.6
+; Network 125 — grouped OR branch and interlock
+RD X10.4
+OR X35.1
+AND.NOT X19.7
+RD.STK X10.6
+OR.STK
+WRT Y4.6
+; Network 126 — grouped OR branch and interlock
+RD.NOT X11.5
+AND X4.1
+RD.STK X28.6
+OR.STK
+OR.NOT X27.7
+WRT Y5.6
+; Network 127 — grouped OR branch and interlock
+RD X12.6
+AND.NOT X11.2
+RD.STK X23.0
+AND X16.3
+OR.STK
+AND X31.2
+WRT Y6.6
+; Network 128 — grouped OR branch and interlock
+RD X13.7
+OR X18.2
+AND.NOT X22.2
+RD.STK X31.7
+OR.STK
+WRT Y7.6
+; Network 129 — grouped OR branch and interlock
+RD.NOT X14.0
+AND X25.2
+RD.STK X31.1
+OR.STK
+OR.NOT X10.0
+WRT Y8.6
+; Network 130 — grouped OR branch and interlock
+RD X15.1
+AND.NOT X32.3
+RD.STK X26.3
+AND X37.4
+OR.STK
+AND X34.5
+WRT Y9.6
+; Network 131 — grouped OR branch and interlock
+RD X16.2
+OR X1.3
+AND.NOT X25.5
+RD.STK X14.0
+OR.STK
+WRT Y10.6
+; Network 132 — grouped OR branch and interlock
+RD.NOT X17.3
+AND X8.3
+RD.STK X34.4
+OR.STK
+OR.NOT X31.1
+WRT Y11.6
+; Network 133 — grouped OR branch and interlock
+RD X18.4
+AND.NOT X15.4
+RD.STK X29.6
+AND X20.5
+OR.STK
+AND X37.0
+WRT Y12.6
+; Network 134 — grouped OR branch and interlock
+RD X19.5
+OR X22.4
+AND.NOT X28.0
+RD.STK X35.1
+OR.STK
+WRT Y13.6
+; Network 135 — grouped OR branch and interlock
+RD.NOT X20.6
+AND X29.4
+RD.STK X37.7
+OR.STK
+OR.NOT X14.2
+WRT Y14.6
+; Network 136 — grouped OR branch and interlock
+RD X21.7
+AND.NOT X36.5
+RD.STK X32.1
+AND X3.6
+OR.STK
+AND X2.3
+WRT Y15.6
+; Network 137 — grouped OR branch and interlock
+RD X22.0
+OR X5.5
+AND.NOT X31.3
+RD.STK X18.2
+OR.STK
+WRT Y16.6
+; Network 138 — grouped OR branch and interlock
+RD.NOT X23.1
+AND X12.5
+RD.STK X2.2
+OR.STK
+OR.NOT X35.3
+WRT Y17.6
+; Network 139 — grouped OR branch and interlock
+RD X24.2
+AND.NOT X19.6
+RD.STK X35.4
+AND X24.7
+OR.STK
+AND X5.6
+WRT Y18.6
+; Network 140 — grouped OR branch and interlock
+RD X25.3
+OR X26.6
+AND.NOT X34.6
+RD.STK X1.3
+OR.STK
+WRT Y19.6
+; Network 141 — grouped OR branch and interlock
+RD.NOT X26.4
+AND X33.6
+RD.STK X5.5
+OR.STK
+OR.NOT X18.4
+WRT Y0.7
+; Network 142 — grouped OR branch and interlock
+RD X27.5
+AND.NOT X2.7
+RD.STK X0.7
+AND X7.0
+OR.STK
+AND X8.1
+WRT Y1.7
+; Network 143 — grouped OR branch and interlock
+RD X28.6
+OR X9.7
+AND.NOT X37.1
+RD.STK X22.4
+OR.STK
+WRT Y2.7
+; Network 144 — grouped OR branch and interlock
+RD.NOT X29.7
+AND X16.7
+RD.STK X8.0
+OR.STK
+OR.NOT X1.5
+WRT Y3.7
+; Network 145 — grouped OR branch and interlock
+RD X30.0
+AND.NOT X23.0
+RD.STK X3.2
+AND X28.1
+OR.STK
+AND X11.4
+WRT Y4.7
+; Network 146 — grouped OR branch and interlock
+RD X31.1
+OR X30.0
+AND.NOT X2.4
+RD.STK X5.5
+OR.STK
+WRT Y5.7
+; Network 147 — grouped OR branch and interlock
+RD.NOT X32.2
+AND X37.0
+RD.STK X11.3
+OR.STK
+OR.NOT X22.6
+WRT Y6.7
+; Network 148 — grouped OR branch and interlock
+RD X33.3
+AND.NOT X6.1
+RD.STK X6.5
+AND X11.2
+OR.STK
+AND X14.7
+WRT Y7.7
+; Network 149 — grouped OR branch and interlock
+RD X34.4
+OR X13.1
+AND.NOT X5.7
+RD.STK X26.6
+OR.STK
+WRT Y8.7
+; Network 150 — grouped OR branch and interlock
+RD.NOT X35.5
+AND X20.1
+RD.STK X14.6
+OR.STK
+OR.NOT X5.7
+WRT Y9.7
+; Network 151 — grouped OR branch and interlock
+RD X36.6
+AND.NOT X27.2
+RD.STK X9.0
+AND X32.3
+OR.STK
+AND X17.2
+WRT Y10.7
+; Network 152 — grouped OR branch and interlock
+RD X37.7
+OR X34.2
+AND.NOT X8.2
+RD.STK X9.7
+OR.STK
+WRT Y11.7
+; Network 153 — grouped OR branch and interlock
+RD.NOT X0.0
+AND X3.2
+RD.STK X17.1
+OR.STK
+OR.NOT X26.0
+WRT Y12.7
+; Network 154 — grouped OR branch and interlock
+RD X1.1
+AND.NOT X10.3
+RD.STK X12.3
+AND X15.4
+OR.STK
+AND X20.5
+WRT Y13.7
+; Network 155 — grouped OR branch and interlock
+RD X2.2
+OR X17.3
+AND.NOT X11.5
+RD.STK X30.0
+OR.STK
+WRT Y14.7
+; Network 156 — grouped OR branch and interlock
+RD.NOT X3.3
+AND X24.3
+RD.STK X20.4
+OR.STK
+OR.NOT X9.1
+WRT Y15.7
+; Network 157 — grouped OR branch and interlock
+RD X4.4
+AND.NOT X31.4
+RD.STK X15.6
+AND X36.5
+OR.STK
+AND X23.0
+WRT Y16.7
+; Network 158 — grouped OR branch and interlock
+RD X5.5
+OR X0.4
+AND.NOT X14.0
+RD.STK X13.1
+OR.STK
+WRT Y17.7
+; Network 159 — grouped OR branch and interlock
+RD.NOT X6.6
+AND X7.4
+RD.STK X23.7
+OR.STK
+OR.NOT X30.2
+WRT Y18.7
+; Network 160 — grouped OR branch and interlock
+RD X7.7
+AND.NOT X14.5
+RD.STK X18.1
+AND X19.6
+OR.STK
+AND X26.3
+WRT Y19.7
+; Network 161 — grouped OR branch and interlock
+RD X8.0
+OR X21.5
+AND.NOT X17.3
+RD.STK X34.2
+OR.STK
+WRT Y0.0
+; Network 162 — grouped OR branch and interlock
+RD.NOT X9.1
+AND X28.5
+RD.STK X26.2
+OR.STK
+OR.NOT X13.3
+WRT Y1.0
+; Network 163 — grouped OR branch and interlock
+RD X10.2
+AND.NOT X35.6
+RD.STK X21.4
+AND X2.7
+OR.STK
+AND X29.6
+WRT Y2.0
+; Network 164 — grouped OR branch and interlock
+RD X11.3
+OR X4.6
+AND.NOT X20.6
+RD.STK X17.3
+OR.STK
+WRT Y3.0
+; Network 165 — grouped OR branch and interlock
+RD.NOT X12.4
+AND X11.6
+RD.STK X29.5
+OR.STK
+OR.NOT X34.4
+WRT Y4.0
+; Network 166 — grouped OR branch and interlock
+RD X13.5
+AND.NOT X18.7
+RD.STK X24.7
+AND X23.0
+OR.STK
+AND X32.1
+WRT Y5.0
+; Network 167 — grouped OR branch and interlock
+RD X14.6
+OR X25.7
+AND.NOT X23.1
+RD.STK X0.4
+OR.STK
+WRT Y6.0
+; Network 168 — grouped OR branch and interlock
+RD.NOT X15.7
+AND X32.7
+RD.STK X32.0
+OR.STK
+OR.NOT X17.5
+WRT Y7.0
+; Network 169 — grouped OR branch and interlock
+RD X16.0
+AND.NOT X1.0
+RD.STK X27.2
+AND X6.1
+OR.STK
+AND X35.4
+WRT Y8.0
+; Network 170 — grouped OR branch and interlock
+RD X17.1
+OR X8.0
+AND.NOT X26.4
+RD.STK X21.5
+OR.STK
+WRT Y9.0
+; Network 171 — grouped OR branch and interlock
+RD.NOT X18.2
+AND X15.0
+RD.STK X35.3
+OR.STK
+OR.NOT X0.6
+WRT Y10.0
+; Network 172 — grouped OR branch and interlock
+RD X19.3
+AND.NOT X22.1
+RD.STK X30.5
+AND X27.2
+OR.STK
+AND X0.7
+WRT Y11.0
+; Network 173 — grouped OR branch and interlock
+RD X20.4
+OR X29.1
+AND.NOT X29.7
+RD.STK X4.6
+OR.STK
+WRT Y12.0
+; Network 174 — grouped OR branch and interlock
+RD.NOT X21.5
+AND X36.1
+RD.STK X0.6
+OR.STK
+OR.NOT X21.7
+WRT Y13.0
+; Network 175 — grouped OR branch and interlock
+RD X22.6
+AND.NOT X5.2
+RD.STK X33.0
+AND X10.3
+OR.STK
+AND X3.2
+WRT Y14.0
+; Network 176 — grouped OR branch and interlock
+RD X23.7
+OR X12.2
+AND.NOT X32.2
+RD.STK X25.7
+OR.STK
+WRT Y15.0
+; Network 177 — grouped OR branch and interlock
+RD.NOT X24.0
+AND X19.2
+RD.STK X3.1
+OR.STK
+OR.NOT X4.0
+WRT Y16.0
+; Network 178 — grouped OR branch and interlock
+RD X25.1
+AND.NOT X26.3
+RD.STK X36.3
+AND X31.4
+OR.STK
+AND X6.5
+WRT Y17.0
+; Network 179 — grouped OR branch and interlock
+RD X26.2
+OR X33.3
+AND.NOT X35.5
+RD.STK X8.0
+OR.STK
+WRT Y18.0
+; Network 180 — grouped OR branch and interlock
+RD.NOT X27.3
+AND X2.3
+RD.STK X6.4
+OR.STK
+OR.NOT X25.1
+WRT Y19.0
+; Network 181 — grouped OR branch and interlock
+RD X28.4
+AND.NOT X9.4
+RD.STK X1.6
+AND X14.5
+OR.STK
+AND X9.0
+WRT Y0.1
+; Network 182 — grouped OR branch and interlock
+RD X29.5
+OR X16.4
+AND.NOT X0.0
+RD.STK X29.1
+OR.STK
+WRT Y1.1
+; Network 183 — grouped OR branch and interlock
+RD.NOT X30.6
+AND X23.4
+RD.STK X9.7
+OR.STK
+OR.NOT X8.2
+WRT Y2.1
+; Network 184 — grouped OR branch and interlock
+RD X31.7
+AND.NOT X30.5
+RD.STK X4.1
+AND X35.6
+OR.STK
+AND X12.3
+WRT Y3.1
+; Network 185 — grouped OR branch and interlock
+RD X32.0
+OR X37.5
+AND.NOT X3.3
+RD.STK X12.2
+OR.STK
+WRT Y4.1
+; Network 186 — grouped OR branch and interlock
+RD.NOT X33.1
+AND X6.5
+RD.STK X12.2
+OR.STK
+OR.NOT X29.3
+WRT Y5.1
+; Network 187 — grouped OR branch and interlock
+RD X34.2
+AND.NOT X13.6
+RD.STK X7.4
+AND X18.7
+OR.STK
+AND X15.6
+WRT Y6.1
+; Network 188 — grouped OR branch and interlock
+RD X35.3
+OR X20.6
+AND.NOT X6.6
+RD.STK X33.3
+OR.STK
+WRT Y7.1
+; Network 189 — grouped OR branch and interlock
+RD.NOT X36.4
+AND X27.6
+RD.STK X15.5
+OR.STK
+OR.NOT X12.4
+WRT Y8.1
+; Network 190 — grouped OR branch and interlock
+RD X37.5
+AND.NOT X34.7
+RD.STK X10.7
+AND X1.0
+OR.STK
+AND X18.1
+WRT Y9.1
+; Network 191 — grouped OR branch and interlock
+RD X0.6
+OR X3.7
+AND.NOT X9.1
+RD.STK X16.4
+OR.STK
+WRT Y10.1
+; Network 192 — grouped OR branch and interlock
+RD.NOT X1.7
+AND X10.7
+RD.STK X18.0
+OR.STK
+OR.NOT X33.5
+WRT Y11.1
+; Network 193 — grouped OR branch and interlock
+RD X2.0
+AND.NOT X17.0
+RD.STK X13.2
+AND X22.1
+OR.STK
+AND X21.4
+WRT Y12.1
+; Network 194 — grouped OR branch and interlock
+RD X3.1
+OR X24.0
+AND.NOT X12.4
+RD.STK X37.5
+OR.STK
+WRT Y13.1
+; Network 195 — grouped OR branch and interlock
+RD.NOT X4.2
+AND X31.0
+RD.STK X21.3
+OR.STK
+OR.NOT X16.6
+WRT Y14.1
+; Network 196 — grouped OR branch and interlock
+RD X5.3
+AND.NOT X0.1
+RD.STK X16.5
+AND X5.2
+OR.STK
+AND X24.7
+WRT Y15.1
+; Network 197 — grouped OR branch and interlock
+RD X6.4
+OR X7.1
+AND.NOT X15.7
+RD.STK X20.6
+OR.STK
+WRT Y16.1
+; Network 198 — grouped OR branch and interlock
+RD.NOT X7.5
+AND X14.1
+RD.STK X24.6
+OR.STK
+OR.NOT X37.7
+WRT Y17.1
+; Network 199 — grouped OR branch and interlock
+RD X8.6
+AND.NOT X21.2
+RD.STK X19.0
+AND X26.3
+OR.STK
+AND X27.2
+WRT Y18.1
+; Network 200 — grouped OR branch and interlock
+RD X9.7
+OR X28.2
+AND.NOT X18.2
+RD.STK X3.7
+OR.STK
+WRT Y19.1
+; Network 201 — grouped OR branch and interlock
+RD.NOT X10.0
+AND X35.2
+RD.STK X27.1
+OR.STK
+OR.NOT X20.0
+WRT Y0.2
+; Network 202 — grouped OR branch and interlock
+RD X11.1
+AND.NOT X4.3
+RD.STK X22.3
+AND X9.4
+OR.STK
+AND X30.5
+WRT Y1.2
+; Network 203 — grouped OR branch and interlock
+RD X12.2
+OR X11.3
+AND.NOT X21.5
+RD.STK X24.0
+OR.STK
+WRT Y2.2
+; Network 204 — grouped OR branch and interlock
+RD.NOT X13.3
+AND X18.3
+RD.STK X30.4
+OR.STK
+OR.NOT X3.1
+WRT Y3.2
+; Network 205 — grouped OR branch and interlock
+RD X14.4
+AND.NOT X25.4
+RD.STK X25.6
+AND X30.5
+OR.STK
+AND X33.0
+WRT Y4.2
+; Network 206 — grouped OR branch and interlock
+RD X15.5
+OR X32.4
+AND.NOT X24.0
+RD.STK X7.1
+OR.STK
+WRT Y5.2
+; Network 207 — grouped OR branch and interlock
+RD.NOT X16.6
+AND X1.4
+RD.STK X33.7
+OR.STK
+OR.NOT X24.2
+WRT Y6.2
+; Network 208 — grouped OR branch and interlock
+RD X17.7
+AND.NOT X8.5
+RD.STK X28.1
+AND X13.6
+OR.STK
+AND X36.3
+WRT Y7.2
+; Network 209 — grouped OR branch and interlock
+RD X18.0
+OR X15.5
+AND.NOT X27.3
+RD.STK X28.2
+OR.STK
+WRT Y8.2
+; Network 210 — grouped OR branch and interlock
+RD.NOT X19.1
+AND X22.5
+RD.STK X36.2
+OR.STK
+OR.NOT X7.3
+WRT Y9.2
+; Network 211 — grouped OR branch and interlock
+RD X20.2
+AND.NOT X29.6
+RD.STK X31.4
+AND X34.7
+OR.STK
+AND X1.6
+WRT Y10.2
+; Network 212 — grouped OR branch and interlock
+RD X21.3
+OR X36.6
+AND.NOT X30.6
+RD.STK X11.3
+OR.STK
+WRT Y11.2
+; Network 213 — grouped OR branch and interlock
+RD.NOT X22.4
+AND X5.6
+RD.STK X1.5
+OR.STK
+OR.NOT X28.4
+WRT Y12.2
+; Network 214 — grouped OR branch and interlock
+RD X23.5
+AND.NOT X12.7
+RD.STK X34.7
+AND X17.0
+OR.STK
+AND X4.1
+WRT Y13.2
+; Network 215 — grouped OR branch and interlock
+RD X24.6
+OR X19.7
+AND.NOT X33.1
+RD.STK X32.4
+OR.STK
+WRT Y14.2
+; Network 216 — grouped OR branch and interlock
+RD.NOT X25.7
+AND X26.7
+RD.STK X4.0
+OR.STK
+OR.NOT X11.5
+WRT Y15.2
+; Network 217 — grouped OR branch and interlock
+RD X26.0
+AND.NOT X33.0
+RD.STK X37.2
+AND X0.1
+OR.STK
+AND X7.4
+WRT Y16.2
+; Network 218 — grouped OR branch and interlock
+RD X27.1
+OR X2.0
+AND.NOT X36.4
+RD.STK X15.5
+OR.STK
+WRT Y17.2
+; Network 219 — grouped OR branch and interlock
+RD.NOT X28.2
+AND X9.0
+RD.STK X7.3
+OR.STK
+OR.NOT X32.6
+WRT Y18.2
+; Network 220 — grouped OR branch and interlock
+RD X29.3
+AND.NOT X16.1
+RD.STK X2.5
+AND X21.2
+OR.STK
+AND X10.7
+WRT Y19.2
+; Network 221 — grouped OR branch and interlock
+RD X30.4
+OR X23.1
+AND.NOT X1.7
+RD.STK X36.6
+OR.STK
+WRT Y0.3
+; Network 222 — grouped OR branch and interlock
+RD.NOT X31.5
+AND X30.1
+RD.STK X10.6
+OR.STK
+OR.NOT X15.7
+WRT Y1.3
+; Network 223 — grouped OR branch and interlock
+RD X32.6
+AND.NOT X37.2
+RD.STK X5.0
+AND X4.3
+OR.STK
+AND X13.2
+WRT Y2.3
+; Network 224 — grouped OR branch and interlock
+RD X33.7
+OR X6.2
+AND.NOT X4.2
+RD.STK X19.7
+OR.STK
+WRT Y3.3
+; Network 225 — grouped OR branch and interlock
+RD.NOT X34.0
+AND X13.2
+RD.STK X13.1
+OR.STK
+OR.NOT X36.0
+WRT Y4.3
+; Network 226 — grouped OR branch and interlock
+RD X35.1
+AND.NOT X20.3
+RD.STK X8.3
+AND X25.4
+OR.STK
+AND X16.5
+WRT Y5.3
+; Network 227 — grouped OR branch and interlock
+RD X36.2
+OR X27.3
+AND.NOT X7.5
+RD.STK X2.0
+OR.STK
+WRT Y6.3
+; Network 228 — grouped OR branch and interlock
+RD.NOT X37.3
+AND X34.3
+RD.STK X16.4
+OR.STK
+OR.NOT X19.1
+WRT Y7.3
+; Network 229 — grouped OR branch and interlock
+RD X0.4
+AND.NOT X3.4
+RD.STK X11.6
+AND X8.5
+OR.STK
+AND X19.0
+WRT Y8.3
+; Network 230 — grouped OR branch and interlock
+RD X1.5
+OR X10.4
+AND.NOT X10.0
+RD.STK X23.1
+OR.STK
+WRT Y9.3
+; Network 231 — grouped OR branch and interlock
+RD.NOT X2.6
+AND X17.4
+RD.STK X19.7
+OR.STK
+OR.NOT X2.2
+WRT Y10.3
+; Network 232 — grouped OR branch and interlock
+RD X3.7
+AND.NOT X24.5
+RD.STK X14.1
+AND X29.6
+OR.STK
+AND X22.3
+WRT Y11.3
+; Network 233 — grouped OR branch and interlock
+RD X4.0
+OR X31.5
+AND.NOT X13.3
+RD.STK X6.2
+OR.STK
+WRT Y12.3
+; Network 234 — grouped OR branch and interlock
+RD.NOT X5.1
+AND X0.5
+RD.STK X22.2
+OR.STK
+OR.NOT X23.3
+WRT Y13.3
+; Network 235 — grouped OR branch and interlock
+RD X6.2
+AND.NOT X7.6
+RD.STK X17.4
+AND X12.7
+OR.STK
+AND X25.6
+WRT Y14.3
+; Network 236 — grouped OR branch and interlock
+RD X7.3
+OR X14.6
+AND.NOT X16.6
+RD.STK X27.3
+OR.STK
+WRT Y15.3
+; Network 237 — grouped OR branch and interlock
+RD.NOT X8.4
+AND X21.6
+RD.STK X25.5
+OR.STK
+OR.NOT X6.4
+WRT Y16.3
+; Network 238 — grouped OR branch and interlock
+RD X9.5
+AND.NOT X28.7
+RD.STK X20.7
+AND X33.0
+OR.STK
+AND X28.1
+WRT Y17.3
+; Network 239 — grouped OR branch and interlock
+RD X10.6
+OR X35.7
+AND.NOT X19.1
+RD.STK X10.4
+OR.STK
+WRT Y18.3
+; Network 240 — grouped OR branch and interlock
+RD.NOT X11.7
+AND X4.7
+RD.STK X28.0
+OR.STK
+OR.NOT X27.5
+WRT Y19.3
+; Network 241 — grouped OR branch and interlock
+RD X12.0
+AND.NOT X11.0
+RD.STK X23.2
+AND X16.1
+OR.STK
+AND X31.4
+WRT Y0.4
+; Network 242 — grouped OR branch and interlock
+RD X13.1
+OR X18.0
+AND.NOT X22.4
+RD.STK X31.5
+OR.STK
+WRT Y1.4
+; Network 243 — grouped OR branch and interlock
+RD.NOT X14.2
+AND X25.0
+RD.STK X31.3
+OR.STK
+OR.NOT X10.6
+WRT Y2.4
+; Network 244 — grouped OR branch and interlock
+RD X15.3
+AND.NOT X32.1
+RD.STK X26.5
+AND X37.2
+OR.STK
+AND X34.7
+WRT Y3.4
+; Network 245 — grouped OR branch and interlock
+RD X16.4
+OR X1.1
+AND.NOT X25.7
+RD.STK X14.6
+OR.STK
+WRT Y4.4
+; Network 246 — grouped OR branch and interlock
+RD.NOT X17.5
+AND X8.1
+RD.STK X34.6
+OR.STK
+OR.NOT X31.7
+WRT Y5.4
+; Network 247 — grouped OR branch and interlock
+RD X18.6
+AND.NOT X15.2
+RD.STK X29.0
+AND X20.3
+OR.STK
+AND X37.2
+WRT Y6.4
+; Network 248 — grouped OR branch and interlock
+RD X19.7
+OR X22.2
+AND.NOT X28.2
+RD.STK X35.7
+OR.STK
+WRT Y7.4
+; Network 249 — grouped OR branch and interlock
+RD.NOT X20.0
+AND X29.2
+RD.STK X37.1
+OR.STK
+OR.NOT X14.0
+WRT Y8.4
+; Network 250 — grouped OR branch and interlock
+RD X21.1
+AND.NOT X36.3
+RD.STK X32.3
+AND X3.4
+OR.STK
+AND X2.5
+WRT Y9.4
+; Network 251 — grouped OR branch and interlock
+RD X22.2
+OR X5.3
+AND.NOT X31.5
+RD.STK X18.0
+OR.STK
+WRT Y10.4
+; Network 252 — grouped OR branch and interlock
+RD.NOT X23.3
+AND X12.3
+RD.STK X2.4
+OR.STK
+OR.NOT X35.1
+WRT Y11.4
+; Network 253 — grouped OR branch and interlock
+RD X24.4
+AND.NOT X19.4
+RD.STK X35.6
+AND X24.5
+OR.STK
+AND X5.0
+WRT Y12.4
+; Network 254 — grouped OR branch and interlock
+RD X25.5
+OR X26.4
+AND.NOT X34.0
+RD.STK X1.1
+OR.STK
+WRT Y13.4
+; Network 255 — grouped OR branch and interlock
+RD.NOT X26.6
+AND X33.4
+RD.STK X5.7
+OR.STK
+OR.NOT X18.2
+WRT Y14.4
+; Network 256 — grouped OR branch and interlock
+RD X27.7
+AND.NOT X2.5
+RD.STK X0.1
+AND X7.6
+OR.STK
+AND X8.3
+WRT Y15.4
+; Network 257 — grouped OR branch and interlock
+RD X28.0
+OR X9.5
+AND.NOT X37.3
+RD.STK X22.2
+OR.STK
+WRT Y16.4
+; Network 258 — grouped OR branch and interlock
+RD.NOT X29.1
+AND X16.5
+RD.STK X8.2
+OR.STK
+OR.NOT X1.3
+WRT Y17.4
+; Network 259 — grouped OR branch and interlock
+RD X30.2
+AND.NOT X23.6
+RD.STK X3.4
+AND X28.7
+OR.STK
+AND X11.6
+WRT Y18.4
+; Network 260 — grouped OR branch and interlock
+RD X31.3
+OR X30.6
+AND.NOT X2.6
+RD.STK X5.3
+OR.STK
+WRT Y19.4
+; Network 261 — grouped OR branch and interlock
+RD.NOT X32.4
+AND X37.6
+RD.STK X11.5
+OR.STK
+OR.NOT X22.4
+WRT Y0.5
+; Network 262 — grouped OR branch and interlock
+RD X33.5
+AND.NOT X6.7
+RD.STK X6.7
+AND X11.0
+OR.STK
+AND X14.1
+WRT Y1.5
+; Network 263 — grouped OR branch and interlock
+RD X34.6
+OR X13.7
+AND.NOT X5.1
+RD.STK X26.4
+OR.STK
+WRT Y2.5
+; Network 264 — grouped OR branch and interlock
+RD.NOT X35.7
+AND X20.7
+RD.STK X14.0
+OR.STK
+OR.NOT X5.5
+WRT Y3.5
+; Network 265 — grouped OR branch and interlock
+RD X36.0
+AND.NOT X27.0
+RD.STK X9.2
+AND X32.1
+OR.STK
+AND X17.4
+WRT Y4.5
+; Network 266 — grouped OR branch and interlock
+RD X37.1
+OR X34.0
+AND.NOT X8.4
+RD.STK X9.5
+OR.STK
+WRT Y5.5
+; Network 267 — grouped OR branch and interlock
+RD.NOT X0.2
+AND X3.0
+RD.STK X17.3
+OR.STK
+OR.NOT X26.6
+WRT Y6.5
+; Network 268 — grouped OR branch and interlock
+RD X1.3
+AND.NOT X10.1
+RD.STK X12.5
+AND X15.2
+OR.STK
+AND X20.7
+WRT Y7.5
+; Network 269 — grouped OR branch and interlock
+RD X2.4
+OR X17.1
+AND.NOT X11.7
+RD.STK X30.6
+OR.STK
+WRT Y8.5
+; Network 270 — grouped OR branch and interlock
+RD.NOT X3.5
+AND X24.1
+RD.STK X20.6
+OR.STK
+OR.NOT X9.7
+WRT Y9.5
+; Network 271 — grouped OR branch and interlock
+RD X4.6
+AND.NOT X31.2
+RD.STK X15.0
+AND X36.3
+OR.STK
+AND X23.2
+WRT Y10.5
+; Network 272 — grouped OR branch and interlock
+RD X5.7
+OR X0.2
+AND.NOT X14.2
+RD.STK X13.7
+OR.STK
+WRT Y11.5
+; Network 273 — grouped OR branch and interlock
+RD.NOT X6.0
+AND X7.2
+RD.STK X23.1
+OR.STK
+OR.NOT X30.0
+WRT Y12.5
+; Network 274 — grouped OR branch and interlock
+RD X7.1
+AND.NOT X14.3
+RD.STK X18.3
+AND X19.4
+OR.STK
+AND X26.5
+WRT Y13.5
+; Network 275 — grouped OR branch and interlock
+RD X8.2
+OR X21.3
+AND.NOT X17.5
+RD.STK X34.0
+OR.STK
+WRT Y14.5
+; Network 276 — grouped OR branch and interlock
+RD.NOT X9.3
+AND X28.3
+RD.STK X26.4
+OR.STK
+OR.NOT X13.1
+WRT Y15.5
+; Network 277 — grouped OR branch and interlock
+RD X10.4
+AND.NOT X35.4
+RD.STK X21.6
+AND X2.5
+OR.STK
+AND X29.0
+WRT Y16.5
+; Network 278 — grouped OR branch and interlock
+RD X11.5
+OR X4.4
+AND.NOT X20.0
+RD.STK X17.1
+OR.STK
+WRT Y17.5
+; Network 279 — grouped OR branch and interlock
+RD.NOT X12.6
+AND X11.4
+RD.STK X29.7
+OR.STK
+OR.NOT X34.2
+WRT Y18.5
+; Network 280 — grouped OR branch and interlock
+RD X13.7
+AND.NOT X18.5
+RD.STK X24.1
+AND X23.6
+OR.STK
+AND X32.3
+WRT Y19.5
+; Network 281 — grouped OR branch and interlock
+RD X14.0
+OR X25.5
+AND.NOT X23.3
+RD.STK X0.2
+OR.STK
+WRT Y0.6
+; Network 282 — grouped OR branch and interlock
+RD.NOT X15.1
+AND X32.5
+RD.STK X32.2
+OR.STK
+OR.NOT X17.3
+WRT Y1.6
+; Network 283 — grouped OR branch and interlock
+RD X16.2
+AND.NOT X1.6
+RD.STK X27.4
+AND X6.7
+OR.STK
+AND X35.6
+WRT Y2.6
+; Network 284 — grouped OR branch and interlock
+RD X17.3
+OR X8.6
+AND.NOT X26.6
+RD.STK X21.3
+OR.STK
+WRT Y3.6
+; Network 285 — grouped OR branch and interlock
+RD.NOT X18.4
+AND X15.6
+RD.STK X35.5
+OR.STK
+OR.NOT X0.4
+WRT Y4.6
+; Network 286 — grouped OR branch and interlock
+RD X19.5
+AND.NOT X22.7
+RD.STK X30.7
+AND X27.0
+OR.STK
+AND X0.1
+WRT Y5.6
+; Network 287 — grouped OR branch and interlock
+RD X20.6
+OR X29.7
+AND.NOT X29.1
+RD.STK X4.4
+OR.STK
+WRT Y6.6
+; Network 288 — grouped OR branch and interlock
+RD.NOT X21.7
+AND X36.7
+RD.STK X0.0
+OR.STK
+OR.NOT X21.5
+WRT Y7.6
+; Network 289 — grouped OR branch and interlock
+RD X22.0
+AND.NOT X5.0
+RD.STK X33.2
+AND X10.1
+OR.STK
+AND X3.4
+WRT Y8.6
+; Network 290 — grouped OR branch and interlock
+RD X23.1
+OR X12.0
+AND.NOT X32.4
+RD.STK X25.5
+OR.STK
+WRT Y9.6
+; Network 291 — grouped OR branch and interlock
+RD.NOT X24.2
+AND X19.0
+RD.STK X3.3
+OR.STK
+OR.NOT X4.6
+WRT Y10.6
+; Network 292 — grouped OR branch and interlock
+RD X25.3
+AND.NOT X26.1
+RD.STK X36.5
+AND X31.2
+OR.STK
+AND X6.7
+WRT Y11.6
+; Network 293 — grouped OR branch and interlock
+RD X26.4
+OR X33.1
+AND.NOT X35.7
+RD.STK X8.6
+OR.STK
+WRT Y12.6
+; Network 294 — grouped OR branch and interlock
+RD.NOT X27.5
+AND X2.1
+RD.STK X6.6
+OR.STK
+OR.NOT X25.7
+WRT Y13.6
+; Network 295 — grouped OR branch and interlock
+RD X28.6
+AND.NOT X9.2
+RD.STK X1.0
+AND X14.3
+OR.STK
+AND X9.2
+WRT Y14.6
+; Network 296 — grouped OR branch and interlock
+RD X29.7
+OR X16.2
+AND.NOT X0.2
+RD.STK X29.7
+OR.STK
+WRT Y15.6
+; Network 297 — grouped OR branch and interlock
+RD.NOT X30.0
+AND X23.2
+RD.STK X9.1
+OR.STK
+OR.NOT X8.0
+WRT Y16.6
+; Network 298 — grouped OR branch and interlock
+RD X31.1
+AND.NOT X30.3
+RD.STK X4.3
+AND X35.4
+OR.STK
+AND X12.5
+WRT Y17.6
+SUB 2
+SUB 64

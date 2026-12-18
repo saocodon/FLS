@@ -1,0 +1,17 @@
+{
+  "fixture_id": "CH4-TABLE-SEARCH-TRANSFER-17-18-34-35",
+  "manual": "FANUC B-64513EN/01",
+  "sections": ["4.5.7", "4.5.8", "4.5.13", "4.5.14"],
+  "pages": [279, 284, 296, 298],
+  "cases": [
+    {"id": "DSCH-BCD-match", "sub_ids": [17], "case_kind": "valid", "source": "SUB 1\nRD X0.0\nRD.STK X0.1\nRD.STK X0.2\nSUB 17\n3\nR100\nR200\nR210\nWRT Y0.0\nPOP\nPOP\nSUB 2\nSUB 64", "seed": [["R", 100, "112542"], ["R", 200, 37]], "inputs": [2], "expected": [["R", 210, 1, 1], ["Y", 0, 0, 0]]},
+    {"id": "DSCH-BCD-miss", "sub_ids": [17], "case_kind": "boundary", "source": "SUB 1\nRD X0.0\nRD.STK X0.1\nRD.STK X0.2\nSUB 17\n2\nR100\nR200\nR210\nWRT Y0.0\nPOP\nPOP\nSUB 2\nSUB 64", "seed": [["R", 100, "1125"], ["R", 200, 153]], "inputs": [2], "expected": [["Y", 0, 0, 1]]},
+    {"id": "DSCHB-binary-match", "sub_ids": [34], "case_kind": "boundary", "source": "SUB 1\nRD X0.0\nRD.STK X0.1\nSUB 34\n1\nR0\nR100\nR200\nR210\nWRT Y0.0\nPOP\nSUB 2\nSUB 64", "seed": [["R", 0, 3], ["R", 100, "05080d"], ["R", 200, 13]], "inputs": [1], "expected": [["R", 210, 1, 2], ["Y", 0, 0, 0]]},
+    {"id": "XMOV-indexed-read-write", "sub_ids": [18], "case_kind": "boundary", "source": "SUB 1\nRD X0.0\nRD.STK X0.1\nRD.STK X0.2\nRD.STK X0.3\nSUB 18\n4\nR100\nR200\nR300\nWRT Y0.0\nPOP\nPOP\nPOP\nSUB 2\nSUB 64", "seed": [["R", 100, "10203040"], ["R", 200, 119], ["R", 300, 2]], "input_variants": [[3], [1, 3]], "expected_variants": [[["R", 200, 1, 48]], [["R", 102, 1, 119]]]},
+    {"id": "XMOV-range-error-is-atomic", "sub_ids": [18], "case_kind": "error", "source": "SUB 1\nRD X0.0\nRD.STK X0.1\nRD.STK X0.2\nRD.STK X0.3\nSUB 18\n4\nR7999\nR200\nR300\nWRT Y0.0\nPOP\nPOP\nPOP\nSUB 2\nSUB 64", "profile": "B", "seed": [["R", 200, 119], ["R", 300, 2]], "inputs": [1, 3], "runtime_error": true, "preserve": [["R", 200, 1, 119]]},
+    {"id": "XMOVB-index-array-read", "sub_ids": [35], "case_kind": "boundary", "source": "SUB 1\nRD X0.0\nRD.STK X0.1\nRD.STK X0.2\nSUB 35\n0041\nR0\nR100\nR300\nR200\nWRT Y0.0\nPOP\nPOP\nSUB 2\nSUB 64", "seed": [["R", 0, 4], ["R", 100, "0b16212c"], ["R", 200, "02000901"]], "inputs": [2], "expected": [["R", 300, 4, "210b0016"], ["Y", 0, 0, 1]]},
+    {"id": "DSCH-invalid-BCD-table-entry", "sub_ids": [17], "case_kind": "error", "source": "SUB 1\nRD X0.0\nRD.STK X0.1\nRD.STK X0.2\nSUB 17\n1\nR100\nR200\nR210\nWRT Y0.0\nPOP\nPOP\nSUB 2\nSUB 64", "seed": [["R", 100, "fa"], ["R", 200, 1, 1]], "inputs": [2], "runtime_error": true, "preserve": [["R", 210, 1, 0]]},
+    {"id": "DSCHB-no-match-w1", "sub_ids": [34], "case_kind": "error", "source": "SUB 1\nRD X0.0\nRD.STK X0.1\nSUB 34\n1\nR0\nR100\nR200\nR210\nWRT Y0.0\nPOP\nSUB 2\nSUB 64", "seed": [["R", 0, 1, 1], ["R", 100, 5, 1], ["R", 200, 9, 1], ["R", 210, 170, 1]], "inputs": [1], "expected": [["R", 210, 1, 170], ["Y", 0, 0, 1]]},
+    {"id": "XMOVB-out-of-range-index-w1", "sub_ids": [35], "case_kind": "error", "source": "SUB 1\nRD X0.0\nRD.STK X0.1\nRD.STK X0.2\nSUB 35\n0041\nR0\nR100\nR300\nR200\nWRT Y0.0\nPOP\nPOP\nSUB 2\nSUB 64", "seed": [["R", 0, 4], ["R", 100, "0b16212c"], ["R", 200, "04000901"], ["R", 300, "aabbccdd"]], "inputs": [2], "expected": [["Y", 0, 0, 1]]}
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "fixture_id": "CH4-CONTROL-REGIONS-9-10-29-30",
+  "manual": "FANUC B-64513EN/01",
+  "sections": ["4.12.1", "4.12.2", "4.12.3", "4.12.4"],
+  "pages": [517, 521, 519, 523],
+  "cases": [
+    {"id": "COM-inactive-suppresses-coil-only", "sub_id": 9, "case_kind": "valid", "source": "SUB 1\nRD X0.0\nSUB 9\n0\nRD X0.1\nWRT Y0.0\nSUB 29\nSUB 2\nSUB 64", "inputs": [1], "expected": [["Y", 0, 0, 0]]},
+    {"id": "COME-active-allows-coil", "sub_id": 29, "case_kind": "valid", "source": "SUB 1\nRD X0.0\nSUB 9\n0\nRD X0.1\nWRT Y0.0\nSUB 29\nSUB 2\nSUB 64", "inputs": [0, 1], "expected": [["Y", 0, 0, 1]]},
+    {"id": "JMP-skips-to-JMPE", "sub_id": 10, "case_kind": "boundary", "source": "SUB 1\nRD X0.0\nSUB 10\n0\nRD X0.1\nWRT Y0.0\nSUB 30\nRD X0.2\nWRT Y0.1\nSUB 2\nSUB 64", "inputs": [0, 1, 2], "expected": [["Y", 0, 0, 0], ["Y", 0, 1, 1]]},
+    {"id": "JMPE-normal-path", "sub_id": 30, "case_kind": "valid", "source": "SUB 1\nRD X0.0\nSUB 10\n0\nRD X0.1\nWRT Y0.0\nSUB 30\nRD X0.2\nWRT Y0.1\nSUB 2\nSUB 64", "inputs": [1, 2], "expected": [["Y", 0, 0, 1], ["Y", 0, 1, 1]]},
+    {"id": "COM-COME-empty-region", "sub_ids": [9, 29], "case_kind": "boundary", "source": "SUB 1\nRD X0.0\nSUB 9\n0\nSUB 29\nRD X0.1\nWRT Y0.0\nSUB 2\nSUB 64", "inputs": [1], "expected": [["Y", 0, 0, 1]]},
+    {"id": "JMP-JMPE-empty-region", "sub_ids": [10, 30], "case_kind": "boundary", "source": "SUB 1\nRD X0.0\nSUB 10\n0\nSUB 30\nRD X0.1\nWRT Y0.0\nSUB 2\nSUB 64", "inputs": [0, 1], "expected": [["Y", 0, 0, 1]]},
+    {"id": "COM-missing-COME", "sub_id": 9, "case_kind": "error", "source": "SUB 1\nRD X0.0\nSUB 9\n0\nSUB 2\nSUB 64", "diagnostic": "COM_FUNCTION_MISSING"},
+    {"id": "JMP-missing-JMPE", "sub_id": 10, "case_kind": "error", "source": "SUB 1\nRD X0.0\nSUB 10\n0\nSUB 2\nSUB 64", "diagnostic": "JUMP_FUNCTION_MISSING"},
+    {"id": "unmatched-COME", "sub_id": 29, "case_kind": "error", "source": "SUB 1\nSUB 29\nSUB 2\nSUB 64", "diagnostic": "UNMATCHED_COME"},
+    {"id": "unmatched-JMPE", "sub_id": 30, "case_kind": "error", "source": "SUB 1\nSUB 30\nSUB 2\nSUB 64", "diagnostic": "UNMATCHED_JMPE"}
+  ]
+}

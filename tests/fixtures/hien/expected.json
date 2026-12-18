@@ -1,0 +1,55 @@
+{
+  "source": "HIEN.txt",
+  "status": "provisional-characterization",
+  "oracle_note": "TMR starts, CTR states/current values, DISPB selection, WINDR/28 all-axis output, and batch-versus-single-scan equivalence have independent checks in oracle.json and test_hien_runtime.py. Other full-run memory milestones remain provisional.",
+  "profile": "0i-F PMC(MEM-B)",
+  "base_period_ms": 8,
+  "scans": 1000,
+  "input_image": "X/F/M initialized to zero; no forces or pulses",
+  "memory_seed": {
+    "R700/2": 28,
+    "R708/2:signed": 1
+  },
+  "cnc_fixture": {
+    "revision": 1,
+    "options": ["display", "window"],
+    "WINDR_51_function": 28,
+    "WINDR_axis_request": -1,
+    "WINDR_response_coordinates_i32": [100, 200],
+    "coordinates_i32": [100, 200],
+    "display_capacity": 8,
+    "provenance": "HIEN manual-derived integration fixture"
+  },
+  "expected": {
+    "virtual_time_ms": 8000,
+    "windr": {
+      "R700/2": 28,
+      "R702/2": 0,
+      "R704/2": 8,
+      "R710/4:signed": 100,
+      "R714/4:signed": 200
+    },
+    "display_messages": ["A0.0", "A0.4", "A0.5", "A2.1", "A2.4", "A2.5", "A3.7", "A6.3"],
+    "variable_timer_start_ms": {
+      "14": 0,
+      "15": 0,
+      "17": 0,
+      "20": 0,
+      "40": 0,
+      "50": 0,
+      "61": 0,
+      "64": 0
+    },
+    "counter_state": {
+      "1": [false, false],
+      "2": [false, false],
+      "3": [true, false],
+      "4": [false, false],
+      "5": [false, false],
+      "6": [true, false],
+      "7": [false, false],
+      "8": [false, false]
+    },
+    "call_targets": [1, 2, 3]
+  }
+}

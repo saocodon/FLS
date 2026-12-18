@@ -1,0 +1,370 @@
+{
+  "fixture_id": "CH4-CONTROL-FLOW-CALL-LABEL-65-76",
+  "manual": "FANUC B-64513EN/01",
+  "sections": [
+    "4.12.5",
+    "4.12.6",
+    "4.12.7",
+    "4.12.8",
+    "4.12.9",
+    "4.12.10",
+    "4.12.11"
+  ],
+  "pages": [
+    524,
+    526,
+    530,
+    534,
+    537,
+    538,
+    539
+  ],
+  "cases": [
+    {
+      "id": "CALL-SP-SPE-return",
+      "sub_ids": [
+        1,
+        2,
+        64,
+        65,
+        71,
+        72
+      ],
+      "case_kind": "valid",
+      "source": "SUB 1\nRD X0.0\nSUB 65\nP1\nWRT Y0.1\nSUB 2\nSUB 71\nP1\nRD X0.1\nWRT Y0.0\nSUB 72\nSUB 64",
+      "inputs": [
+        0,
+        1
+      ],
+      "expected": [
+        [
+          "Y",
+          0,
+          0,
+          1
+        ],
+        [
+          "Y",
+          0,
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "id": "CALLU-runs-from-false-logic",
+      "sub_ids": [
+        1,
+        2,
+        64,
+        66,
+        71,
+        72
+      ],
+      "case_kind": "boundary",
+      "source": "SUB 1\nRD X0.0\nSUB 66\nP1\nSUB 2\nSUB 71\nP1\nRD X0.1\nWRT Y0.0\nSUB 72\nSUB 64",
+      "inputs": [
+        1
+      ],
+      "expected": [
+        [
+          "Y",
+          0,
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "id": "JMPB-local-label",
+      "sub_ids": [
+        1,
+        2,
+        64,
+        68,
+        69
+      ],
+      "case_kind": "valid",
+      "source": "SUB 1\nRD X0.0\nSUB 68\nL1\nRD X0.1\nWRT Y0.0\nSUB 69\nL1\nRD X0.2\nWRT Y0.1\nSUB 2\nSUB 64",
+      "inputs": [
+        0,
+        1,
+        2
+      ],
+      "expected": [
+        [
+          "Y",
+          0,
+          0,
+          0
+        ],
+        [
+          "Y",
+          0,
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "id": "JMPC-return-to-main-label",
+      "sub_ids": [
+        1,
+        2,
+        64,
+        65,
+        69,
+        71,
+        72,
+        73
+      ],
+      "case_kind": "valid",
+      "source": "SUB 1\nSUB 66\nP10\nRD X0.1\nWRT Y0.0\nSUB 69\nL1\nRD X0.3\nWRT Y0.2\nSUB 2\nSUB 71\nP10\nRD X0.2\nSUB 73\nL1\nWRT Y0.1\nSUB 72\nSUB 64",
+      "inputs": [
+        1
+      ],
+      "expected": [
+        [
+          "Y",
+          0,
+          0,
+          1
+        ],
+        [
+          "Y",
+          0,
+          1,
+          0
+        ]
+      ]
+    },
+    {
+      "id": "CS-case-call-CM-CE",
+      "sub_ids": [
+        1,
+        2,
+        64,
+        71,
+        72,
+        74,
+        75,
+        76
+      ],
+      "case_kind": "valid",
+      "source": "SUB 1\nRD X0.0\nSUB 74\nD0\nSUB 75\nP10\nSUB 75\nP20\nSUB 76\nSUB 2\nSUB 71\nP10\nRD X0.0\nWRT Y0.0\nSUB 72\nSUB 71\nP20\nRD X0.1\nWRT Y0.1\nSUB 72\nSUB 64",
+      "seed": [
+        [
+          "D",
+          0,
+          1,
+          2
+        ]
+      ],
+      "inputs": [
+        0,
+        1
+      ],
+      "expected": [
+        [
+          "Y",
+          0,
+          0,
+          0
+        ],
+        [
+          "Y",
+          0,
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "id": "missing-call-target",
+      "sub_ids": [
+        65
+      ],
+      "case_kind": "error",
+      "source": "SUB 1\nRD X0.0\nSUB 65\nP99\nSUB 2\nSUB 64",
+      "diagnostic": "MISSING_SUBPROGRAM"
+    },
+    {
+      "id": "out-of-scope-JMPC",
+      "sub_ids": [
+        73
+      ],
+      "case_kind": "error",
+      "source": "SUB 1\nSUB 73\nL1\nSUB 2\nSUB 64",
+      "diagnostic": "INVALID_JMPC_SCOPE"
+    },
+    {
+      "id": "missing-label",
+      "sub_ids": [
+        68,
+        69
+      ],
+      "case_kind": "error",
+      "source": "SUB 1\nRD X0.0\nSUB 68\nL99\nSUB 2\nSUB 64",
+      "diagnostic": "MISSING_LABEL"
+    },
+    {
+      "id": "missing-case-program",
+      "sub_ids": [
+        74,
+        75,
+        76
+      ],
+      "case_kind": "error",
+      "source": "SUB 1\nSUB 74\nD0\nSUB 75\nP99\nSUB 76\nSUB 2\nSUB 64",
+      "diagnostic": "MISSING_SUBPROGRAM"
+    },
+    {
+      "id": "END3-level-marker",
+      "sub_ids": [
+        48
+      ],
+      "case_kind": "valid",
+      "source": "SUB 1\nSUB 2\nSUB 48\nSUB 64",
+      "expected": []
+    },
+    {
+      "id": "LBL-maximum-256-labels",
+      "sub_ids": [
+        69
+      ],
+      "case_kind": "boundary",
+      "source": "SUB 1\nSUB 69\nL1\nSUB 69\nL2\nSUB 69\nL3\nSUB 69\nL4\nSUB 69\nL5\nSUB 69\nL6\nSUB 69\nL7\nSUB 69\nL8\nSUB 69\nL9\nSUB 69\nL10\nSUB 69\nL11\nSUB 69\nL12\nSUB 69\nL13\nSUB 69\nL14\nSUB 69\nL15\nSUB 69\nL16\nSUB 69\nL17\nSUB 69\nL18\nSUB 69\nL19\nSUB 69\nL20\nSUB 69\nL21\nSUB 69\nL22\nSUB 69\nL23\nSUB 69\nL24\nSUB 69\nL25\nSUB 69\nL26\nSUB 69\nL27\nSUB 69\nL28\nSUB 69\nL29\nSUB 69\nL30\nSUB 69\nL31\nSUB 69\nL32\nSUB 69\nL33\nSUB 69\nL34\nSUB 69\nL35\nSUB 69\nL36\nSUB 69\nL37\nSUB 69\nL38\nSUB 69\nL39\nSUB 69\nL40\nSUB 69\nL41\nSUB 69\nL42\nSUB 69\nL43\nSUB 69\nL44\nSUB 69\nL45\nSUB 69\nL46\nSUB 69\nL47\nSUB 69\nL48\nSUB 69\nL49\nSUB 69\nL50\nSUB 69\nL51\nSUB 69\nL52\nSUB 69\nL53\nSUB 69\nL54\nSUB 69\nL55\nSUB 69\nL56\nSUB 69\nL57\nSUB 69\nL58\nSUB 69\nL59\nSUB 69\nL60\nSUB 69\nL61\nSUB 69\nL62\nSUB 69\nL63\nSUB 69\nL64\nSUB 69\nL65\nSUB 69\nL66\nSUB 69\nL67\nSUB 69\nL68\nSUB 69\nL69\nSUB 69\nL70\nSUB 69\nL71\nSUB 69\nL72\nSUB 69\nL73\nSUB 69\nL74\nSUB 69\nL75\nSUB 69\nL76\nSUB 69\nL77\nSUB 69\nL78\nSUB 69\nL79\nSUB 69\nL80\nSUB 69\nL81\nSUB 69\nL82\nSUB 69\nL83\nSUB 69\nL84\nSUB 69\nL85\nSUB 69\nL86\nSUB 69\nL87\nSUB 69\nL88\nSUB 69\nL89\nSUB 69\nL90\nSUB 69\nL91\nSUB 69\nL92\nSUB 69\nL93\nSUB 69\nL94\nSUB 69\nL95\nSUB 69\nL96\nSUB 69\nL97\nSUB 69\nL98\nSUB 69\nL99\nSUB 69\nL100\nSUB 69\nL101\nSUB 69\nL102\nSUB 69\nL103\nSUB 69\nL104\nSUB 69\nL105\nSUB 69\nL106\nSUB 69\nL107\nSUB 69\nL108\nSUB 69\nL109\nSUB 69\nL110\nSUB 69\nL111\nSUB 69\nL112\nSUB 69\nL113\nSUB 69\nL114\nSUB 69\nL115\nSUB 69\nL116\nSUB 69\nL117\nSUB 69\nL118\nSUB 69\nL119\nSUB 69\nL120\nSUB 69\nL121\nSUB 69\nL122\nSUB 69\nL123\nSUB 69\nL124\nSUB 69\nL125\nSUB 69\nL126\nSUB 69\nL127\nSUB 69\nL128\nSUB 69\nL129\nSUB 69\nL130\nSUB 69\nL131\nSUB 69\nL132\nSUB 69\nL133\nSUB 69\nL134\nSUB 69\nL135\nSUB 69\nL136\nSUB 69\nL137\nSUB 69\nL138\nSUB 69\nL139\nSUB 69\nL140\nSUB 69\nL141\nSUB 69\nL142\nSUB 69\nL143\nSUB 69\nL144\nSUB 69\nL145\nSUB 69\nL146\nSUB 69\nL147\nSUB 69\nL148\nSUB 69\nL149\nSUB 69\nL150\nSUB 69\nL151\nSUB 69\nL152\nSUB 69\nL153\nSUB 69\nL154\nSUB 69\nL155\nSUB 69\nL156\nSUB 69\nL157\nSUB 69\nL158\nSUB 69\nL159\nSUB 69\nL160\nSUB 69\nL161\nSUB 69\nL162\nSUB 69\nL163\nSUB 69\nL164\nSUB 69\nL165\nSUB 69\nL166\nSUB 69\nL167\nSUB 69\nL168\nSUB 69\nL169\nSUB 69\nL170\nSUB 69\nL171\nSUB 69\nL172\nSUB 69\nL173\nSUB 69\nL174\nSUB 69\nL175\nSUB 69\nL176\nSUB 69\nL177\nSUB 69\nL178\nSUB 69\nL179\nSUB 69\nL180\nSUB 69\nL181\nSUB 69\nL182\nSUB 69\nL183\nSUB 69\nL184\nSUB 69\nL185\nSUB 69\nL186\nSUB 69\nL187\nSUB 69\nL188\nSUB 69\nL189\nSUB 69\nL190\nSUB 69\nL191\nSUB 69\nL192\nSUB 69\nL193\nSUB 69\nL194\nSUB 69\nL195\nSUB 69\nL196\nSUB 69\nL197\nSUB 69\nL198\nSUB 69\nL199\nSUB 69\nL200\nSUB 69\nL201\nSUB 69\nL202\nSUB 69\nL203\nSUB 69\nL204\nSUB 69\nL205\nSUB 69\nL206\nSUB 69\nL207\nSUB 69\nL208\nSUB 69\nL209\nSUB 69\nL210\nSUB 69\nL211\nSUB 69\nL212\nSUB 69\nL213\nSUB 69\nL214\nSUB 69\nL215\nSUB 69\nL216\nSUB 69\nL217\nSUB 69\nL218\nSUB 69\nL219\nSUB 69\nL220\nSUB 69\nL221\nSUB 69\nL222\nSUB 69\nL223\nSUB 69\nL224\nSUB 69\nL225\nSUB 69\nL226\nSUB 69\nL227\nSUB 69\nL228\nSUB 69\nL229\nSUB 69\nL230\nSUB 69\nL231\nSUB 69\nL232\nSUB 69\nL233\nSUB 69\nL234\nSUB 69\nL235\nSUB 69\nL236\nSUB 69\nL237\nSUB 69\nL238\nSUB 69\nL239\nSUB 69\nL240\nSUB 69\nL241\nSUB 69\nL242\nSUB 69\nL243\nSUB 69\nL244\nSUB 69\nL245\nSUB 69\nL246\nSUB 69\nL247\nSUB 69\nL248\nSUB 69\nL249\nSUB 69\nL250\nSUB 69\nL251\nSUB 69\nL252\nSUB 69\nL253\nSUB 69\nL254\nSUB 69\nL255\nSUB 69\nL256\nSUB 2\nSUB 64",
+      "expected": []
+    },
+    {
+      "id": "LBL-rejects-257th-label",
+      "sub_ids": [
+        69
+      ],
+      "case_kind": "error",
+      "source": "SUB 1\nSUB 69\nL1\nSUB 69\nL2\nSUB 69\nL3\nSUB 69\nL4\nSUB 69\nL5\nSUB 69\nL6\nSUB 69\nL7\nSUB 69\nL8\nSUB 69\nL9\nSUB 69\nL10\nSUB 69\nL11\nSUB 69\nL12\nSUB 69\nL13\nSUB 69\nL14\nSUB 69\nL15\nSUB 69\nL16\nSUB 69\nL17\nSUB 69\nL18\nSUB 69\nL19\nSUB 69\nL20\nSUB 69\nL21\nSUB 69\nL22\nSUB 69\nL23\nSUB 69\nL24\nSUB 69\nL25\nSUB 69\nL26\nSUB 69\nL27\nSUB 69\nL28\nSUB 69\nL29\nSUB 69\nL30\nSUB 69\nL31\nSUB 69\nL32\nSUB 69\nL33\nSUB 69\nL34\nSUB 69\nL35\nSUB 69\nL36\nSUB 69\nL37\nSUB 69\nL38\nSUB 69\nL39\nSUB 69\nL40\nSUB 69\nL41\nSUB 69\nL42\nSUB 69\nL43\nSUB 69\nL44\nSUB 69\nL45\nSUB 69\nL46\nSUB 69\nL47\nSUB 69\nL48\nSUB 69\nL49\nSUB 69\nL50\nSUB 69\nL51\nSUB 69\nL52\nSUB 69\nL53\nSUB 69\nL54\nSUB 69\nL55\nSUB 69\nL56\nSUB 69\nL57\nSUB 69\nL58\nSUB 69\nL59\nSUB 69\nL60\nSUB 69\nL61\nSUB 69\nL62\nSUB 69\nL63\nSUB 69\nL64\nSUB 69\nL65\nSUB 69\nL66\nSUB 69\nL67\nSUB 69\nL68\nSUB 69\nL69\nSUB 69\nL70\nSUB 69\nL71\nSUB 69\nL72\nSUB 69\nL73\nSUB 69\nL74\nSUB 69\nL75\nSUB 69\nL76\nSUB 69\nL77\nSUB 69\nL78\nSUB 69\nL79\nSUB 69\nL80\nSUB 69\nL81\nSUB 69\nL82\nSUB 69\nL83\nSUB 69\nL84\nSUB 69\nL85\nSUB 69\nL86\nSUB 69\nL87\nSUB 69\nL88\nSUB 69\nL89\nSUB 69\nL90\nSUB 69\nL91\nSUB 69\nL92\nSUB 69\nL93\nSUB 69\nL94\nSUB 69\nL95\nSUB 69\nL96\nSUB 69\nL97\nSUB 69\nL98\nSUB 69\nL99\nSUB 69\nL100\nSUB 69\nL101\nSUB 69\nL102\nSUB 69\nL103\nSUB 69\nL104\nSUB 69\nL105\nSUB 69\nL106\nSUB 69\nL107\nSUB 69\nL108\nSUB 69\nL109\nSUB 69\nL110\nSUB 69\nL111\nSUB 69\nL112\nSUB 69\nL113\nSUB 69\nL114\nSUB 69\nL115\nSUB 69\nL116\nSUB 69\nL117\nSUB 69\nL118\nSUB 69\nL119\nSUB 69\nL120\nSUB 69\nL121\nSUB 69\nL122\nSUB 69\nL123\nSUB 69\nL124\nSUB 69\nL125\nSUB 69\nL126\nSUB 69\nL127\nSUB 69\nL128\nSUB 69\nL129\nSUB 69\nL130\nSUB 69\nL131\nSUB 69\nL132\nSUB 69\nL133\nSUB 69\nL134\nSUB 69\nL135\nSUB 69\nL136\nSUB 69\nL137\nSUB 69\nL138\nSUB 69\nL139\nSUB 69\nL140\nSUB 69\nL141\nSUB 69\nL142\nSUB 69\nL143\nSUB 69\nL144\nSUB 69\nL145\nSUB 69\nL146\nSUB 69\nL147\nSUB 69\nL148\nSUB 69\nL149\nSUB 69\nL150\nSUB 69\nL151\nSUB 69\nL152\nSUB 69\nL153\nSUB 69\nL154\nSUB 69\nL155\nSUB 69\nL156\nSUB 69\nL157\nSUB 69\nL158\nSUB 69\nL159\nSUB 69\nL160\nSUB 69\nL161\nSUB 69\nL162\nSUB 69\nL163\nSUB 69\nL164\nSUB 69\nL165\nSUB 69\nL166\nSUB 69\nL167\nSUB 69\nL168\nSUB 69\nL169\nSUB 69\nL170\nSUB 69\nL171\nSUB 69\nL172\nSUB 69\nL173\nSUB 69\nL174\nSUB 69\nL175\nSUB 69\nL176\nSUB 69\nL177\nSUB 69\nL178\nSUB 69\nL179\nSUB 69\nL180\nSUB 69\nL181\nSUB 69\nL182\nSUB 69\nL183\nSUB 69\nL184\nSUB 69\nL185\nSUB 69\nL186\nSUB 69\nL187\nSUB 69\nL188\nSUB 69\nL189\nSUB 69\nL190\nSUB 69\nL191\nSUB 69\nL192\nSUB 69\nL193\nSUB 69\nL194\nSUB 69\nL195\nSUB 69\nL196\nSUB 69\nL197\nSUB 69\nL198\nSUB 69\nL199\nSUB 69\nL200\nSUB 69\nL201\nSUB 69\nL202\nSUB 69\nL203\nSUB 69\nL204\nSUB 69\nL205\nSUB 69\nL206\nSUB 69\nL207\nSUB 69\nL208\nSUB 69\nL209\nSUB 69\nL210\nSUB 69\nL211\nSUB 69\nL212\nSUB 69\nL213\nSUB 69\nL214\nSUB 69\nL215\nSUB 69\nL216\nSUB 69\nL217\nSUB 69\nL218\nSUB 69\nL219\nSUB 69\nL220\nSUB 69\nL221\nSUB 69\nL222\nSUB 69\nL223\nSUB 69\nL224\nSUB 69\nL225\nSUB 69\nL226\nSUB 69\nL227\nSUB 69\nL228\nSUB 69\nL229\nSUB 69\nL230\nSUB 69\nL231\nSUB 69\nL232\nSUB 69\nL233\nSUB 69\nL234\nSUB 69\nL235\nSUB 69\nL236\nSUB 69\nL237\nSUB 69\nL238\nSUB 69\nL239\nSUB 69\nL240\nSUB 69\nL241\nSUB 69\nL242\nSUB 69\nL243\nSUB 69\nL244\nSUB 69\nL245\nSUB 69\nL246\nSUB 69\nL247\nSUB 69\nL248\nSUB 69\nL249\nSUB 69\nL250\nSUB 69\nL251\nSUB 69\nL252\nSUB 69\nL253\nSUB 69\nL254\nSUB 69\nL255\nSUB 69\nL256\nSUB 69\nL257\nSUB 2\nSUB 64",
+      "diagnostic": "LABEL_LIMIT"
+    },
+    {
+      "id": "JMPB-maximum-label-address",
+      "sub_ids": [
+        68,
+        69
+      ],
+      "case_kind": "boundary",
+      "source": "SUB 1\nRD X0.0\nSUB 68\nL9999\nSUB 69\nL9999\nSUB 2\nSUB 64",
+      "expected": []
+    },
+    {
+      "id": "CALL-maximum-eight-nesting-levels",
+      "sub_ids": [
+        65,
+        71,
+        72
+      ],
+      "case_kind": "boundary",
+      "source": "SUB 1\nRD X0.0\nSUB 65\nP1\nSUB 2\nSUB 71\nP1\nSUB 65\nP2\nSUB 72\nSUB 71\nP2\nSUB 65\nP3\nSUB 72\nSUB 71\nP3\nSUB 65\nP4\nSUB 72\nSUB 71\nP4\nSUB 65\nP5\nSUB 72\nSUB 71\nP5\nSUB 65\nP6\nSUB 72\nSUB 71\nP6\nSUB 65\nP7\nSUB 72\nSUB 71\nP7\nSUB 65\nP8\nSUB 72\nSUB 71\nP8\nSUB 72\nSUB 64",
+      "expected": []
+    },
+    {
+      "id": "CALL-rejects-ninth-nesting-level",
+      "sub_ids": [
+        65,
+        71,
+        72
+      ],
+      "case_kind": "error",
+      "diagnostic": "CALL_DEPTH",
+      "source": "SUB 1\nRD X0.0\nSUB 65\nP1\nSUB 2\nSUB 71\nP1\nSUB 65\nP2\nSUB 72\nSUB 71\nP2\nSUB 65\nP3\nSUB 72\nSUB 71\nP3\nSUB 65\nP4\nSUB 72\nSUB 71\nP4\nSUB 65\nP5\nSUB 72\nSUB 71\nP5\nSUB 65\nP6\nSUB 72\nSUB 71\nP6\nSUB 65\nP7\nSUB 72\nSUB 71\nP7\nSUB 65\nP8\nSUB 72\nSUB 71\nP8\nSUB 65\nP9\nSUB 72\nSUB 71\nP9\nSUB 72\nSUB 64",
+      "expected": []
+    },
+    {
+      "id": "JMPC-maximum-main-label-address",
+      "sub_ids": [
+        73
+      ],
+      "case_kind": "boundary",
+      "source": "SUB 1\nRD X0.0\nSUB 65\nP1\nSUB 69\nL9999\nWRT Y0.0\nSUB 2\nSUB 71\nP1\nRD X0.1\nSUB 73\nL9999\nWRT Y0.1\nSUB 72\nSUB 64",
+      "inputs": [
+        0,
+        1
+      ],
+      "expected": [
+        [
+          "Y",
+          0,
+          0,
+          1
+        ],
+        [
+          "Y",
+          0,
+          1,
+          0
+        ]
+      ]
+    },
+    {
+      "id": "CS-maximum-256-cases",
+      "sub_ids": [
+        74,
+        75,
+        76
+      ],
+      "case_kind": "boundary",
+      "generated_cm_count": 256,
+      "expected_diagnostic": null,
+      "compile_only": true
+    },
+    {
+      "id": "CS-rejects-257-cases",
+      "sub_ids": [
+        74,
+        75,
+        76
+      ],
+      "case_kind": "error",
+      "generated_cm_count": 257,
+      "diagnostic": "CASE_LIMIT"
+    },
+    {
+      "id": "END3-closes-level3-after-END2",
+      "sub_ids": [
+        48
+      ],
+      "case_kind": "boundary",
+      "source": "SUB 1\nRD X0.0\nWRT Y0.0\nRD X0.1\nWRT Y0.1\nSUB 2\nRD X0.2\nWRT Y0.2\nSUB 48\nSUB 64",
+      "inputs": [
+        0,
+        1,
+        2
+      ],
+      "scheduler": {
+        "level3_enabled": true,
+        "level3_instruction_budget": 1
+      },
+      "outputs_by_cycle": [
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ]
+      ],
+      "level3_pc_by_cycle": [
+        7,
+        8,
+        null
+      ]
+    }
+  ]
+}
