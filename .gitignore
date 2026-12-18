@@ -10,6 +10,7 @@ build/
 # Local build output and scratch files
 dist/
 tmp/
+*.asm
 
 # Local agent/tool state
 .opencode/
